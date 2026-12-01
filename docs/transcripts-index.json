@@ -1,7 +1,142 @@
 {
- "generated": "2026-11-07",
- "count": 209,
+ "generated": "2026-12-01",
+ "count": 218,
  "items": [
+  {
+   "slug": "japan_chain_restaurants_top10",
+   "title": "062.日本连锁餐厅TOP10有哪些？什么好吃？在日本成功的秘诀是？",
+   "date": "2026-11-29",
+   "author": "日本浮游",
+   "tags": [
+    "日本",
+    "餐饮",
+    "连锁"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6b07af79640854f0e606f1b9",
+   "duration": "1小时48分",
+   "words": 34088,
+   "file": "transcripts/japan_chain_restaurants_top10.txt"
+  },
+  {
+   "slug": "liuqing_travel_elsewhere",
+   "title": "Vol.293｜远方与另一种生活：现代人的出走与安顿｜嘉宾：刘擎",
+   "date": "2026-11-29",
+   "author": "东腔西调",
+   "tags": [
+    "旅行",
+    "哲学",
+    "现代性"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6affe789fe62f8f52c4e088c",
+   "duration": "52分",
+   "words": 14186,
+   "file": "transcripts/liuqing_travel_elsewhere.txt"
+  },
+  {
+   "slug": "low_desire_shanghai_3k",
+   "title": "21｜低物欲生活，我在上海一个月花3k",
+   "date": "2026-11-29",
+   "author": "荤辣闲聊",
+   "tags": [
+    "消费",
+    "低物欲",
+    "生活方式"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/66c5b9db33591c27beb5c3bf",
+   "duration": "47分",
+   "words": 15275,
+   "file": "transcripts/low_desire_shanghai_3k.txt"
+  },
+  {
+   "slug": "post_realty_china_economy_os",
+   "title": "我们已经进入“后房地产时代”：中国经济的下一套“操作系统”会是什么？",
+   "date": "2026-11-29",
+   "author": "墙裂坛",
+   "tags": [
+    "经济",
+    "房地产",
+    "范式"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6adb136897726cd46756894d",
+   "duration": "1小时02分",
+   "words": 20003,
+   "file": "transcripts/post_realty_china_economy_os.txt"
+  },
+  {
+   "slug": "anthropic_trillion_ipo",
+   "title": "Anthropic万亿IPO：一场AI狂欢，还是泡沫破裂前的最后盛宴？",
+   "date": "2026-11-21",
+   "author": "听懂涨声",
+   "tags": [
+    "AI",
+    "IPO",
+    "资本"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6afe7ee1a4a79edf137b90ca",
+   "duration": "1小时13分",
+   "words": 25003,
+   "file": "transcripts/anthropic_trillion_ipo.txt"
+  },
+  {
+   "slug": "county_consumption_atlas",
+   "title": "85. 县城消费图鉴 | 那些一线城市看不到的消费真相",
+   "date": "2026-11-21",
+   "author": "商业有厘头",
+   "tags": [
+    "消费",
+    "县城",
+    "商业"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6a70bd9f981aef4c4a64f299",
+   "duration": "55分",
+   "words": 16008,
+   "file": "transcripts/county_consumption_atlas.txt"
+  },
+  {
+   "slug": "demography_low_fertility_li_ting",
+   "title": "144 对话人口学家：这代人不生孩子，下一代人会过得更轻松吗？",
+   "date": "2026-11-21",
+   "author": "人文清华播客",
+   "tags": [
+    "人口",
+    "生育",
+    "社会"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6addb89ac96c8942ec11de78",
+   "duration": "1小时06分",
+   "words": 19534,
+   "file": "transcripts/demography_low_fertility_li_ting.txt"
+  },
+  {
+   "slug": "japan_alcohol_food_guide",
+   "title": "056.日本啤酒、清酒、烧酒和ta的朋友们：日本酒类+下酒菜图鉴",
+   "date": "2026-11-21",
+   "author": "日本浮游",
+   "tags": [
+    "日本",
+    "酒",
+    "美食"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6a54bdd227a4eec16c3ff7ca",
+   "duration": "1小时41分",
+   "words": 30726,
+   "file": "transcripts/japan_alcohol_food_guide.txt"
+  },
+  {
+   "slug": "qianjing_35plus_relationships",
+   "title": "Vol. 185 褪去天真之后，我们成为在关系中游刃有余的大人了吗？",
+   "date": "2026-11-21",
+   "author": "钱婧老师的会客厅",
+   "tags": [
+    "职场",
+    "人际关系",
+    "心理"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6aeab051c96c8942ec170efd",
+   "duration": "58分",
+   "words": 15066,
+   "file": "transcripts/qianjing_35plus_relationships.txt"
+  },
   {
    "slug": "creative_coffee_signature",
    "title": "83 创意特调咖啡是“糖水刺客”吗？",
