@@ -12,8 +12,8 @@
    "醍醐灌顶"
   ],
   "stats": {
-   "podcasts": 1,
-   "images": 1,
+   "podcasts": 3,
+   "images": 3,
    "duration": "持续收录"
   },
   "cover": "醍醐灌顶-专栏.html",
@@ -30,6 +30,20 @@
     "title": "我们已经进入“后房地产时代”：中国经济的下一套“操作系统”会是什么？",
     "summary": "墙裂坛对谈朱鹤：新范式非新模式；冲击减弱≠回到过去；AI/服务业/融资与出海条件下，普通人先忘掉新范式、认真过完眼前日子。",
     "svg_height": 9054
+   },
+   {
+    "order": 2,
+    "filename": "channel_private_label_hema_sam-总结.svg",
+    "title": "78. 当盒马山姆大卖自有品牌，渠道和品牌是敌是友？",
+    "summary": "商业有厘头对谈益普索Sparkle：渠道握货架与数据推自有品牌半价抢心智；易被替代品类与安全品类边界；品牌在代工/差异化间一渠一策。",
+    "svg_height": 6003
+   },
+   {
+    "order": 3,
+    "filename": "demography_low_fertility_li_ting-总结.svg",
+    "title": "144 对话人口学家：这代人不生孩子，下一代人会过得更轻松吗？",
+    "summary": "人文清华对谈李婷：人少不会自动不卷；优绩主义、不对称性别革命与个体化社会，才是超低生育率的底层张力。",
+    "svg_height": 9206
    }
   ]
  },
