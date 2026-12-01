@@ -1,5 +1,39 @@
 [
  {
+  "id": "tihu-guanding",
+  "type": "series",
+  "date": "2026-12-01",
+  "title": "醍醐灌顶",
+  "subtitle": "听完就换操作系统的那几期",
+  "summary": "不是信息增量，是认知跃迁——把旧默认假设拆掉，换上一套更能解释当下的框架。收录听完后对某件大事的默认判断被永久改写的内容。",
+  "tags": [
+   "认知",
+   "范式",
+   "醍醐灌顶"
+  ],
+  "stats": {
+   "podcasts": 1,
+   "images": 1,
+   "duration": "持续收录"
+  },
+  "cover": "醍醐灌顶-专栏.html",
+  "items": [
+   {
+    "order": 0,
+    "filename": "醍醐灌顶-专栏.html",
+    "title": "专栏导读",
+    "summary": "收录标准与已收录篇目索引。"
+   },
+   {
+    "order": 1,
+    "filename": "post_realty_china_economy_os-总结.svg",
+    "title": "我们已经进入“后房地产时代”：中国经济的下一套“操作系统”会是什么？",
+    "summary": "墙裂坛对谈朱鹤：新范式非新模式；冲击减弱≠回到过去；AI/服务业/融资与出海条件下，普通人先忘掉新范式、认真过完眼前日子。",
+    "svg_height": 9054
+   }
+  ]
+ },
+ {
   "id": "definition-dialogue-guide",
   "type": "guide",
   "date": "2026-10-19",
