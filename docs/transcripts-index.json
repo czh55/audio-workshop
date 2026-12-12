@@ -1,7 +1,142 @@
 {
- "generated": "2026-12-01",
- "count": 220,
+ "generated": "2026-12-12",
+ "count": 229,
  "items": [
+  {
+   "slug": "coldwar_wild_science",
+   "title": "3T开开眼｜漫谈美苏冷战期间，诞生的那些离谱科研项目 Vol.119",
+   "date": "2026-12-12",
+   "author": "3T电波",
+   "tags": [
+    "冷战",
+    "科技史",
+    "核与太空"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6b0c35ea4f8498e1dc59648b",
+   "duration": "1小时32分",
+   "words": 29069,
+   "file": "transcripts/coldwar_wild_science.txt"
+  },
+  {
+   "slug": "latin_america_geo_lit",
+   "title": "01. 荒原、雨林与权力：拉美小说里的地理、地缘与文学",
+   "date": "2026-12-12",
+   "author": "小小银河",
+   "tags": [
+    "拉美文学",
+    "地理",
+    "地缘"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6b06b163a9729368a41aba6e",
+   "duration": "1小时09分",
+   "words": 18962,
+   "file": "transcripts/latin_america_geo_lit.txt"
+  },
+  {
+   "slug": "live_host_gray_industry",
+   "title": "💰 | 擦边女主播编导亲述:关于媚男、洗钱和灰色交易",
+   "date": "2026-12-12",
+   "author": "奇妙故事局",
+   "tags": [
+    "直播",
+    "行业观察",
+    "风险"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6a4795c43fb7233cbf433e5a",
+   "duration": "38分",
+   "words": 12446,
+   "file": "transcripts/live_host_gray_industry.txt"
+  },
+  {
+   "slug": "low_energy_daily_living",
+   "title": "Vol. 186 从一餐一饭开始，找回对生活的掌控感：低精力人的纯过日子指南",
+   "date": "2026-12-12",
+   "author": "钱婧老师的会客厅",
+   "tags": [
+    "过日子",
+    "通勤",
+    "职场"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6af3f7e83caef3b52f54092b",
+   "duration": "1小时12分",
+   "words": 20573,
+   "file": "transcripts/low_energy_daily_living.txt"
+  },
+  {
+   "slug": "meaningful_work_20pct",
+   "title": "Vol.196 上这个班，有意义的工作只有20%，但够我撑下去了",
+   "date": "2026-12-12",
+   "author": "体制内 | 小职员们的聊天局",
+   "tags": [
+    "体制内",
+    "职场心态",
+    "理想主义"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6b0c3faa4f8498e1dc59775d",
+   "duration": "1小时11分",
+   "words": 20939,
+   "file": "transcripts/meaningful_work_20pct.txt"
+  },
+  {
+   "slug": "memory_palace_brain",
+   "title": "059. 我也想拥有一个过目不忘的脑子！",
+   "date": "2026-12-12",
+   "author": "鼠一鼠二",
+   "tags": [
+    "记忆",
+    "认知",
+    "学习"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6b1501521cf81347ed83fe24",
+   "duration": "48分",
+   "words": 19282,
+   "file": "transcripts/memory_palace_brain.txt"
+  },
+  {
+   "slug": "no_substitute_longterm",
+   "title": "长期主义消费，那些没有平替的好东西，还是值得入手",
+   "date": "2026-12-12",
+   "author": "中年少女坦白局",
+   "tags": [
+    "消费",
+    "长期主义",
+    "生活"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/67fbcdfb59699d74dc73577c",
+   "duration": "41分",
+   "words": 12187,
+   "file": "transcripts/no_substitute_longterm.txt"
+  },
+  {
+   "slug": "shanghai_bread_1000",
+   "title": "03.吃掉1000+个面包，聊点关于上海面包的大实话",
+   "date": "2026-12-12",
+   "author": "再吃一口 one more BITE",
+   "tags": [
+    "上海",
+    "面包",
+    "消费"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/661fea4e5dae7932c62a5b40",
+   "duration": "1小时02分",
+   "words": 20170,
+   "file": "transcripts/shanghai_bread_1000.txt"
+  },
+  {
+   "slug": "you_can_but_i_cant",
+   "title": "169. 我老公在车上换裤子，同为男性的你也必须下车：因为你可以，但我不可以！",
+   "date": "2026-12-12",
+   "author": "浪里个浪！",
+   "tags": [
+    "边界感",
+    "人情",
+    "亲密关系"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6b10fa2a8b841ef58e5236d3",
+   "duration": "1小时16分",
+   "words": 27941,
+   "file": "transcripts/you_can_but_i_cant.txt"
+  },
   {
    "slug": "channel_private_label_hema_sam",
    "title": "78. 当盒马山姆大卖自有品牌，渠道和品牌是敌是友？",
@@ -10,7 +145,8 @@
    "tags": [
     "零售",
     "自有品牌",
-    "渠道"
+    "渠道",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/69ef914839e27ffab24114e9",
    "duration": "1小时03分",
@@ -31,6 +167,22 @@
    "duration": "1小时14分",
    "words": 23836,
    "file": "transcripts/japan_cn_ecommerce_shipping.txt"
+  },
+  {
+   "slug": "post_realty_china_economy_os",
+   "title": "我们已经进入“后房地产时代”：中国经济的下一套“操作系统”会是什么？",
+   "date": "2026-12-01",
+   "author": "墙裂坛",
+   "tags": [
+    "经济",
+    "房地产",
+    "范式",
+    "醍醐灌顶"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6adb136897726cd46756894d",
+   "duration": "1小时02分",
+   "words": 20003,
+   "file": "transcripts/post_realty_china_economy_os.txt"
   },
   {
    "slug": "japan_chain_restaurants_top10",
@@ -78,21 +230,6 @@
    "file": "transcripts/low_desire_shanghai_3k.txt"
   },
   {
-   "slug": "post_realty_china_economy_os",
-   "title": "我们已经进入“后房地产时代”：中国经济的下一套“操作系统”会是什么？",
-   "date": "2026-11-29",
-   "author": "墙裂坛",
-   "tags": [
-    "经济",
-    "房地产",
-    "范式"
-   ],
-   "url": "https://www.xiaoyuzhoufm.com/episode/6adb136897726cd46756894d",
-   "duration": "1小时02分",
-   "words": 20003,
-   "file": "transcripts/post_realty_china_economy_os.txt"
-  },
-  {
    "slug": "anthropic_trillion_ipo",
    "title": "Anthropic万亿IPO：一场AI狂欢，还是泡沫破裂前的最后盛宴？",
    "date": "2026-11-21",
@@ -130,7 +267,8 @@
    "tags": [
     "人口",
     "生育",
-    "社会"
+    "社会",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/6addb89ac96c8942ec11de78",
    "duration": "1小时06分",
@@ -250,7 +388,8 @@
    "tags": [
     "神话",
     "文化",
-    "女性主义"
+    "女性主义",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/6ae22cf797726cd467594ef9",
    "duration": "1小时12分",
@@ -735,7 +874,8 @@
    "tags": [
     "家庭财商",
     "投资",
-    "亲子沟通"
+    "亲子沟通",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/6ac77fd3e742e36efcbfdde6",
    "duration": "1小时29分",
@@ -846,7 +986,8 @@
     "职场",
     "心态",
     "工作方法",
-    "自我管理"
+    "自我管理",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/6aa8dbbb129fe965d332c0a3",
    "duration": "2小时4分",
@@ -892,7 +1033,8 @@
    "tags": [
     "文化",
     "表达",
-    "生活"
+    "生活",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/6aa16292492687f6aad76f44",
    "duration": "1小时14分",
@@ -1012,7 +1154,8 @@
    "tags": [
     "社交",
     "技巧",
-    "心态"
+    "心态",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/6a69b08ab581962ce2bd4da5",
    "duration": "46分",
@@ -1132,7 +1275,8 @@
    "tags": [
     "思考",
     "认知",
-    "学习"
+    "学习",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/6a92457ca0210c197dc9eb9a",
    "duration": "46分",
@@ -1587,7 +1731,8 @@
    "date": "2026-08-19",
    "author": "张小珺Jùn｜商业访谈录",
    "tags": [
-    "播客"
+    "播客",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/6a7cbeb017676351c5710266",
    "duration": "3小时36分",
@@ -2934,7 +3079,8 @@
    "tags": [
     "产品经理",
     "求职",
-    "简历"
+    "简历",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/61589826ae1d32c4f86c1933",
    "duration": "30分钟",
@@ -3084,7 +3230,8 @@
    "tags": [
     "心理学",
     "行为经济学",
-    "认知科学"
+    "认知科学",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/69e576c91d989496e70382ca",
    "duration": "1小时56分",
@@ -3249,7 +3396,8 @@
    "tags": [
     "商业",
     "科技",
-    "趋势"
+    "趋势",
+    "醍醐灌顶"
    ],
    "url": "https://www.xiaoyuzhoufm.com/episode/6a2be5da43a22a695582ad20",
    "duration": "3小时01分",

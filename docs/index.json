@@ -1,5 +1,140 @@
 [
   {
+    "date": "2026-12-12",
+    "filename": "memory_palace_brain-总结.svg",
+    "title": "059. 我也想拥有一个过目不忘的脑子！",
+    "summary": "记忆宫殿是位置记忆法：把信息编码成荒诞画面，按熟悉空间路线存放。适合已知元素、陌生顺序，不适合海量单词和日常过目不忘。",
+    "tags": [
+      "记忆",
+      "认知",
+      "学习"
+    ],
+    "url": "https://www.xiaoyuzhoufm.com/episode/6b1501521cf81347ed83fe24",
+    "duration": "48分",
+    "svg_height": 5033,
+    "author": "鼠一鼠二"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "you_can_but_i_cant-总结.svg",
+    "title": "169. 我老公在车上换裤子，同为男性的你也必须下车：因为你可以，但我不可以！",
+    "summary": "举牌题摊开日常边界：毛巾、公用洗衣机、当众换衣服争卫生和场合；AA、代购、群收款、临时加人要先说清。主动报备和查岗不是一回事。",
+    "tags": [
+      "边界感",
+      "人情",
+      "亲密关系"
+    ],
+    "url": "https://www.xiaoyuzhoufm.com/episode/6b10fa2a8b841ef58e5236d3",
+    "duration": "1小时16分",
+    "svg_height": 8048,
+    "author": "浪里个浪！"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "shanghai_bread_1000-总结.svg",
+    "title": "03.吃掉1000+个面包，聊点关于上海面包的大实话",
+    "summary": "上海面包榜是按月扫店、多人试吃后的综合判断。好吃仍是第一标准，原料贴纸不能代替风格；排队通常不值得，社区店正在抬高基准线。",
+    "tags": [
+      "上海",
+      "面包",
+      "消费"
+    ],
+    "url": "https://www.xiaoyuzhoufm.com/episode/661fea4e5dae7932c62a5b40",
+    "duration": "1小时02分",
+    "svg_height": 6228,
+    "author": "再吃一口 one more BITE"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "coldwar_wild_science-总结.svg",
+    "title": "3T开开眼｜漫谈美苏冷战期间，诞生的那些离谱科研项目 Vol.119",
+    "summary": "冷战前期军备少约束：核动力巡航、营级核炮弹、和平核爆、动物制导、太空核爆都被试过。能做不等于该部署；有档案项目和都市传说要分开。",
+    "tags": [
+      "冷战",
+      "科技史",
+      "核与太空"
+    ],
+    "url": "https://www.xiaoyuzhoufm.com/episode/6b0c35ea4f8498e1dc59648b",
+    "duration": "1小时32分",
+    "svg_height": 8259,
+    "author": "3T电波"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "latin_america_geo_lit-总结.svg",
+    "title": "01. 荒原、雨林与权力：拉美小说里的地理、地缘与文学",
+    "summary": "拉美小说先读成证词：安第斯、雨林、沼泽和港口把大陆切成互不相通的单元，外部资本与冷战话语再从缝隙进入。四本书写出崩塌、等待与掠夺。",
+    "tags": [
+      "拉美文学",
+      "地理",
+      "地缘"
+    ],
+    "url": "https://www.xiaoyuzhoufm.com/episode/6b06b163a9729368a41aba6e",
+    "duration": "1小时09分",
+    "svg_height": 5073,
+    "author": "小小银河"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "low_energy_daily_living-总结.svg",
+    "title": "Vol. 186 从一餐一饭开始，找回对生活的掌控感：低精力人的纯过日子指南",
+    "summary": "低精力先稳住身体、作息和一餐一饭。过日子是生产行为；通勤会被双重记账却无人买单。想换日子要做价值排序，原地幸福不等于摆烂。",
+    "tags": [
+      "过日子",
+      "通勤",
+      "职场"
+    ],
+    "url": "https://www.xiaoyuzhoufm.com/episode/6af3f7e83caef3b52f54092b",
+    "duration": "1小时12分",
+    "svg_height": 7167,
+    "author": "钱婧老师的会客厅"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "meaningful_work_20pct-总结.svg",
+    "title": "Vol.196 上这个班，有意义的工作只有20%，但够我撑下去了",
+    "summary": "低谷时先别自暴自弃；不想干的八成活先交差，真正想干的两成做到最好。更关键的是切断「我当年更惨」的代际传递，理想主义要落到眼前工作。",
+    "tags": [
+      "体制内",
+      "职场心态",
+      "理想主义"
+    ],
+    "url": "https://www.xiaoyuzhoufm.com/episode/6b0c3faa4f8498e1dc59775d",
+    "duration": "1小时11分",
+    "svg_height": 5040,
+    "author": "体制内 | 小职员们的聊天局"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "no_substitute_longterm-总结.svg",
+    "title": "长期主义消费，那些没有平替的好东西，还是值得入手",
+    "summary": "降级消费解决不了高频、贴身、会反噬身体的东西。标准是按使用年限和身体反馈摊销，而不是按吊牌价做道德判断。",
+    "tags": [
+      "消费",
+      "长期主义",
+      "生活"
+    ],
+    "url": "https://www.xiaoyuzhoufm.com/episode/67fbcdfb59699d74dc73577c",
+    "duration": "41分",
+    "svg_height": 5048,
+    "author": "中年少女坦白局"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "live_host_gray_industry-总结.svg",
+    "title": "💰 | 擦边女主播编导亲述:关于媚男、洗钱和灰色交易",
+    "summary": "编导拆解擦边直播招人与流水门槛：捧成网红话术、长合同绑定、情绪消费。表面是娱乐陪伴，底层叠着头部流水和灰色资金风险。",
+    "tags": [
+      "直播",
+      "行业观察",
+      "风险"
+    ],
+    "url": "https://www.xiaoyuzhoufm.com/episode/6a4795c43fb7233cbf433e5a",
+    "duration": "38分",
+    "svg_height": 4797,
+    "author": "奇妙故事局"
+  },
+  {
     "date": "2026-12-01",
     "filename": "post_realty_china_economy_os-总结.svg",
     "title": "我们已经进入“后房地产时代”：中国经济的下一套“操作系统”会是什么？",

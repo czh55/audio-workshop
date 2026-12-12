@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="8259" viewBox="0 0 1320 8259">
+  <foreignObject x="0" y="0" width="1320" height="8259">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:20px;font-weight:700;color:#334155;margin-bottom:12px}
+p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul,ol{padding-left:24px;margin:8px 0}
+li{font-size:15px;line-height:1.8;color:#475569;margin-bottom:6px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px}
+.tag-blue{background:#dbeafe;color:#1e40af}
+.tag-green{background:#d1fae5;color:#065f46}
+.tag-orange{background:#ffedd5;color:#9a3412}
+.tag-purple{background:#ede9fe;color:#6b21a8}
+.tag-red{background:#fee2e2;color:#991b1b}
+.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:12px 0 20px}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:20px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline{background:#fff;border-radius:16px;padding:24px 28px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline h3{color:#1e40af;margin-bottom:12px}
+.timeline-item{display:flex;align-items:baseline;padding:8px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:14px;font-weight:700;color:#3b82f6;min-width:70px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:15px;color:#475569}
+.map{background:#fff;border-radius:20px;padding:36px;margin-bottom:28px;box-shadow:0 4px 24px rgba(0,0,0,0.06)}
+.map h2{font-size:24px;margin-top:0;border-bottom:none;padding-bottom:0}
+.diagram{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;padding:20px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:16px;padding:20px 28px;text-align:center;min-width:160px;font-weight:700;font-size:16px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border-color:#6ee7b7;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border-color:#fdba74;color:#9a3412}
+.arrow{font-size:24px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:20px 24px;border-radius:12px;margin-bottom:24px}
+.correction h3{color:#92400e;margin-bottom:8px}
+.correction p{color:#92400e;font-size:15px}
+.section{margin-bottom:32px}
+.sec-title{font-size:22px;font-weight:700;color:#1e40af;margin-bottom:16px;padding-left:16px;border-left:4px solid #3b82f6}
+.card{background:#fff;border-radius:16px;padding:32px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,0.06);border-left:5px solid #3b82f6}
+.card.card-green{border-left-color:#10b981}
+.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}
+.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+.card .highlight{background:#fef3c7;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#92400e;border-left:4px solid #f59e0b}
+.card .quote{background:#f8fafc;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#64748b;border-left:4px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 14px;border-radius:10px;margin:8px 0;font-size:14px;color:#166534}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.speaker{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;margin-right:8px}
+.speaker-host{background:#dbeafe;color:#1e40af}
+.speaker-guest{background:#ede9fe;color:#6b21a8}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af;border-bottom:2px solid #cbd5e1}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+tr:nth-child(even) td{background:#fafbfc}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{font-size:26px;font-weight:800;margin-top:0;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.2);color:#fff}
+.conclusion h3{font-size:18px;font-weight:700;color:rgba(255,255,255,0.9);margin:20px 0 10px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,0.9);font-size:15px}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      <div class="container">
+
+<a class="source-link" href="https://www.xiaoyuzhoufm.com/episode/6b0c35ea4f8498e1dc59648b">原始播客链接</a>
+<h1>3T开开眼｜漫谈美苏冷战期间，诞生的那些离谱科研项目 Vol.119</h1>
+<div class="meta">
+  <span class="tag tag-blue">3T电波</span>
+  <span class="tag tag-purple">冷战科研 / 核与太空</span>
+  <span class="tag tag-orange">约92分钟</span>
+  <span class="tag tag-green">达威</span>
+  <span class="tag tag-gray">漫谈</span>
+</div>
+
+<div class="summary-line">
+冷战前期军备几乎不受约束：双方怕对方先动手，于是把核动力、核脉冲、动物制导、太空核爆都拿来试。很多项目技术上「能做」，却因污染、决策失控、条约或电子技术替代而停掉。真正留下的，往往是后来的太空探索、深钻样本和少数仍在服役的海洋哺乳动物部队。读这期时要把「有档案的项目」和「都市传说」分开。
+</div>
+
+<div class="timeline">
+  <h3>关键时间轴</h3>
+  <div class="timeline-item"><span class="timeline-time">03:05</span><span class="timeline-text">冷战被核阴云罩住，节目从核弹还能干什么讲起</span></div>
+  <div class="timeline-item"><span class="timeline-time">04:01</span><span class="timeline-text">美国冥王星计划：核动力巡航导弹，发动机试车成功后取消</span></div>
+  <div class="timeline-item"><span class="timeline-time">09:02</span><span class="timeline-text">大卫·克罗克特核无后坐力炮：发射权下放到营级，十年后退役</span></div>
+  <div class="timeline-item"><span class="timeline-time">12:51</span><span class="timeline-text">猎户座：用连续核爆脉冲把飞船「崩」向火星</span></div>
+  <div class="timeline-item"><span class="timeline-time">18:59</span><span class="timeline-text">苏联和平核爆：恰甘湖成水库，气井大火最后靠地下核爆封堵</span></div>
+  <div class="timeline-item"><span class="timeline-time">28:07</span><span class="timeline-text">古巴导弹危机中的 B-59：三名军官里一票反对，核鱼雷没有发射</span></div>
+  <div class="timeline-item"><span class="timeline-time">33:54</span><span class="timeline-text">声学猫：手术改装加长期训练，第一次实战失败后取消</span></div>
+  <div class="timeline-item"><span class="timeline-time">38:51</span><span class="timeline-text">白鸽计划：用训练过的鸽子给早期火箭做制导，后被电子技术取代</span></div>
+  <div class="timeline-item"><span class="timeline-time">44:36</span><span class="timeline-text">美苏海豚部队：扫雷、港口警戒，至今仍有延续</span></div>
+  <div class="timeline-item"><span class="timeline-time">56:38</span><span class="timeline-text">海星一号高空核爆验证电磁脉冲，并促成禁止太空核试验</span></div>
+  <div class="timeline-item"><span class="timeline-time">01:02:18</span><span class="timeline-text">西福特计划：铜针人造电离层，通信成功但带宽迅速衰减</span></div>
+  <div class="timeline-item"><span class="timeline-time">01:06:06</span><span class="timeline-text">宇宙 954：核反应堆卫星失控坠入加拿大</span></div>
+  <div class="timeline-item"><span class="timeline-time">01:14:19</span><span class="timeline-text">莫霍计划与科拉超深钻孔：往地底竞赛，留下平台技术和最深纪录</span></div>
+</div>
+
+<div class="map">
+  <h2>核心脉络</h2>
+  <div class="diagram">
+    <div class="node-orange">核威慑先动手恐惧</div>
+    <div class="arrow">→</div>
+    <div class="node">技术能做就先立项</div>
+    <div class="arrow">→</div>
+    <div class="node">污染 / 失控 / 条约叫停</div>
+    <div class="arrow">→</div>
+    <div class="node-green">少数遗产留给今天</div>
+  </div>
+</div>
+
+<div class="correction">
+  <h3>⚠ 常见误解 / 认知纠偏</h3>
+  <p>这期不是武器说明书，也不是把冷战项目一律当成笑话。主持人强调：很多项目放在当时的舆论竞赛里「也算合适」，放到今天才显得离谱。另外要把三类内容分开：有地面试车、列装或条约记录的项目；效果被后来检测推翻的「和平利用」；以及精神控制、双头犬、换头一类流传很广、档案并不扎实的传说。科拉钻孔的「地狱之门」怪声属于传闻，正式中止原因是技术、资金和政治条件。</p>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">把门槛降下来的核应用</h2>
+
+  <div class="card">
+    <h3>冥王星计划：能一直飞，却一路带污染</h3>
+    <p><b>在讲什么：</b>美国设想一种长时间在空中待命的核动力巡航导弹。普通火箭航程和滞空时间不够，就把类似发电站的核反应堆装上导弹，追求接近无限的射程、数月巡航，以及超低空超音速突防。1957 年立项。地面试车方面，1961 年缩比发动机成功，1964 年全功率发动机也成功。</p>
+    <p><b>关键理解：</b>地面反应堆靠厚屏蔽防泄漏。导弹体积装不下这些屏蔽，设计等于边飞边排放放射性粉尘，航线本身就成为污染带。更直接的问题是：它必须先飞过己方和盟国领空，加拿大也会沾边。验证证明技术可行，但作战上不实用。1964 年 7 月官方以没有实际作战需求为由取消，当时已花费约两亿美元。</p>
+    <p><b>怎么用：</b>评估高风险项目时，把「发动机能不能转」和「整条航线谁来承担代价」分开问。只做前者，会得到一个能做但不该用的系统。</p>
+    <div class="highlight">原文依据：[05:44] 导弹装不下屏蔽层；[07:54] 技术可行仍因代价取消。</div>
+    <p><b>方法边界：</b>核动力后来在潜艇、部分航天电源上另有路径。冥王星的失败针对的是无屏蔽、持续巡航的武器化方案。</p>
+  </div>
+
+  <div class="card card-orange">
+    <h3>⚠ 营级核炮弹：把核决定权交给最前线</h3>
+    <p><b>原因：</b>大卫·克罗克特是真正列装过的武器。无后坐力炮发射小型核弹，班组三人操作，射程大约两到四公里。部署在西德一线，用来挡住苏联坦克集群。生产约两千一百套。总统看过试验后直接部署。最大问题是发射权限下放到营级，基层军官可以自行决定打不打。</p>
+    <div class="pitfall">战略核武器通常要多方制衡、集体决策。营长若为战功或慌乱出手，门槛会被降到个人判断。也有人把它叫自杀武器：距离近，核爆可能伤到发射方自己。</div>
+    <p><b>解法：</b>后来因决策风险和实战效果存疑，1971 年前后迅速退役，服役大约十年，并未实战发射。威慑如果建立在「前线随时能按」上，威慑本身就会变成事故源。</p>
+    <p><b>严重程度：</b>致命。这是冷战把核战争门槛降得最低的一类设计。</p>
+    <div class="relation">和后面 B-59 的对照：核鱼雷同样把「战争是否已经开始」的判断压到现场军官；差别是潜艇上还留着三人一致才能发射的刹车。</div>
+  </div>
+
+  <div class="card">
+    <h3>猎户座：核脉冲推进在物理上说得通，条约把它按住了</h3>
+    <p><b>在讲什么：</b>普通化学火箭要飞得更快，就得多带燃料，燃料又让火箭更重，形成死循环。猎户座设想一艘约四千吨的飞船，底部是厚推板，携带大量小型核装置，一次次在板后起爆，靠脉冲把飞船推走。真空里一次加速后可以滑很久。计算认为约 125 天可到火星，速度可到每秒约 72 公里。</p>
+    <p><b>关键理解：</b>炸药模型验证过「爆炸能把东西推起来」，试验飞行器曾被推到一百多米。但近地阶段仍要起爆，放射性沉降可能落回地面。1963 年《部分禁止核试验条约》禁止大气层、外空、水下核试验，项目被条约直接打断。概念却留到今天：深空航行仍常讨论核脉冲一类高比冲方案。载人则很难，因为瞬时加速度可达几十到上百倍重力。</p>
+    <div class="quote">「先达成目标，方式可以再迭代。」冷战科技项目常见这个顺序。</div>
+    <p><b>适用边界：</b>无人深空探测可以继续讨论这类概念；载人、近地和条约约束下的核爆推进，不是同一件事。</p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">苏联的「和平核爆」和一次差点按下的按钮</h2>
+
+  <div class="card">
+    <h3>恰甘湖和气井大火：演示成功，不等于风险结束</h3>
+    <p><b>在讲什么：</b>苏联核技术难与美国比精，但弹头数量多，维护和到期处理极贵。和平核爆计划试图把核爆用到挖水库、修路、灭火。1965 年 1 月 15 日，哈萨克草原上引爆一枚装置，炸出直径约 430 米、深约 100 米的坑，建成恰甘湖，库容后来扩到约 1700 万立方米。为证明水能用，中型机械工业部部长在蓄水后下去游泳。1990 年国际原子能机构检测，当地仍有放射性残留。</p>
+    <p><b>关键理解：</b>这类和平核爆苏联做过约 120 次，选点多在无人区。1960 年代乌兹别克乌尔塔布拉克气田井喷，火焰高达约七十米，日喷气量相当于一座中型城市用量，常规封堵失败，烧了约三年。最后在旁侧斜井把特制核装置放到失控井附近，用混凝土封井后地下起爆，约 23 秒后火灭：核爆熔融岩层并靠压力堵住通道。同类事故后来又用过。2010 年墨西哥湾漏油时，有俄方提出类似方案，美方没有采用，善后总花费后来达到数百亿美元量级。</p>
+    <p><b>怎么用：</b>看「部长游泳」「两千万就能堵住」这类说法时，先问检测数据和长期污染，而不是只看当场火灭没灭、人下没下水。</p>
+    <div class="highlight">原文依据：[20:50] 1990 年仍检出残留；[24:26] 气井灭火被当作相对成功案例，但仍有地震和当量控制问题。</div>
+  </div>
+
+  <div class="card card-purple">
+    <h3><span class="speaker speaker-host">主持人评述</span>B-59：差的不是武器，是一票反对</h3>
+    <p><b>在讲什么：</b>1962 年 10 月 27 日古巴导弹危机期间，苏联潜艇 B-59 携带核鱼雷。艇长被授权：若战争爆发，可自行决定攻击美军港口或舰队。鱼雷当量约一万吨 TNT，接近广岛弹的三分之二。潜艇被美驱逐舰发现并遭深水炸弹驱赶，必须上浮才能通信，艇内无法确认岸上是否已开战。三名有权军官投票，两人同意发射，一人反对。规则要求三人一致，鱼雷没有射出。</p>
+    <p><b>关键理解：</b>反对者的理由很具体：无法确认战争是否已经开始；一旦发射，战争就真的开始了。主持人把它看成人类距离全球核战争最近的几次之一。危机之后，双方才更愿意把较劲转到其他科技领域。1963 年禁试条约之后，核试验的野蛮生长开始被按住。</p>
+    <div class="quote">「我没法确定战争是不是真的开始，但我一旦发射这颗鱼雷，那战争就真的开始了。」</div>
+    <p><b>适用边界：</b>这个故事说明现场误判如何放大。它不提供任何武器操作信息；可带走的是决策规则：高后果行动必须能被一票否决拦住。</p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">动物不是小号无人机</h2>
+
+  <div class="card card-orange">
+    <h3>⚠ 声学猫：硬件能装上，行为管不住</h3>
+    <p><b>原因：</b>六十年代没有成熟无人机，中情局设想用猫潜入苏联人员附近窃听。活猫被植入麦克风、发射机、天线和电池，并训练多年，研发加训练耗资约一千五百万到两千万美元。实验室里猫能到处走，窃听效果也被认为不错。</p>
+    <div class="pitfall">第一次实战放到苏联使馆人员常去的公园附近后，流传说法一种是猫被小吃摊吸引走开，另一种是过马路被车撞。细节未完整披露，但项目随即取消，理由是不实用。改装和训练改变不了猫强烈的自我意识。</div>
+    <p><b>解法：</b>回看时，真正的难点是行为控制，而不是把零件做小。狗虽更好训练，却是军事符号，容易被注意。后来同类任务更多交给无人机：指令明确，不必赌动物当天的兴趣。</p>
+    <p><b>严重程度：</b>可忽略作战价值，但说明「装置成功」不等于「任务成功」。</p>
+  </div>
+
+  <div class="card">
+    <h3>白鸽计划：电子技术到来前，活体也能当制导回路</h3>
+    <p><b>在讲什么：</b>二战时火箭落点不准。心理学家斯金纳提出用鸽子认目标。鸽子经食物奖励学会啄屏幕上的特定形状；弹头里放三只鸽子，各自看导引头送来的图像，啄偏了就带动舵面修正。三只鸽子按多数决，防止单只乱啄。国会和国防部批准，试验据说精度不差。1944 年因更高优先级项目暂停；1948 年海军因电子计算机还大到装不进导弹而重启；1953 年电子技术上来后再次终止。</p>
+    <p><b>关键理解：</b>它合理，是因为当时没有更好的小型制导计算机。它科幻，是因为把生物识别直接接进飞行控制。量产困难在于训练成本和效率，不是「鸽子会不会飞」——鸽子并不需要飞出弹头。</p>
+    <div class="relation">和声学猫的差别：鸽子被关在舱里执行单一识别动作，可控性高于放出去的猫；和海豚的差别是，电子制导一旦可用，鸽子立刻失去不可替代性。</div>
+  </div>
+
+  <div class="card card-green">
+    <h3>海豚部队是这期里少数活到今天的动物项目</h3>
+    <p><b>在讲什么：</b>1959 年美军启动海洋哺乳动物计划，训练海豚、海狮等识别水雷、港口警戒、水下打捞、给潜水员递工具。海豚有生物声呐，智力足以执行简单命令。越南金兰湾、海湾战争、2003 年伊拉克港口都有部署记录。主持人认为水下感知精度至今仍难被普通探测器完全替代，项目没有停。</p>
+    <p><b>关键理解：</b>苏联听闻后也建海豚部队，克里米亚先有研究船只减阻的水族馆，后成立秘密分队。训练贵、成材率不稳。苏联解体后设施一度转给乌克兰，改作辅助治疗和表演；2014 年克里米亚局势变化后，俄海军重新接手。公开招标里仍出现过采购海豚。另有白鲸水下侦察的传说，以及 2019 年挪威海域出现带背带白鲸的新闻，俄方未承认存在白鲸部队。</p>
+    <p><b>方法边界：</b>能用，不等于没有伦理成本。表演和军事训练都可能造成刻板行为和心理问题。动物保护压力也是这类项目难以大规模扩张的原因。</p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">太空：核爆、铜针、反应堆和一门炮</h2>
+
+  <div class="card">
+    <h3>海星一号证明高空核爆能毁卫星，也证明它分不清敌我</h3>
+    <p><b>在讲什么：</b>苏联先发射卫星，美国寻求反制。思路是不必精确命中：高空核爆的效应就能毁掉经过的卫星。1962 年 7 月 9 日海星一号在约 400 公里高度引爆约 1400 万吨当量装置。约 1400 公里外的夏威夷出现路灯损坏和停电，电磁脉冲伤害被第一次在有人地区验证。至少七颗卫星被毁，包括美国自己和盟国的，其中有早期通信卫星 Telstar 1。</p>
+    <p><b>关键理解：</b>试验成功推动了 437 计划：用雷神导弹搭载核弹头瞄准太空目标。1964 年具备作战能力，从未实战发射；1970 年前后封存，1975 年拆除。这是当时唯一实战化的核反卫星系统。今天反卫星更多走动能路线。当年选核，是因为动能拦截还打不准。代价是大范围空间污染，并直接推动 1963 年禁止外空核试验。地面核战争毁掉的是地表生态；高空核爆还会把伤害留在轨道环境里。</p>
+    <div class="highlight">原文依据：[58:03] 核爆范围太大，没法筛选目标；[59:49] 后来的反卫星系统不再依赖这种手段。</div>
+  </div>
+
+  <div class="card">
+    <h3>西福特计划：人造电离层能通话，但撑不久，还留下太空垃圾争议</h3>
+    <p><b>在讲什么：</b>远距离无线电依赖电离层反射。若核战争破坏电离层，广播和电台可能中断。1961 年美国启动西福特：卫星入轨后释放约 4.8 亿根长约 1.8 厘米、细如发丝的铜针，在约 3500 到 3800 公里高度形成环状针云，当作人工反射层。首次发射针没有散开；1963 年第二次成功，地面天线完成远距离通信试验。刚散布时带宽一度尚可，几天内迅速下降到几乎不可用。约 1966 年针坠入大气层烧毁。即便如此，仍有国家抗议太空垃圾威胁后来的卫星。计划取消。</p>
+    <p><b>怎么用：</b>应急通信方案要同时看三件事：能不能通、能通多久、会不会污染后来者的轨道。只展示第一次通话成功，会高估项目价值。</p>
+  </div>
+
+  <div class="card card-orange">
+    <h3>⚠ 宇宙 954：核电源卫星掉下来，就是跨境污染事故</h3>
+    <p><b>原因：</b>海洋军事侦察雷达耗电大，太阳能不够，苏联在部分卫星上装核反应堆。设计是任务结束后把反应堆舱推到更高废弃轨道，仪器舱再返回。1977 年底宇宙 954 分离失败，美国北美防空系统发现轨道突然升高。1978 年 1 月 24 日整星带着反应堆再入，残骸落在加拿大西北部，覆盖区域很广。加方组织搜集碎片，并索赔。最终苏加协商赔偿约 300 万美元。</p>
+    <div class="pitfall">主持人称之为人类历史上最著名、也几乎是唯一一次太空核事故。那些被推到高轨道的反应堆后来如何处置，公开信息很少，等于长期悬在轨道上的风险。</div>
+    <p><b>解法：</b>高风险电源不能只设计「正常情况下推走」，还要覆盖分离失败时的再入后果。跨境坠落会从技术故障变成外交和赔偿问题。</p>
+    <p><b>严重程度：</b>致命级别的环境与外交事故。</p>
+  </div>
+
+  <div class="card">
+    <h3>礼炮三号带炮上天，更多是在打舆论战</h3>
+    <p>1974 年礼炮三号与空间站舱段对接，携带一门 23 毫米机关炮，试验太空中能否开炮。1975 年 1 月进行了人类首次太空火炮射击，共三次，具体目标至今保密。主持人的判断是：苏联在后续航天竞赛中感到压力，带炮是展示「我有反击能力，别靠近」。导弹危机之后，很多动作首先是做给对方看。美国在阿波罗之前，也曾设想在月球引爆核装置，让全世界抬头就能看见，同样是舆论竞赛逻辑。这类项目「做成了」和「值得做」要分开。</p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">往地底走：竞赛也能留下科学遗产</h2>
+
+  <div class="card card-green">
+    <h3>莫霍计划停在预算，科拉钻孔停在温度和钻杆</h3>
+    <p><b>在讲什么：</b>地表和天空争完之后，双方转向地球内部。1957 年海洋物理学家沃尔特·蒙克提出打穿莫霍面，取样地壳与地幔交界。美国选择从深海海底开钻，因为那里地壳更薄。1961 年钻探船在墨西哥外海作业，从水深约 3600 米的海底再钻约 170 米，取出一段岩芯，离莫霍面仍很远。越往下，压力、腐蚀和遥控难度上升，预算可能从一两千万涨到约 1.1 亿美元，国会以难有实际产出为由停掉。苏联在科拉半岛陆地超深钻，1970 年借列宁诞辰百年开钻，目标 15000 米。1979 年超过 9000 米，打破原纪录；1983 年过 12000 米后，井下温度和细长钻杆的控制问题变严重。1989 年停在 12262 米，此后六年只前进约 200 米。1992 年因技术、资金和政治条件中止。井口现被金属盖封住。</p>
+    <p><b>关键理解：</b>美国路线的遗产是海上钻井平台技术；苏联路线留下迄今最深垂直钻孔和岩芯样本。地底比太空、海底更难了解，因为环境更严苛。关于井下传出惨叫、因而封井的说法，是传闻；节目同时给出了更可核验的工程原因。</p>
+    <div class="action">读冷战科技史时，先问留下了什么可复用的方法或数据，再问项目有没有达到最初口号。</div>
+  </div>
+</div>
+
+<div class="card">
+  <h3>这些项目后来怎么收场</h3>
+  <table>
+    <tr><th>项目</th><th>当时要解决什么</th><th>为何停或为何留下</th><th>今天怎么读</th></tr>
+    <tr><td>冥王星核巡航</td><td>长时间空中核待命</td><td>能试车，但航线污染不可接受</td><td>技术可行不等于可部署</td></tr>
+    <tr><td>大卫·克罗克特</td><td>前沿反坦克核火力</td><td>决策权过低，退役</td><td>核门槛不能下放到营级</td></tr>
+    <tr><td>猎户座</td><td>缩短地火航行</td><td>被禁试条约打断，概念仍在</td><td>无人深空可讨论，载人另论</td></tr>
+    <tr><td>和平核爆</td><td>施工、灭火、消耗库存</td><td>短期有效，长期残留</td><td>演示不能代替检测</td></tr>
+    <tr><td>声学猫 / 白鸽</td><td>窃听与早期制导</td><td>行为不可控，或被电子技术取代</td><td>替代技术出现后要敢于停</td></tr>
+    <tr><td>海豚部队</td><td>水雷与港口</td><td>水下感知仍难完全替代</td><td>少数延续项目，伦理成本仍在</td></tr>
+    <tr><td>海星一号 / 437</td><td>反卫星</td><td>能毁星但无差别，条约后拆除</td><td>高空核爆会污染轨道环境</td></tr>
+    <tr><td>宇宙 954</td><td>核电源雷达侦察</td><td>分离失败，坠入加拿大</td><td>失败模式必须预先设计</td></tr>
+    <tr><td>莫霍 / 科拉</td><td>认识地球内部</td><td>一个停在预算，一个停在工程极限</td><td>竞赛也能留下样本和技术</td></tr>
+  </table>
+</div>
+
+<div class="card card-purple">
+  <h3>💡 心法：先问约束，再问想象力</h3>
+  <p><b>为什么重要：</b>冷战项目的共同冲动是「对方有，我也要有」「先做出来再说」。想象力推动了太空竞赛，也把核爆用到水库、气井、卫星和反卫星。约束一旦缺席，试车成功、部长游泳、第一次通话成功，都会被当成项目成立的证据。</p>
+  <div class="quote">「验证完了，这事可以，技术可行，就是觉得这个事可能代价太大。」</div>
+  <div class="action">怎么落地：看到任何「离谱但真实」的科技新闻，按四问检查——谁承担污染和事故，决策权在哪一层，有没有外部条约或检测，替代技术是否已经出现。</div>
+  <p><b>适用边界：</b>基础科学探索本身不必因为冷战背景就被否定。莫霍和科拉说明，同一竞赛逻辑也可以留下对后来者有用的数据。要否定的是把威慑和宣传置于可居住环境之上。</p>
+</div>
+
+<div class="conclusion">
+  <h2>总结与行动</h2>
+  <h3>核心要点</h3>
+  <ul>
+    <li>冷战前期缺少军控，核与太空项目按「先做出来」推进。</li>
+    <li>冥王星、营级核炮弹、高空核爆，问题都出在代价和决策，而不只是能不能造。</li>
+    <li>和平核爆可以当场灭火、挖坑，长期残留要靠独立检测，不能靠游泳演示。</li>
+    <li>动物项目里，猫和鸽子被行为和电子技术淘汰，海豚因水下感知仍有位置。</li>
+    <li>有档案的工程项目，和地狱之门、精神控制一类传说，必须分开引用。</li>
+  </ul>
+  <h3>行动清单</h3>
+  <ol>
+    <li>若转述这期内容，每个项目先标：已列装、只试验、还是传闻。</li>
+    <li>评价核相关「和平利用」时，同时查找事后独立检测，而不是只引用当时宣传。</li>
+    <li>讨论高风险系统时，单独列出失败模式：分离失败、误判开战、权限过低。</li>
+    <li>把 1963 年禁试条约当作约束如何改变技术路线的例子，而不是背景板。</li>
+    <li>若继续查资料，优先核对项目本名：Pluto、Davy Crockett、Orion、Starfish Prime、West Ford、Cosmos 954、Mohole、Kola。</li>
+  </ol>
+  <h3>关键认知转变</h3>
+  <p>以前可能把这些项目只当成冷战笑话。现在更清楚：它们是约束缺席时的真实工程选择。可笑的是把演示当成安全，可怕的是把核决定权放到误判成本极高的现场。竞赛可以逼出技术，也可以逼出必须用条约按住的东西。</p>
+</div>
+
+<div class="footer">3T电波 · Vol.119 · 达威 · https://www.xiaoyuzhoufm.com/episode/6b0c35ea4f8498e1dc59648b · 根据转录稿整理（已校正 ASR：冥王星/戴维·克罗克特/斯金纳/宇宙954/西福特/莫霍/科拉）</div>
+
+</div>
+
+    </div>
+  </foreignObject>
+</svg>
