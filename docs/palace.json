@@ -798,6 +798,14 @@
      "hook": "没有平替的好东西按年摊销",
      "audio": true,
      "no": 87
+    },
+    {
+     "slot": "W-1-1",
+     "filename": "japan_bubble_lessons-总结.svg",
+     "kind": "podcast",
+     "hook": "泡沫破了，1000万房贷一分不少",
+     "no": 237,
+     "audio": true
     }
    ],
    "keywords": [
@@ -1786,6 +1794,14 @@
      "hook": "有意义的工作只有 20% 但够撑下去",
      "audio": true,
      "no": 195
+    },
+    {
+     "slot": "W-2-5",
+     "filename": "maoxuan_practice_theory-总结.svg",
+     "kind": "podcast",
+     "hook": "硬跑一个月膝盖废了，那不叫实践",
+     "no": 238,
+     "audio": true
     }
    ],
    "keywords": [
@@ -2491,6 +2507,30 @@
    "to": "changnei_zihe_rensheng-总结.svg",
    "type": "延伸",
    "note": "投资焦虑与资产配置"
+  },
+  {
+   "from": "japan_bubble_lessons-总结.svg",
+   "to": "post_realty_china_economy_os-总结.svg",
+   "type": "延伸",
+   "note": "日本泡沫破裂与中国后房地产时代的对照"
+  },
+  {
+   "from": "japan_bubble_lessons-总结.svg",
+   "to": "china-consumption-confidence-总结.svg",
+   "type": "因果",
+   "note": "资产预期松动之后，消费信心跟着下降"
+  },
+  {
+   "from": "maoxuan_practice_theory-总结.svg",
+   "to": "independent_thinking_outsource-总结.svg",
+   "type": "延伸",
+   "note": "认识必须自己实践检验，不能外包给现成答案"
+  },
+  {
+   "from": "maoxuan_practice_theory-总结.svg",
+   "to": "memory_palace_brain-总结.svg",
+   "type": "对立",
+   "note": "记住不等于会用：实践论要求回到现场验证"
   }
  ],
  "version": 1,

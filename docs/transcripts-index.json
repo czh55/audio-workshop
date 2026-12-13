@@ -1,7 +1,39 @@
 {
- "generated": "2026-12-12",
- "count": 229,
+ "generated": "2026-12-13",
+ "count": 231,
  "items": [
+  {
+   "slug": "japan_bubble_lessons",
+   "title": "日本泡沫经济启示录：被牺牲的那代人教了我们什么？",
+   "date": "2026-12-13",
+   "author": "宬园",
+   "tags": [
+    "日本",
+    "泡沫经济",
+    "就业",
+    "衰退"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/69e372541d989496e7eb2dd9",
+   "duration": "1小时04分",
+   "words": 19520,
+   "file": "transcripts/japan_bubble_lessons.txt"
+  },
+  {
+   "slug": "maoxuan_practice_theory",
+   "title": "长脑子了！毛选《实践论》告诉你：你想要，就得到！",
+   "date": "2026-12-13",
+   "author": "宬园",
+   "tags": [
+    "实践论",
+    "毛选",
+    "认知",
+    "学习方法"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6a9d43baf03e74ee6b05e515",
+   "duration": "43分",
+   "words": 12763,
+   "file": "transcripts/maoxuan_practice_theory.txt"
+  },
   {
    "slug": "coldwar_wild_science",
    "title": "3T开开眼｜漫谈美苏冷战期间，诞生的那些离谱科研项目 Vol.119",
