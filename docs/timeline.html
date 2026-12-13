@@ -1073,8 +1073,8 @@
 
       const $ = id => document.getElementById(id);
 
-      /** 播客主题分类：按标签/标题/摘要关键词归属（可多主题） */
-      const TOPIC_CATEGORIES = [
+      /** 播客主题分类：按标签/标题/摘要关键词归属（可多主题）；loadData 会用 palace.json 的房间关键词覆盖 */
+      let TOPIC_CATEGORIES = [
         { id: '科技·AI', keywords: ['AI','人工智能','大模型','科技','芯片','TPU','RAG','蒸馏','算法','编程','软件','互联网','云计算','模型','OpenAI','DeepSeek','智能体','机器人','传感器'] },
         { id: '汽车·出行', keywords: ['汽车','新能源','智能驾驶','电动车','电池','OTA','车贷','车展','Model Y','比亚迪','小鹏','特斯拉','智驾'] },
         { id: '商业·消费', keywords: ['商业','消费','品牌','零售','营销','创业','资本','投资','经济','溢价','义乌','增长','商业模式','公关','搞钱','深圳'] },
@@ -1236,6 +1236,15 @@
         } catch (e) {
           transcriptIndex = { count: 0, items: [] };
         }
+        try {
+          const resp = await fetch('palace.json');
+          if (!resp.ok) throw new Error('Failed');
+          const palace = await resp.json();
+          const cats = (palace.rooms || [])
+            .filter(function(r) { return !r.parent && r.category && (r.keywords || []).length; })
+            .map(function(r) { return { id: r.category, keywords: r.keywords }; });
+          if (cats.length) TOPIC_CATEGORIES = cats;
+        } catch (e) {}
         transcriptSlugSet = new Set(
           (transcriptIndex.items || []).map(function(i) { return i.slug; })
         );

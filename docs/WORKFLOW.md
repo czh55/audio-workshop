@@ -583,11 +583,30 @@ python3 scripts/build_palace.py --hooks /tmp/hooks.json
 ```
 
 脚本行为：
-- 新条目放进 `room` 指定的房间（不写 `room` 时按标签/标题/摘要关键词选房间，规则与 `timeline.html` 的 `TOPIC_CATEGORIES` 一致），追加到下一个空位点；房间满 72 格自动开「II」隔间
-- **已有位点、钩子、关系线、必记 3 条一律不动**（空间记忆不能挪），重复运行结果不变；`room` 只对首次放置生效
+- 新条目放进 `room` 指定的房间；不写 `room` 时按 `palace.json` 里各房间的 `keywords` 匹配（`timeline.html` 的主题筛选也读这一份），都不命中就进杂物间 `misc`
+- 追加到房间的下一个空位点，并分配永久编号 `no`；房间满 72 格自动在旁边开「II」隔间，由母房间直接开门连通
+- **已有位点、编号、钩子、关系线、必记 3 条一律不动**（空间记忆不能挪），重复运行结果不变；`room` 只对首次放置生效
 - 没提供钩子的新位点会写入 `【待补】标题` 占位，输出里 `pending_hooks` 提示数量，补写后再带 `--hooks` 跑一次即可
 
-房间 id：`hall` 入口大厅（专栏）· `tech-ai` · `auto` · `business` · `photo` · `travel` · `culture` · `growth` · `health` · `food` · `society` · `home` · `misc` 杂物间。
+房间 id：`hall` 入口大厅（专栏）· `tech-ai` · `auto` · `business` · `photo` · `travel` · `culture` · `growth` · `health` · `food` · `society` · `home` · `misc` 杂物间，以及之后新开的房间（以 `palace.json` 的 `route` 为准）。
+
+### 新类别：杂物间是孵化器
+
+杂物间只是暂存区，条目可以搬走。输出里出现这两类提示时，**必须在最终回复里告诉用户**：
+
+- `? 进了杂物间：标题`：该条没有对口房间
+- `* 建议新开房间：杂物间里有 N 条带「标签」标签`：同一标签积累到 3 条，值得单开一间
+
+用户确认开新房间后，一条命令完成开房间和搬家（杂物间里命中新关键词的条目自动搬进去）：
+
+```bash
+python3 scripts/build_palace.py --new-room acg --name "动漫·ACG 放映厅" --theme cinema --keywords 动漫,番剧,海贼王
+```
+
+- 新房间接在路线末尾，网格紧挨上一间并修好走廊；前端按 `theme` 名字自动配色，不用改代码
+- 然后在 `palace.json` 里给新房间写 `must_remember`（必记 3 条）
+- 给已有房间补了关键词后，可用 `--rehome-misc` 把杂物间里能归类的条目搬走
+- 单条分错房间：`--move "{slug}-总结.svg=food"`（显式人工纠正，会改变该条位置，慎用于已熟悉的旧条目）
 
 可选：在 `palace.json` 的 `links` 里补 1-2 条关系线（`type` 取 `因果` / `对立` / `延伸`）：
 

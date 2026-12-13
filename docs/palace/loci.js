@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { slotPose, themeColor, THEME_COLORS } from './rooms.js';
+import { slotPose, themeColor, themeHex } from './rooms.js';
 
 const FRAME_W = 1.3;
 const FRAME_H = 0.62;
@@ -34,7 +34,7 @@ function wrapLines(ctx, text, maxWidth, maxLines) {
 
 function drawHi(ctx, l, variant) {
   const { w, h } = HI;
-  const color = THEME_COLORS[l.room.theme] || '#94a3b8';
+  const color = themeHex(l.room.theme);
   const bg = ctx.createLinearGradient(0, 0, w, h);
   bg.addColorStop(0, '#0f172a');
   bg.addColorStop(1, new THREE.Color('#0f172a').lerp(new THREE.Color(color), 0.28).getStyle());
@@ -102,14 +102,15 @@ export class LociLayer {
     this.byFile = new Map();
     this.showAllLinks = false;
 
-    let seq = 0;
+    let running = 0;
     palace.rooms.forEach(room => {
       [...room.loci]
         .sort((a, b) => slotOrder(a.slot) - slotOrder(b.slot))
         .forEach(locus => {
           const item = itemsByFile.get(locus.filename);
           if (locus.kind === 'podcast' && !item) return;
-          seq += 1;
+          running += 1;
+          const seq = locus.no ?? running;
           const pose = slotPose(room, locus.slot);
           const l = {
             ...locus, room, seq, item, pose,

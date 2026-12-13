@@ -26,8 +26,16 @@ export const THEME_COLORS = {
   gym: '#f97316', kitchen: '#eab308', court: '#6366f1', studio: '#ec4899', attic: '#a8a29e',
 };
 
+/** 未登记的主题按名字散列出一个稳定的颜色，新房间不用改前端也有自己的色调 */
+export function themeHex(theme) {
+  if (THEME_COLORS[theme]) return THEME_COLORS[theme];
+  let h = 0;
+  for (const ch of String(theme)) h = (h * 31 + ch.codePointAt(0)) % 360;
+  return '#' + new THREE.Color().setHSL(h / 360, 0.6, 0.55).getHexString();
+}
+
 export function themeColor(theme) {
-  return new THREE.Color(THEME_COLORS[theme] || '#94a3b8');
+  return new THREE.Color(themeHex(theme));
 }
 
 export function roomCenter(room) {
@@ -64,21 +72,31 @@ function wallSide(dx, dz) {
 
 const OPPOSITE = { N: 'S', S: 'N', E: 'W', W: 'E' };
 
-/** 路线上相邻且网格相邻的房间之间开门、修走廊 */
+function adjacent(a, b) {
+  return Math.abs(a.grid[0] - b.grid[0]) + Math.abs(a.grid[1] - b.grid[1]) === 1;
+}
+
+/**
+ * 主路线上相邻且网格相邻的房间之间开门、修走廊；
+ * 贴在母房间旁边的隔间（parent）不进主路线，直接与母房间相连。
+ */
 export function computeConnections(rooms, route) {
   const byId = Object.fromEntries(rooms.map(r => [r.id, r]));
   const doors = Object.fromEntries(rooms.map(r => [r.id, new Set()]));
   const corridors = [];
-  for (let i = 0; i + 1 < route.length; i++) {
-    const a = byId[route[i]], b = byId[route[i + 1]];
-    if (!a || !b) continue;
+  const connect = (a, b) => {
     const dx = b.grid[0] - a.grid[0], dz = b.grid[1] - a.grid[1];
-    if (Math.abs(dx) + Math.abs(dz) !== 1) continue;
     const side = wallSide(dx, dz);
     doors[a.id].add(side);
     doors[b.id].add(OPPOSITE[side]);
     corridors.push({ a, b, axis: dx !== 0 ? 'x' : 'z' });
+  };
+  const attached = r => r.parent && byId[r.parent] && adjacent(r, byId[r.parent]);
+  const chain = route.map(id => byId[id]).filter(r => r && !attached(r));
+  for (let i = 0; i + 1 < chain.length; i++) {
+    if (adjacent(chain[i], chain[i + 1])) connect(chain[i], chain[i + 1]);
   }
+  rooms.filter(attached).forEach(r => connect(byId[r.parent], r));
   return { doors, corridors };
 }
 
@@ -312,11 +330,19 @@ export function buildProp(theme, color) {
       g.add(shade);
       break;
     }
-    default: {
+    case 'attic': {
       const crate = new THREE.MeshLambertMaterial({ color: '#92400e' });
       g.add(box(0.7, 0.7, 0.7, crate, -0.3, 0.35, 0));
       g.add(box(0.6, 0.6, 0.6, crate, 0.4, 0.3, 0.2));
       g.add(box(0.5, 0.5, 0.5, crate, -0.1, 0.95, 0.05));
+      break;
+    }
+    default: {
+      plinth();
+      const orb = new THREE.Mesh(new THREE.IcosahedronGeometry(0.42, 0), glow);
+      orb.position.y = 1.3;
+      orb.userData.spin = 0.5;
+      g.add(orb);
     }
   }
   return g;
@@ -331,7 +357,7 @@ export function buildRoomLabel(room, count) {
   ctx.fillStyle = 'rgba(11,17,32,0.82)';
   roundRect(ctx, 4, 4, 504, 120, 24);
   ctx.fill();
-  ctx.strokeStyle = THEME_COLORS[room.theme] || '#94a3b8';
+  ctx.strokeStyle = themeHex(room.theme);
   ctx.lineWidth = 6;
   ctx.stroke();
   ctx.fillStyle = '#f8fafc';

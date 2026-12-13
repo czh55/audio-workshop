@@ -1,4 +1,4 @@
-import { slotLabel, THEME_COLORS } from './rooms.js';
+import { slotLabel, themeHex } from './rooms.js';
 import { LINK_COLORS } from './loci.js';
 
 export const $ = id => document.getElementById(id);
@@ -19,7 +19,7 @@ export function openUrlFor(l) {
 }
 
 function roomColor(room) {
-  return THEME_COLORS[room.theme] || '#94a3b8';
+  return themeHex(room.theme);
 }
 
 /* ---------- 位点详情面板（数据层） ---------- */
@@ -114,8 +114,10 @@ export function renderRouteBar(palace, onPick) {
   const bar = $('routeBar');
   bar.innerHTML = palace.route.map((id, i) => {
     const room = palace.rooms.find(r => r.id === id);
+    const words = room.name.split(' ');
+    const label = room.parent ? `${words[0]} ${words[words.length - 1]}` : words[0];
     return `<button type="button" class="route-chip" data-room="${esc(id)}" style="--room:${roomColor(room)}">
-      <span class="route-no">${i + 1}</span>${esc(room.name.split(' ')[0])}<span class="route-count">${room.loci.length}</span></button>`;
+      <span class="route-no">${i + 1}</span>${esc(label)}<span class="route-count">${room.loci.length}</span></button>`;
   }).join('');
   bar.querySelectorAll('.route-chip').forEach(b => { b.onclick = () => onPick(b.dataset.room); });
 }
