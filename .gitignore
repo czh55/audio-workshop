@@ -24,6 +24,7 @@ docs/audio/.tmp_*
 *.json
 !docs/index.json
 !docs/topics.json
+!docs/palace.json
 !docs/en-index.json
 !docs/transcripts-index.json
 !docs/transcripts/*.json

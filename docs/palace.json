@@ -1,0 +1,2123 @@
+{
+ "rooms": [
+  {
+   "id": "hall",
+   "category": null,
+   "name": "入口大厅 · 专栏",
+   "theme": "hall",
+   "grid": [
+    0,
+    0
+   ],
+   "must_remember": [
+    "宫殿规则：空间固定、只增不挪，回忆时沿路线走一遍",
+    "每个位点挂一个荒诞画面，先想画面再想标题",
+    "专栏是跨房间的捷径，醍醐灌顶收录改写默认判断的那几期"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "醍醐灌顶-专栏.html",
+     "kind": "topic",
+     "topic_id": "tihu-guanding",
+     "hook": "听完就换操作系统的那几期"
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "定义决定对话-主持人的提问模式.html",
+     "kind": "topic",
+     "topic_id": "definition-dialogue-guide",
+     "hook": "定义 → 态度 → 行为 · 像换相机档位一样问"
+    },
+    {
+     "slot": "N-2-3",
+     "filename": "世界本质九条-出门决策清单.html",
+     "kind": "topic",
+     "topic_id": "world-essentials-guide",
+     "hook": "跨约 169 期站内总结蒸馏 · 9 条底层概念 · 5 问验真"
+    },
+    {
+     "slot": "N-2-4",
+     "filename": "表达技巧手册-站内播客的开口方法.html",
+     "kind": "topic",
+     "topic_id": "expression-skills-guide",
+     "hook": "社交 / 沟通 / 面试 / 家庭边界 · 28 条技巧 · 每条注明出处"
+    },
+    {
+     "slot": "N-2-5",
+     "filename": "topics/pregnancy/00-总目录.svg",
+     "kind": "topic",
+     "topic_id": "pregnancy-guide",
+     "hook": "丁香妈妈 × 卓正医疗"
+    },
+    {
+     "slot": "N-2-6",
+     "filename": "说服话术-从播客中学到的表达武器.html",
+     "kind": "topic",
+     "topic_id": "huashu-guide",
+     "hook": "跨 29 档播客 · 120 篇完整转录提炼 · 66 条真实话术"
+    },
+    {
+     "slot": "E-2-1",
+     "filename": "主播价值观-从播客原文中挖出的独特认知.html",
+     "kind": "topic",
+     "topic_id": "values-guide",
+     "hook": "跨 45 档播客 · 120 篇完整转录提炼 · 68 条真实观点"
+    },
+    {
+     "slot": "E-2-2",
+     "filename": "谈话氛围控制-从播客中学到的对话调频.html",
+     "kind": "topic",
+     "topic_id": "atmosphere-guide",
+     "hook": "跨 38 档播客 · 120 篇完整转录提炼 · 60 条真实技巧"
+    },
+    {
+     "slot": "E-2-3",
+     "filename": "有理说不赢-I人冲突与索赔手册.html",
+     "kind": "topic",
+     "topic_id": "conflict-claim-guide",
+     "hook": "被动防守 + 损失方主动理论 · 按播客分情况"
+    },
+    {
+     "slot": "E-2-4",
+     "filename": "memory_palace_brain-总结.svg",
+     "kind": "podcast",
+     "hook": "在熟悉的房间里放进荒诞画面：记忆宫殿本身",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "tech-ai",
+   "category": "科技·AI",
+   "name": "科技·AI 实验室",
+   "theme": "lab",
+   "grid": [
+    1,
+    0
+   ],
+   "must_remember": [
+    "模型能力被拉平后，胜负在定义问题与落地场景（Problem first）",
+    "推理成本以半年一个量级下降，应用爆发靠成本而非参数",
+    "蒸馏让学生追近老师但难超越，算力与数据仍是护城河"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "SpaceX开发史-播客总结.svg",
+     "kind": "podcast",
+     "hook": "火箭四次炸成烟花，第五次马斯克笑了",
+     "audio": true
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "ai_app_burst_e223-总结.svg",
+     "kind": "podcast",
+     "hook": "千问把视频成本削成半年前的零头",
+     "audio": true
+    },
+    {
+     "slot": "N-2-3",
+     "filename": "clawdbot_2026_phenomenon-总结.svg",
+     "kind": "podcast",
+     "hook": "一只龙虾在 Mac mini 里自己跳动心跳",
+     "audio": true
+    },
+    {
+     "slot": "N-2-4",
+     "filename": "deepseek_v4_infra_context-总结.svg",
+     "kind": "podcast",
+     "hook": "DeepSeek 巨婴吞下百万字上下文",
+     "audio": true
+    },
+    {
+     "slot": "N-2-5",
+     "filename": "google_tpu_nvidia_e228-总结.svg",
+     "kind": "podcast",
+     "hook": "TPU 流水线工人挑战英伟达军团",
+     "audio": true
+    },
+    {
+     "slot": "N-2-6",
+     "filename": "saas_ai_org_reform_e225-总结.svg",
+     "kind": "podcast",
+     "hook": "SaaS 大楼被 11 个插件一夜掏空",
+     "audio": true
+    },
+    {
+     "slot": "E-2-1",
+     "filename": "us_medical_ai_market-总结.svg",
+     "kind": "podcast",
+     "hook": "美国医生把 62 小时埋进文书堆",
+     "audio": true
+    },
+    {
+     "slot": "E-2-2",
+     "filename": "yaoshunyu_ai_interview-总结.svg",
+     "kind": "podcast",
+     "hook": "物理博士在 Claude 训练场小疯一下",
+     "audio": true
+    },
+    {
+     "slot": "E-2-3",
+     "filename": "zhineng_yanjing_xuanpin_guide-总结.svg",
+     "kind": "podcast",
+     "hook": "智能眼镜像一碗豆汁儿，爱恨分明",
+     "audio": true
+    },
+    {
+     "slot": "E-2-4",
+     "filename": "doubao_pro_football_jersey-总结.svg",
+     "kind": "podcast",
+     "hook": "豆包收费那天，球衣走上了 T 台",
+     "audio": true
+    },
+    {
+     "slot": "E-2-5",
+     "filename": "ai_model_problem_first-总结.svg",
+     "kind": "podcast",
+     "hook": "模型狂欢褪成背景音，问题才是主角",
+     "audio": true
+    },
+    {
+     "slot": "E-2-6",
+     "filename": "neo-labs-capital-wave-总结.svg",
+     "kind": "podcast",
+     "hook": "KAN 一作在 neo labs 资本潮里冲浪",
+     "audio": true
+    },
+    {
+     "slot": "S-2-1",
+     "filename": "finding-kindred-总结.svg",
+     "kind": "podcast",
+     "hook": "小红书和 B 站在同一片荒地各盖一座城",
+     "audio": true
+    },
+    {
+     "slot": "S-2-2",
+     "filename": "nvidia-cosmos-interview-总结.svg",
+     "kind": "podcast",
+     "hook": "黄仁勋的副总裁在 Cosmos 里打功夫",
+     "audio": true
+    },
+    {
+     "slot": "S-2-3",
+     "filename": "ai_zhaoziliao-总结.svg",
+     "kind": "podcast",
+     "hook": "假装开一门课，让 AI 当图书管理员",
+     "audio": true
+    },
+    {
+     "slot": "S-2-4",
+     "filename": "distillation_storm-总结.svg",
+     "kind": "podcast",
+     "hook": "学生偷抄老师答案却永远考不过老师",
+     "audio": true
+    },
+    {
+     "slot": "S-2-5",
+     "filename": "duanju_chuhai-总结.svg",
+     "kind": "podcast",
+     "hook": "AI 短剧剧组缩成 6 个人",
+     "audio": true
+    },
+    {
+     "slot": "S-2-6",
+     "filename": "anthropic_trillion_ipo-总结.svg",
+     "kind": "podcast",
+     "hook": "Anthropic 万亿 IPO 的香槟塔",
+     "audio": false
+    },
+    {
+     "slot": "W-2-1",
+     "filename": "coldwar_wild_science-总结.svg",
+     "kind": "podcast",
+     "hook": "冷战实验室里飞出一枚核动力巡航导弹",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "auto",
+   "category": "汽车·出行",
+   "name": "汽车·出行 车库",
+   "theme": "garage",
+   "grid": [
+    2,
+    0
+   ],
+   "must_remember": [
+    "选车从认品牌转向认供应链与智驾方案",
+    "低息长贷、OTA 锁电本质是车企把成本转嫁给车主",
+    "冲动最贵：先按真实场景算总拥有成本再看参数"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "beijing_autoshow_beyond_cars-总结.svg",
+     "kind": "podcast",
+     "hook": "车展上供应商比车还亮眼",
+     "audio": true
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "buy_car_impulse_guide-总结.svg",
+     "kind": "podcast",
+     "hook": "冲动消费把途锐开进了 30 万的坑",
+     "audio": true
+    },
+    {
+     "slot": "N-2-3",
+     "filename": "byd_chengshi_zhijia-总结.svg",
+     "kind": "podcast",
+     "hook": "比亚迪智驾附带一张无上限赔付单",
+     "audio": true
+    },
+    {
+     "slot": "N-2-4",
+     "filename": "diqi_chedai_zhenxiang-总结.svg",
+     "kind": "podcast",
+     "hook": "七年车贷的 GPS 拴住了你的车",
+     "audio": true
+    },
+    {
+     "slot": "N-2-5",
+     "filename": "ev21_rag_upgrade_podcast-总结.svg",
+     "kind": "podcast",
+     "hook": "车企客服背着 RAG 书包升级到 V2.1",
+     "audio": true
+    },
+    {
+     "slot": "N-2-6",
+     "filename": "ev_battery_lock_ota-总结.svg",
+     "kind": "podcast",
+     "hook": "OTA 一键锁住电池的快乐表",
+     "audio": true
+    },
+    {
+     "slot": "E-2-1",
+     "filename": "jlr_maserati_huawei_ev-总结.svg",
+     "kind": "podcast",
+     "hook": "玛莎拉蒂的灵魂被华为买走",
+     "audio": true
+    },
+    {
+     "slot": "E-2-2",
+     "filename": "li_l9_livis_emotion_value-总结.svg",
+     "kind": "podcast",
+     "hook": "理想 L9 Livis 发布会只有价格在尖叫",
+     "audio": true
+    },
+    {
+     "slot": "E-2-3",
+     "filename": "lidar_800v_ideal_l9-总结.svg",
+     "kind": "podcast",
+     "hook": "四颗激光雷达托着 800V 悬架起舞",
+     "audio": true
+    },
+    {
+     "slot": "E-2-4",
+     "filename": "model_y_3year_loss_champion-总结.svg",
+     "kind": "podcast",
+     "hook": "Model Y 三连冠的透明价签",
+     "audio": true
+    },
+    {
+     "slot": "E-2-5",
+     "filename": "smart_perception_sensors-总结.svg",
+     "kind": "podcast",
+     "hook": "理想 L9 摘下超声波雷达换上 UWB",
+     "audio": true
+    },
+    {
+     "slot": "E-2-6",
+     "filename": "tesla_xinwangda_battery-总结.svg",
+     "kind": "podcast",
+     "hook": "特斯拉向欣旺达只要电芯不要模组",
+     "audio": true
+    },
+    {
+     "slot": "S-2-1",
+     "filename": "xpeng_v2_vla-总结.svg",
+     "kind": "podcast",
+     "hook": "小鹏 VLA 从看懂跳到洞察",
+     "audio": true
+    },
+    {
+     "slot": "S-2-2",
+     "filename": "zhangxue_jinianbaohong-总结.svg",
+     "kind": "podcast",
+     "hook": "4 万块的张雪机车冲过葡萄牙终点",
+     "audio": true
+    },
+    {
+     "slot": "S-2-3",
+     "filename": "greatwall_mpv_suv_naming-总结.svg",
+     "kind": "podcast",
+     "hook": "MPV 踮起脚尖冒充 SUV",
+     "audio": true
+    },
+    {
+     "slot": "S-2-4",
+     "filename": "huajing-s-value-总结.svg",
+     "kind": "podcast",
+     "hook": "15 万的三折问界变成 20 万的宝骏",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "category": "商业·消费",
+   "name": "商业·消费 交易所",
+   "theme": "market",
+   "grid": [
+    3,
+    0
+   ],
+   "must_remember": [
+    "后房地产时代，资产缩水 + 预防性储蓄 = 不敢花钱",
+    "渠道握有货架和数据，自有品牌用半价抢心智",
+    "品牌故事溢价退潮，品质与信任仍然值钱"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "changxiao_zhongcao_yongzeng-总结.svg",
+     "kind": "podcast",
+     "hook": "小红书评论区里种下一片长安草",
+     "audio": true
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "changnei_zihe_rensheng-总结.svg",
+     "kind": "podcast",
+     "hook": "600 万学费换来史文森资产配置",
+     "audio": true
+    },
+    {
+     "slot": "N-2-3",
+     "filename": "labubu_chaowan_legacy-总结.svg",
+     "kind": "podcast",
+     "hook": "Labubu 的可爱是糖衣不是铁饭碗",
+     "audio": true
+    },
+    {
+     "slot": "N-2-4",
+     "filename": "loewe_dangan_ep06-总结.svg",
+     "kind": "podcast",
+     "hook": "罗意威 180 年档案馆里的工匠玩心",
+     "audio": true
+    },
+    {
+     "slot": "N-2-5",
+     "filename": "quanji_hotel_oriental_aesthetics-总结.svg",
+     "kind": "podcast",
+     "hook": "全季酒店的白粥招待打工人",
+     "audio": true
+    },
+    {
+     "slot": "N-2-6",
+     "filename": "shenzhen_survival_manual-总结.svg",
+     "kind": "podcast",
+     "hook": "城中村握手楼里涌出搞钱新方法",
+     "audio": true
+    },
+    {
+     "slot": "E-2-1",
+     "filename": "uniqlo_aesthetic_spotlight-总结.svg",
+     "kind": "podcast",
+     "hook": "优衣库的摇粒绒是一束平凡的聚光灯",
+     "audio": true
+    },
+    {
+     "slot": "E-2-2",
+     "filename": "2ndstreet_japan_used_clothing-总结.svg",
+     "kind": "podcast",
+     "hook": "2nd Street 门店比优衣库还多",
+     "audio": true
+    },
+    {
+     "slot": "E-2-3",
+     "filename": "dongpeng_rtd_coffee_share-总结.svg",
+     "kind": "podcast",
+     "hook": "东鹏一元乐享挤进星巴克的冰柜",
+     "audio": true
+    },
+    {
+     "slot": "E-2-4",
+     "filename": "sams_china_exec_us_soccer-总结.svg",
+     "kind": "podcast",
+     "hook": "山姆连换两任高管冲向县城",
+     "audio": true
+    },
+    {
+     "slot": "E-2-5",
+     "filename": "us_tipping_invisible_tax-总结.svg",
+     "kind": "podcast",
+     "hook": "美国小费是一张隐形税单",
+     "audio": true
+    },
+    {
+     "slot": "E-2-6",
+     "filename": "disney_express_pass_ep023-总结.svg",
+     "kind": "podcast",
+     "hook": "迪士尼优速通撕开阶级遮羞布",
+     "audio": true
+    },
+    {
+     "slot": "S-2-1",
+     "filename": "ep027_worldcup_fifa_power-总结.svg",
+     "kind": "podcast",
+     "hook": "FIFA 坐在 130 亿美元的转播权上",
+     "audio": true
+    },
+    {
+     "slot": "S-2-2",
+     "filename": "bull-market-desire-总结.svg",
+     "kind": "podcast",
+     "hook": "欲望三角形：牛市里总有人比你赚得多",
+     "audio": true
+    },
+    {
+     "slot": "S-2-3",
+     "filename": "china-consumption-confidence-总结.svg",
+     "kind": "podcast",
+     "hook": "最安静的 618，大家都在攒钱",
+     "audio": true
+    },
+    {
+     "slot": "S-2-4",
+     "filename": "japan-convenience-store-总结.svg",
+     "kind": "podcast",
+     "hook": "日本便利店是 24 小时政务窗口",
+     "audio": true
+    },
+    {
+     "slot": "S-2-5",
+     "filename": "japan-price-changes-总结.svg",
+     "kind": "podcast",
+     "hook": "日元暴跌，便利店饭团偷偷涨价",
+     "audio": true
+    },
+    {
+     "slot": "S-2-6",
+     "filename": "supermarket-choice-总结.svg",
+     "kind": "podcast",
+     "hook": "超市贪吃蛇动线替你做了选择",
+     "audio": true
+    },
+    {
+     "slot": "W-2-1",
+     "filename": "why-pay-consumer-vol36-总结.svg",
+     "kind": "podcast",
+     "hook": "男人的购物车里装着个性",
+     "audio": true
+    },
+    {
+     "slot": "W-2-2",
+     "filename": "brand_premium_decline-总结.svg",
+     "kind": "podcast",
+     "hook": "品牌故事溢价正在退潮",
+     "audio": true
+    },
+    {
+     "slot": "W-2-3",
+     "filename": "yiwu_small_goods-总结.svg",
+     "kind": "podcast",
+     "hook": "义乌货架上便宜也是好货",
+     "audio": true
+    },
+    {
+     "slot": "W-2-4",
+     "filename": "ningbo_manufacturing_champions-总结.svg",
+     "kind": "podcast",
+     "hook": "方太点火枪长成宁波单项冠军",
+     "audio": true
+    },
+    {
+     "slot": "W-2-5",
+     "filename": "thirty_money_security_ep71-总结.svg",
+     "kind": "podcast",
+     "hook": "高位买房腰斩后只求稳稳的幸福",
+     "audio": true
+    },
+    {
+     "slot": "W-2-6",
+     "filename": "gym_beauty_knowledge_pay_ep08-总结.svg",
+     "kind": "podcast",
+     "hook": "健身卡押注一个理想中的自己",
+     "audio": true
+    },
+    {
+     "slot": "N-1-1",
+     "filename": "utmb_brand_presence_ep113-总结.svg",
+     "kind": "podcast",
+     "hook": "越野鞋踩着 UTMB 营销日历上市",
+     "audio": true
+    },
+    {
+     "slot": "N-1-2",
+     "filename": "bakery_shutdown_8w_hutuiju-总结.svg",
+     "kind": "podcast",
+     "hook": "半年 8 万家烘焙店熄灯",
+     "audio": true
+    },
+    {
+     "slot": "N-1-3",
+     "filename": "gift_iphone_dji_pocket-总结.svg",
+     "kind": "podcast",
+     "hook": "送礼从 iPhone 换成大疆 Pocket",
+     "audio": true
+    },
+    {
+     "slot": "N-1-4",
+     "filename": "hidden_menu_luxury_hotel-总结.svg",
+     "kind": "podcast",
+     "hook": "高卡权益养出高奢酒店代订江湖",
+     "audio": true
+    },
+    {
+     "slot": "N-1-5",
+     "filename": "street_expert_hermes_affair-总结.svg",
+     "kind": "podcast",
+     "hook": "和爱马仕像一段见不得光的恋情",
+     "audio": true
+    },
+    {
+     "slot": "N-1-6",
+     "filename": "tingdong_family_money-总结.svg",
+     "kind": "podcast",
+     "hook": "价值投资老爸与加密少年坦白谈钱",
+     "audio": true
+    },
+    {
+     "slot": "E-1-1",
+     "filename": "durex_adult_market-总结.svg",
+     "kind": "podcast",
+     "hook": "杜蕾斯收银台旁的营销启蒙课",
+     "audio": true
+    },
+    {
+     "slot": "E-1-2",
+     "filename": "street_expert_double11-总结.svg",
+     "kind": "podcast",
+     "hook": "双十一把正常价藏进全年",
+     "audio": true
+    },
+    {
+     "slot": "E-1-3",
+     "filename": "consumerism_whats_expensive-总结.svg",
+     "kind": "podcast",
+     "hook": "拒绝网红咖啡后发现时间最贵",
+     "audio": true
+    },
+    {
+     "slot": "E-1-4",
+     "filename": "gen80_family_cfo-总结.svg",
+     "kind": "podcast",
+     "hook": "80 后成了全家 CFO，自己排最后",
+     "audio": true
+    },
+    {
+     "slot": "E-1-5",
+     "filename": "suburb_consumer_life-总结.svg",
+     "kind": "podcast",
+     "hook": "外环外用通勤换安静",
+     "audio": true
+    },
+    {
+     "slot": "E-1-6",
+     "filename": "county_bakery_hanshou-总结.svg",
+     "kind": "podcast",
+     "hook": "汉寿县城的欧包也能卖得好",
+     "audio": true
+    },
+    {
+     "slot": "S-1-1",
+     "filename": "putian_shoe_history-总结.svg",
+     "kind": "podcast",
+     "hook": "莆田鬼市里的仿冒鞋与鉴定猫鼠",
+     "audio": true
+    },
+    {
+     "slot": "S-1-2",
+     "filename": "county_consumption_atlas-总结.svg",
+     "kind": "podcast",
+     "hook": "县城消费：熟人口碑碾压网红测评",
+     "audio": false
+    },
+    {
+     "slot": "S-1-3",
+     "filename": "low_desire_shanghai_3k-总结.svg",
+     "kind": "podcast",
+     "hook": "上海一个月只花 3k 的低物欲",
+     "audio": false
+    },
+    {
+     "slot": "S-1-4",
+     "filename": "channel_private_label_hema_sam-总结.svg",
+     "kind": "podcast",
+     "hook": "盒马山姆货架上自有品牌半价抢心智",
+     "audio": true
+    },
+    {
+     "slot": "S-1-5",
+     "filename": "post_realty_china_economy_os-总结.svg",
+     "kind": "podcast",
+     "hook": "中国经济换装新操作系统",
+     "audio": true
+    },
+    {
+     "slot": "S-1-6",
+     "filename": "no_substitute_longterm-总结.svg",
+     "kind": "podcast",
+     "hook": "没有平替的好东西按年摊销",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "category": "摄影·影像",
+   "name": "摄影·影像 暗房",
+   "theme": "darkroom",
+   "grid": [
+    3,
+    1
+   ],
+   "must_remember": [
+    "器材够用即可，预算优先给镜头与出门次数",
+    "拍得越多越像：算法放大模板，要回到熟悉的风土",
+    "让照片自然发生，观察视角比设备更重要"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "camera_phone_lazy_debate-总结.svg",
+     "kind": "podcast",
+     "hook": "熊野古道上相机被丢进了垃圾桶",
+     "audio": true
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "photography_self_learn-总结.svg",
+     "kind": "podcast",
+     "hook": "自学摄影也能进马格南课堂",
+     "audio": true
+    },
+    {
+     "slot": "N-2-3",
+     "filename": "feipian_photography-总结.svg",
+     "kind": "podcast",
+     "hook": "过期胶卷里翻出废片黑历史",
+     "audio": true
+    },
+    {
+     "slot": "N-2-4",
+     "filename": "huanxingdi_rome_resist-总结.svg",
+     "kind": "podcast",
+     "hook": "发霉胶卷上的县城停滞感",
+     "audio": true
+    },
+    {
+     "slot": "N-2-5",
+     "filename": "summer_camera_2026_ai-总结.svg",
+     "kind": "podcast",
+     "hook": "新相机排队给 AI 投毒",
+     "audio": true
+    },
+    {
+     "slot": "N-2-6",
+     "filename": "peter_marlow_magnum29-总结.svg",
+     "kind": "podcast",
+     "hook": "Peter Marlow 在温泉里让照片自然发生",
+     "audio": true
+    },
+    {
+     "slot": "E-2-1",
+     "filename": "travel-camera-spring-guide-总结.svg",
+     "kind": "podcast",
+     "hook": "春游背包里塞不下全画幅",
+     "audio": true
+    },
+    {
+     "slot": "E-2-2",
+     "filename": "fudo-photography-总结.svg",
+     "kind": "podcast",
+     "hook": "在家门口拍出风土，执念成病",
+     "audio": true
+    },
+    {
+     "slot": "E-2-3",
+     "filename": "shemei_qutong-总结.svg",
+     "kind": "podcast",
+     "hook": "一千台相机拍出同一张新地形",
+     "audio": true
+    },
+    {
+     "slot": "E-2-4",
+     "filename": "newbie_camera_buying-总结.svg",
+     "kind": "podcast",
+     "hook": "M43 小相机陪我拍了十几年",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "category": "旅行·户外",
+   "name": "旅行·户外 地图室",
+   "theme": "atlas",
+   "grid": [
+    2,
+    1
+   ],
+   "must_remember": [
+    "先想清楚要什么，再给旅行留出「浪费时间」的空白",
+    "高海拔与长线徒步：知道何时放弃比装备更重要",
+    "旅行是放大镜，会放大搭子之间的小事与滤镜落差"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "gangrenboqi_zhuanshan_guide-总结.svg",
+     "kind": "podcast",
+     "hook": "单日 52 公里绕冈仁波齐一圈",
+     "audio": true
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "huanqiu_lvxing_npc-总结.svg",
+     "kind": "podcast",
+     "hook": "环球两年，我不是这个世界的 NPC",
+     "audio": true
+    },
+    {
+     "slot": "N-2-3",
+     "filename": "malaysia_7day_travel_guide-总结.svg",
+     "kind": "podcast",
+     "hook": "马来西亚榴莲自由是个假象",
+     "audio": true
+    },
+    {
+     "slot": "N-2-4",
+     "filename": "outdoor_geography_class-总结.svg",
+     "kind": "podcast",
+     "hook": "地理老师带着等高线上山",
+     "audio": true
+    },
+    {
+     "slot": "N-2-5",
+     "filename": "shanshen_jingshan_qingshan-总结.svg",
+     "kind": "podcast",
+     "hook": "山神保佑把垃圾带下山的人",
+     "audio": true
+    },
+    {
+     "slot": "N-2-6",
+     "filename": "suixinfei_66000_worth-总结.svg",
+     "kind": "podcast",
+     "hook": "6 万 6 随心飞存进银行再退回",
+     "audio": true
+    },
+    {
+     "slot": "E-2-1",
+     "filename": "nepal_act_hiking_guide-总结.svg",
+     "kind": "podcast",
+     "hook": "尼泊尔背夫扛起 Teahouse 的夜",
+     "audio": true
+    },
+    {
+     "slot": "E-2-2",
+     "filename": "outdoor_gear_gender_guide-总结.svg",
+     "kind": "podcast",
+     "hook": "男女户外装备清单各写一半",
+     "audio": true
+    },
+    {
+     "slot": "E-2-3",
+     "filename": "3t_mountain_horror_vol99-总结.svg",
+     "kind": "podcast",
+     "hook": "黄山暴雨里笑脸男站在山脊",
+     "audio": true
+    },
+    {
+     "slot": "E-2-4",
+     "filename": "kailash-trekking-guide-总结.svg",
+     "kind": "podcast",
+     "hook": "5600 米上背着便携制氧机",
+     "audio": true
+    },
+    {
+     "slot": "E-2-5",
+     "filename": "tanian-taweng-hiking-guide-总结.svg",
+     "kind": "podcast",
+     "hook": "他念他翁的封山乌龙",
+     "audio": true
+    },
+    {
+     "slot": "E-2-6",
+     "filename": "japan-summer-life-总结.svg",
+     "kind": "podcast",
+     "hook": "日本夏天的冷面与花火",
+     "audio": true
+    },
+    {
+     "slot": "S-2-1",
+     "filename": "longterm-outdoor-gear-总结.svg",
+     "kind": "podcast",
+     "hook": "长期主义户外装备：一物多用",
+     "audio": true
+    },
+    {
+     "slot": "S-2-2",
+     "filename": "japan_cooking-总结.svg",
+     "kind": "podcast",
+     "hook": "在日本超市认不出猪肉部位",
+     "audio": true
+    },
+    {
+     "slot": "S-2-3",
+     "filename": "europe_filter_cracked-总结.svg",
+     "kind": "podcast",
+     "hook": "罗马古迹边，发达国家滤镜碎了",
+     "audio": true
+    },
+    {
+     "slot": "S-2-4",
+     "filename": "japan_travel_food_chain-总结.svg",
+     "kind": "podcast",
+     "hook": "日本旅行鄙视链是个口音玩笑",
+     "audio": true
+    },
+    {
+     "slot": "S-2-5",
+     "filename": "altay_tour_7days_13k-总结.svg",
+     "kind": "podcast",
+     "hook": "阿勒泰禾木的蓝调里飞起滑翔伞",
+     "audio": true
+    },
+    {
+     "slot": "S-2-6",
+     "filename": "guizhou_travel_scenic_fail-总结.svg",
+     "kind": "podcast",
+     "hook": "贵州 5A 景区不如野攀",
+     "audio": true
+    },
+    {
+     "slot": "W-2-1",
+     "filename": "japan_study_six_questions-总结.svg",
+     "kind": "podcast",
+     "hook": "日本留学六问其实都在问生活",
+     "audio": true
+    },
+    {
+     "slot": "W-2-2",
+     "filename": "denmark_happiness_myth-总结.svg",
+     "kind": "podcast",
+     "hook": "丹麦幸福榜背后的玻璃城墙",
+     "audio": true
+    },
+    {
+     "slot": "W-2-3",
+     "filename": "guizhou_hiking_food_postcard-总结.svg",
+     "kind": "podcast",
+     "hook": "贵州粉面宇宙让人热泪盈眶",
+     "audio": true
+    },
+    {
+     "slot": "W-2-4",
+     "filename": "norway_solo_walk_20days-总结.svg",
+     "kind": "podcast",
+     "hook": "挪威暴雨里独行的疯子见到彩虹",
+     "audio": true
+    },
+    {
+     "slot": "W-2-5",
+     "filename": "germany_travel_orleans-总结.svg",
+     "kind": "podcast",
+     "hook": "德铁月票载我驶入奥尔良时期",
+     "audio": true
+    },
+    {
+     "slot": "W-2-6",
+     "filename": "guoqing_world_travel_2026-总结.svg",
+     "kind": "podcast",
+     "hook": "国庆环球灵感：秋天冰岛的极光",
+     "audio": true
+    },
+    {
+     "slot": "N-1-1",
+     "filename": "hulunbuir_autumn_trek-总结.svg",
+     "kind": "podcast",
+     "hook": "大兴安岭林海通往童话秋天",
+     "audio": true
+    },
+    {
+     "slot": "N-1-2",
+     "filename": "japan_inconvenience_v56-总结.svg",
+     "kind": "podcast",
+     "hook": "银行三点关门的日本式不方便",
+     "audio": true
+    },
+    {
+     "slot": "N-1-3",
+     "filename": "feizhengchang_sg_citywalk-总结.svg",
+     "kind": "podcast",
+     "hook": "新加坡面积有限层次无限",
+     "audio": true
+    },
+    {
+     "slot": "N-1-4",
+     "filename": "fire_bruce_japan_lean-总结.svg",
+     "kind": "podcast",
+     "hook": "名古屋十年低欲望退休生活",
+     "audio": true
+    },
+    {
+     "slot": "N-1-5",
+     "filename": "opendoor_ep46_istanbul-总结.svg",
+     "kind": "podcast",
+     "hook": "1453 一刀切开君士坦丁堡",
+     "audio": true
+    },
+    {
+     "slot": "N-1-6",
+     "filename": "opendoor_ep49_armenia-总结.svg",
+     "kind": "podcast",
+     "hook": "亚拉腊圣山在石榴色的修道院后",
+     "audio": true
+    },
+    {
+     "slot": "E-1-1",
+     "filename": "opendoor_ep51_georgia-总结.svg",
+     "kind": "podcast",
+     "hook": "斯大林故乡与东正教堂的河谷",
+     "audio": true
+    },
+    {
+     "slot": "E-1-2",
+     "filename": "painao_travel_partner_208-总结.svg",
+     "kind": "podcast",
+     "hook": "旅行搭子把小事放大成不公平",
+     "audio": true
+    },
+    {
+     "slot": "E-1-3",
+     "filename": "daoci_local_hidden_spots-总结.svg",
+     "kind": "podcast",
+     "hook": "昆明人私藏的最佳玩法是睡觉",
+     "audio": true
+    },
+    {
+     "slot": "E-1-4",
+     "filename": "fanlai_cn_jp_lifestyle-总结.svg",
+     "kind": "podcast",
+     "hook": "一个人吃饭在日本不必尴尬",
+     "audio": true
+    },
+    {
+     "slot": "E-1-5",
+     "filename": "triple_crown_hike_prep-总结.svg",
+     "kind": "podcast",
+     "hook": "12000 公里徒步三冠",
+     "audio": true
+    },
+    {
+     "slot": "E-1-6",
+     "filename": "dalian_seafood_happiness-总结.svg",
+     "kind": "podcast",
+     "hook": "北纬 39 度的海鲜格外鲜甜",
+     "audio": true
+    },
+    {
+     "slot": "S-1-1",
+     "filename": "everest_cold_war_1960-总结.svg",
+     "kind": "podcast",
+     "hook": "珠峰北坡搭起冷战人梯",
+     "audio": true
+    },
+    {
+     "slot": "S-1-2",
+     "filename": "japan_cn_ecommerce_shipping-总结.svg",
+     "kind": "podcast",
+     "hook": "淘宝包邮区一路扩张到日本",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "category": "生活·文化",
+   "name": "生活·文化 书房",
+   "theme": "library",
+   "grid": [
+    1,
+    1
+   ],
+   "must_remember": [
+    "系统一快而偏，好故事都在反复重写人性",
+    "生活太重要，以至于不能太认真：做过日子的人",
+    "读城市、读小说、听音乐都是在给生活补一个第三空间"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "dadi_daochenxing_celiang-总结.svg",
+     "kind": "podcast",
+     "hook": "八把尺子从地面量到星辰",
+     "audio": true
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "france_philosophy_bac_truth-总结.svg",
+     "kind": "podcast",
+     "hook": "法国哲学高考：真理是否总令人信服",
+     "audio": true
+    },
+    {
+     "slot": "N-2-3",
+     "filename": "greenlights_v329-总结.svg",
+     "kind": "podcast",
+     "hook": "麦康纳拒绝 1450 万，只为一盏绿灯",
+     "audio": true
+    },
+    {
+     "slot": "N-2-4",
+     "filename": "jiangsida_zhenxiang_nengli-总结.svg",
+     "kind": "podcast",
+     "hook": "姜思达在辩论台上直面真相",
+     "audio": true
+    },
+    {
+     "slot": "N-2-5",
+     "filename": "liuzhenyun_ep01_dialogue-总结.svg",
+     "kind": "podcast",
+     "hook": "真相还在穿鞋，谎言已跑遍世界",
+     "audio": true
+    },
+    {
+     "slot": "N-2-6",
+     "filename": "shenzhen_survival_manual_ep185-总结.svg",
+     "kind": "podcast",
+     "hook": "在大疆办公楼里约会",
+     "audio": true
+    },
+    {
+     "slot": "E-2-1",
+     "filename": "zhangxiaoyu_life_serious-总结.svg",
+     "kind": "podcast",
+     "hook": "生活太重要，以至于不能太认真",
+     "audio": true
+    },
+    {
+     "slot": "E-2-2",
+     "filename": "ep199_future_life_guide-总结.svg",
+     "kind": "podcast",
+     "hook": "人造子宫里孵出魔幻退休生活",
+     "audio": true
+    },
+    {
+     "slot": "E-2-3",
+     "filename": "sisreads_girl_grow_summer-总结.svg",
+     "kind": "podcast",
+     "hook": "9 岁女孩在寄养的夏天学会识别爱",
+     "audio": true
+    },
+    {
+     "slot": "E-2-4",
+     "filename": "wenhua_summer339-总结.svg",
+     "kind": "podcast",
+     "hook": "夏天漫长，日子发出声响",
+     "audio": true
+    },
+    {
+     "slot": "E-2-5",
+     "filename": "gudian_antineihao_ep11-总结.svg",
+     "kind": "podcast",
+     "hook": "巴赫和舒伯特帮你反内耗",
+     "audio": true
+    },
+    {
+     "slot": "E-2-6",
+     "filename": "gudian_commute_ep3-总结.svg",
+     "kind": "podcast",
+     "hook": "海顿的骑士陪你通勤",
+     "audio": true
+    },
+    {
+     "slot": "S-2-1",
+     "filename": "spain_argentina_football-总结.svg",
+     "kind": "podcast",
+     "hook": "梅西与迪斯蒂法诺的百年绿茵交换",
+     "audio": true
+    },
+    {
+     "slot": "S-2-2",
+     "filename": "pingyang_vienna_escape-总结.svg",
+     "kind": "podcast",
+     "hook": "金正日绑来导演拍电影",
+     "audio": true
+    },
+    {
+     "slot": "S-2-3",
+     "filename": "sichuan_people_ep107-总结.svg",
+     "kind": "podcast",
+     "hook": "四川人吃苦又极度松弛",
+     "audio": true
+    },
+    {
+     "slot": "S-2-4",
+     "filename": "moving-12-times-self-discovery-总结.svg",
+     "kind": "podcast",
+     "hook": "三年搬家 12 次寻找自我",
+     "audio": true
+    },
+    {
+     "slot": "S-2-5",
+     "filename": "suntory-oolong-china-photography-总结.svg",
+     "kind": "podcast",
+     "hook": "三得利乌龙茶把中国拍成桃源梦乡",
+     "audio": true
+    },
+    {
+     "slot": "S-2-6",
+     "filename": "tower-records-shibuya-总结.svg",
+     "kind": "podcast",
+     "hook": "涩谷塔唱片八层楼一层一个宇宙",
+     "audio": true
+    },
+    {
+     "slot": "W-2-1",
+     "filename": "friends-third-place-总结.svg",
+     "kind": "podcast",
+     "hook": "Central Perk 橙色沙发是第三空间",
+     "audio": true
+    },
+    {
+     "slot": "W-2-2",
+     "filename": "matt-damon-odyssey-总结.svg",
+     "kind": "podcast",
+     "hook": "奥德赛：归家比胜利更难",
+     "audio": true
+    },
+    {
+     "slot": "W-2-3",
+     "filename": "nyc-year-pessimist-总结.svg",
+     "kind": "podcast",
+     "hook": "悲观主义者在纽约住满一年",
+     "audio": true
+    },
+    {
+     "slot": "W-2-4",
+     "filename": "taipei-witch-house-总结.svg",
+     "kind": "podcast",
+     "hook": "台北女巫店孕育独立音乐三十年",
+     "audio": true
+    },
+    {
+     "slot": "W-2-5",
+     "filename": "paris_xindong-总结.svg",
+     "kind": "podcast",
+     "hook": "文学巴黎和现实巴黎的重逢",
+     "audio": true
+    },
+    {
+     "slot": "W-2-6",
+     "filename": "shenghuo_huibianhao-总结.svg",
+     "kind": "podcast",
+     "hook": "一抬头，小烦恼被时代悄悄搬走",
+     "audio": true
+    },
+    {
+     "slot": "N-1-1",
+     "filename": "extreme_weather_future-总结.svg",
+     "kind": "podcast",
+     "hook": "百年一遇的天气年年都来",
+     "audio": true
+    },
+    {
+     "slot": "N-1-2",
+     "filename": "five_sounds_end_of_world-总结.svg",
+     "kind": "podcast",
+     "hook": "世界尽头的五种声音",
+     "audio": true
+    },
+    {
+     "slot": "N-1-3",
+     "filename": "zhang_ailing_analysis-总结.svg",
+     "kind": "podcast",
+     "hook": "11 小时逐篇读完张爱玲",
+     "audio": true
+    },
+    {
+     "slot": "N-1-4",
+     "filename": "one_piece_finale_roundtable-总结.svg",
+     "kind": "podcast",
+     "hook": "One Piece 到底是什么",
+     "audio": true
+    },
+    {
+     "slot": "N-1-5",
+     "filename": "exit_expression_contest_daily_life-总结.svg",
+     "kind": "podcast",
+     "hook": "退出表达竞赛，只想当过日子人",
+     "audio": true
+    },
+    {
+     "slot": "N-1-6",
+     "filename": "morandi_color_misconception-总结.svg",
+     "kind": "podcast",
+     "hook": "莫兰迪色卡不是莫兰迪的瓶子",
+     "audio": true
+    },
+    {
+     "slot": "E-1-1",
+     "filename": "shanghai_guangzhou_life-总结.svg",
+     "kind": "podcast",
+     "hook": "上海讲故事，广州做生意",
+     "audio": true
+    },
+    {
+     "slot": "E-1-2",
+     "filename": "museum_staged_reality-总结.svg",
+     "kind": "podcast",
+     "hook": "只有一件雕像的博物馆",
+     "audio": true
+    },
+    {
+     "slot": "E-1-3",
+     "filename": "ancient_jokes_serial-总结.svg",
+     "kind": "podcast",
+     "hook": "古人的笑话没轻没重",
+     "audio": true
+    },
+    {
+     "slot": "E-1-4",
+     "filename": "greek_myth_human_nature-总结.svg",
+     "kind": "podcast",
+     "hook": "美杜莎从神话里走进了你的日常",
+     "audio": true
+    },
+    {
+     "slot": "E-1-5",
+     "filename": "october_new_songs-总结.svg",
+     "kind": "podcast",
+     "hook": "10 月新歌：朱婧汐的乌龙 Footwork",
+     "audio": true
+    },
+    {
+     "slot": "E-1-6",
+     "filename": "liuqing_travel_elsewhere-总结.svg",
+     "kind": "podcast",
+     "hook": "刘擎和鲁滨逊讨论出走与安顿",
+     "audio": false
+    },
+    {
+     "slot": "S-1-1",
+     "filename": "latin_america_geo_lit-总结.svg",
+     "kind": "podcast",
+     "hook": "拉美小说里的雨林切开一块大陆",
+     "audio": true
+    },
+    {
+     "slot": "S-1-2",
+     "filename": "low_energy_daily_living-总结.svg",
+     "kind": "podcast",
+     "hook": "低精力的人从一餐一饭找回掌控",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "growth",
+   "category": "成长·职场",
+   "name": "成长·职场 会议室",
+   "theme": "office",
+   "grid": [
+    0,
+    1
+   ],
+   "must_remember": [
+    "记忆宫殿：已知元素 + 陌生顺序，靠荒诞画面编码",
+    "工作里有意义的只有 20%，把它做到最好就够撑下去",
+    "思考外包会让答案关上就忘，独立思考靠可修正判断"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "jia_huihua_tizhinei-总结.svg",
+     "kind": "podcast",
+     "hook": "宇宙尽头的考公大门：先选城市再选岗",
+     "audio": true
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "polyglot_five_languages-总结.svg",
+     "kind": "podcast",
+     "hook": "一张嘴切换五门语言",
+     "audio": true
+    },
+    {
+     "slot": "N-2-3",
+     "filename": "product_qiuzhi_resume_talk-总结.svg",
+     "kind": "podcast",
+     "hook": "简历上的关键词库三个月拿下京东",
+     "audio": true
+    },
+    {
+     "slot": "N-2-4",
+     "filename": "thinking_fast_slow_brain-总结.svg",
+     "kind": "podcast",
+     "hook": "系统一抢着答题，系统二只会盖章",
+     "audio": true
+    },
+    {
+     "slot": "N-2-5",
+     "filename": "work_value_rebuild-总结.svg",
+     "kind": "podcast",
+     "hook": "五个普通人重建价值感",
+     "audio": true
+    },
+    {
+     "slot": "N-2-6",
+     "filename": "sisreads_graduation_society-总结.svg",
+     "kind": "podcast",
+     "hook": "毕业后与社会的距离被打分",
+     "audio": true
+    },
+    {
+     "slot": "E-2-1",
+     "filename": "weixiaokang_ai_org-总结.svg",
+     "kind": "podcast",
+     "hook": "招聘官把 80% 精力押在识人上",
+     "audio": true
+    },
+    {
+     "slot": "E-2-2",
+     "filename": "jundongkou_communication_ep250-总结.svg",
+     "kind": "podcast",
+     "hook": "脱口秀演员的 5W1H 沟通术",
+     "audio": true
+    },
+    {
+     "slot": "E-2-3",
+     "filename": "yangtianzhen_growth_ep007-总结.svg",
+     "kind": "podcast",
+     "hook": "杨天真说壳可穿可脱",
+     "audio": true
+    },
+    {
+     "slot": "E-2-4",
+     "filename": "distant-goal-first-step-总结.svg",
+     "kind": "podcast",
+     "hook": "把遥远目标切成第一步",
+     "audio": true
+    },
+    {
+     "slot": "E-2-5",
+     "filename": "philippines-english-study-总结.svg",
+     "kind": "podcast",
+     "hook": "宿务斯巴达英语营重启人生",
+     "audio": true
+    },
+    {
+     "slot": "E-2-6",
+     "filename": "learning_in_the_cracks-总结.svg",
+     "kind": "podcast",
+     "hook": "成年人在夹缝里用恐惧加兴趣学习",
+     "audio": true
+    },
+    {
+     "slot": "S-2-1",
+     "filename": "independent_thinking_outsource-总结.svg",
+     "kind": "podcast",
+     "hook": "把思考外包，答案关上就忘",
+     "audio": true
+    },
+    {
+     "slot": "S-2-2",
+     "filename": "interview_15_offers_ep17-总结.svg",
+     "kind": "podcast",
+     "hook": "不要脸的人先拿 15 个 offer",
+     "audio": true
+    },
+    {
+     "slot": "S-2-3",
+     "filename": "yanwai_immature_parents-总结.svg",
+     "kind": "podcast",
+     "hook": "不成熟的父母，孩子在养孩子",
+     "audio": true
+    },
+    {
+     "slot": "S-2-4",
+     "filename": "haixiu-social-performance-anxiety-总结.svg",
+     "kind": "podcast",
+     "hook": "越想表现越露怯",
+     "audio": true
+    },
+    {
+     "slot": "S-2-5",
+     "filename": "painless_office_11y-总结.svg",
+     "kind": "podcast",
+     "hook": "上了 11 年班学会无痛上班",
+     "audio": true
+    },
+    {
+     "slot": "S-2-6",
+     "filename": "smalltalk_scenes_art-总结.svg",
+     "kind": "podcast",
+     "hook": "在茶餐厅里开启 smalltalk",
+     "audio": true
+    },
+    {
+     "slot": "W-2-1",
+     "filename": "english_pods_by_interest-总结.svg",
+     "kind": "podcast",
+     "hook": "别再找学英文的 Podcast",
+     "audio": true
+    },
+    {
+     "slot": "W-2-2",
+     "filename": "on_the_road_answers-总结.svg",
+     "kind": "podcast",
+     "hook": "越迷茫越要买票上路",
+     "audio": true
+    },
+    {
+     "slot": "W-2-3",
+     "filename": "qianjing_35plus_relationships-总结.svg",
+     "kind": "podcast",
+     "hook": "褪去天真后在关系中游刃有余",
+     "audio": false
+    },
+    {
+     "slot": "W-2-4",
+     "filename": "meaningful_work_20pct-总结.svg",
+     "kind": "podcast",
+     "hook": "有意义的工作只有 20% 但够撑下去",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "category": "健康·运动",
+   "name": "健康·运动 健身房",
+   "theme": "gym",
+   "grid": [
+    0,
+    2
+   ],
+   "must_remember": [
+    "减脂主要以 CO2 呼出，体重秤噪音很大别天天焦虑",
+    "进食顺序与睡眠显著影响血糖曲线",
+    "新疗法的诱惑越大，越要看安全证据"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "worldcup_2026_guide-总结.svg",
+     "kind": "podcast",
+     "hook": "非球迷的世界杯装腔指南",
+     "audio": true
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "ziran_fat_loss_vol65-总结.svg",
+     "kind": "podcast",
+     "hook": "84% 的脂肪从嘴里呼出去",
+     "audio": true
+    },
+    {
+     "slot": "N-2-3",
+     "filename": "tiwei_management_weimei-总结.svg",
+     "kind": "podcast",
+     "hook": "大汗腺加细菌酿出体味",
+     "audio": true
+    },
+    {
+     "slot": "N-2-4",
+     "filename": "carb_science_e16-总结.svg",
+     "kind": "podcast",
+     "hook": "先吃肉再吃饭的控糖实验",
+     "audio": true
+    },
+    {
+     "slot": "N-2-5",
+     "filename": "good-feelings-together-总结.svg",
+     "kind": "podcast",
+     "hook": "游泳队托举出只有一起才有的好感受",
+     "audio": true
+    },
+    {
+     "slot": "N-2-6",
+     "filename": "summer-skincare-总结.svg",
+     "kind": "podcast",
+     "hook": "别把你的脸当搓衣板",
+     "audio": true
+    },
+    {
+     "slot": "E-2-1",
+     "filename": "gene_therapy_death-总结.svg",
+     "kind": "podcast",
+     "hook": "基因治疗的诱惑与 7 天后的悲剧",
+     "audio": true
+    },
+    {
+     "slot": "E-2-2",
+     "filename": "siwen_pregnancy_experience-总结.svg",
+     "kind": "podcast",
+     "hook": "意外怀孕后的身体功课",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "category": "美食·咖啡",
+   "name": "美食·咖啡 厨房",
+   "theme": "kitchen",
+   "grid": [
+    1,
+    2
+   ],
+   "must_remember": [
+    "没有单一正宗：风土与共餐决定一道菜",
+    "菜市场是读懂一座城市日常的最快入口",
+    "好喝好吃是王道，猎奇堆砌不等于高级"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "iiac_coffee_gold_award-总结.svg",
+     "kind": "podcast",
+     "hook": "85 分就发金奖的咖啡豆满天飞",
+     "audio": true
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "xiazheng_tea_market_9q-总结.svg",
+     "kind": "podcast",
+     "hook": "立顿在中国茶山迷了路",
+     "audio": true
+    },
+    {
+     "slot": "N-2-3",
+     "filename": "coffee_20years-总结.svg",
+     "kind": "podcast",
+     "hook": "星巴克的虚荣心被 9 块 9 瑞幸一口喝掉",
+     "audio": true
+    },
+    {
+     "slot": "N-2-4",
+     "filename": "italian_food_ordering-总结.svg",
+     "kind": "podcast",
+     "hook": "急头白脸地吃一顿意大利菜",
+     "audio": true
+    },
+    {
+     "slot": "N-2-5",
+     "filename": "japan_chinese_restaurants-总结.svg",
+     "kind": "podcast",
+     "hook": "大阪中餐馆是漂泊者的避风港",
+     "audio": true
+    },
+    {
+     "slot": "N-2-6",
+     "filename": "hidden_menu_vip_dining-总结.svg",
+     "kind": "podcast",
+     "hook": "熟客饭局的 off-menu 是社交货币",
+     "audio": true
+    },
+    {
+     "slot": "E-2-1",
+     "filename": "lidan-deng-sichuan-chef-50y-总结.svg",
+     "kind": "podcast",
+     "hook": "邓师傅五十年川菜二十四味型",
+     "audio": true
+    },
+    {
+     "slot": "E-2-2",
+     "filename": "food_love_to_know-总结.svg",
+     "kind": "podcast",
+     "hook": "从爱吃到懂吃的杂食者餐桌",
+     "audio": true
+    },
+    {
+     "slot": "E-2-3",
+     "filename": "wet_market_observation-总结.svg",
+     "kind": "podcast",
+     "hook": "菜市场是读懂城市的入口",
+     "audio": true
+    },
+    {
+     "slot": "E-2-4",
+     "filename": "creative_coffee_signature-总结.svg",
+     "kind": "podcast",
+     "hook": "特调咖啡是不是糖水刺客",
+     "audio": true
+    },
+    {
+     "slot": "E-2-5",
+     "filename": "japan_alcohol_food_guide-总结.svg",
+     "kind": "podcast",
+     "hook": "日本啤酒清酒烧酒排排站",
+     "audio": false
+    },
+    {
+     "slot": "E-2-6",
+     "filename": "japan_chain_restaurants_top10-总结.svg",
+     "kind": "podcast",
+     "hook": "日本连锁餐厅是国民基建",
+     "audio": false
+    },
+    {
+     "slot": "S-2-1",
+     "filename": "shanghai_bread_1000-总结.svg",
+     "kind": "podcast",
+     "hook": "吃掉 1000 个上海面包的排行榜",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "society",
+   "category": "社会·法律",
+   "name": "社会·法律 法庭",
+   "theme": "court",
+   "grid": [
+    2,
+    2
+   ],
+   "must_remember": [
+    "维权要当场喝止、拒绝和解、留存证据与回执",
+    "感情越好越要把钱说清楚：婚前婚内协议",
+    "人少不会自动不卷，生育率背后是优绩主义与性别张力"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "fatigue_economics_e227-总结.svg",
+     "kind": "podcast",
+     "hook": "八小时工作制的闹钟被冷战拧紧",
+     "audio": true
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "ningshi_shenyuan_overseas_case-总结.svg",
+     "kind": "podcast",
+     "hook": "Telegram 黑产里的留学生迷奸案",
+     "audio": true
+    },
+    {
+     "slot": "N-2-3",
+     "filename": "rekoe_victim_mentality-总结.svg",
+     "kind": "podcast",
+     "hook": "比惨竞赛里人人都是受害者",
+     "audio": true
+    },
+    {
+     "slot": "N-2-4",
+     "filename": "rights_protection_ep231-总结.svg",
+     "kind": "podcast",
+     "hook": "地铁猥亵 12 小时立案拘留",
+     "audio": true
+    },
+    {
+     "slot": "N-2-5",
+     "filename": "japan_elderly_life_ep44-总结.svg",
+     "kind": "podcast",
+     "hook": "优衣库无龄服装给日本老人",
+     "audio": true
+    },
+    {
+     "slot": "N-2-6",
+     "filename": "irena-sendler-总结.svg",
+     "kind": "podcast",
+     "hook": "伊蕾娜从纳粹手里偷走 2500 个孩子",
+     "audio": true
+    },
+    {
+     "slot": "E-2-1",
+     "filename": "hunyin_caichan-总结.svg",
+     "kind": "podcast",
+     "hook": "感情越好越要把钱说清楚",
+     "audio": true
+    },
+    {
+     "slot": "E-2-2",
+     "filename": "bridal_gift_gossip_ep119-总结.svg",
+     "kind": "podcast",
+     "hook": "3000 万彩礼与 6000 字长文",
+     "audio": true
+    },
+    {
+     "slot": "E-2-3",
+     "filename": "median_city_linfen-总结.svg",
+     "kind": "podcast",
+     "hook": "临汾是中国的中位数城市",
+     "audio": true
+    },
+    {
+     "slot": "E-2-4",
+     "filename": "lost_found_false_alarm-总结.svg",
+     "kind": "podcast",
+     "hook": "骑手群里扩散出一只走失的狗",
+     "audio": true
+    },
+    {
+     "slot": "E-2-5",
+     "filename": "street_harassment_response-总结.svg",
+     "kind": "podcast",
+     "hook": "街头骚扰时大声命名",
+     "audio": true
+    },
+    {
+     "slot": "E-2-6",
+     "filename": "china_population_3h-总结.svg",
+     "kind": "podcast",
+     "hook": "792 万新生儿的空摇篮",
+     "audio": true
+    },
+    {
+     "slot": "S-2-1",
+     "filename": "open_relationship_how_open-总结.svg",
+     "kind": "podcast",
+     "hook": "开放式关系的知情同意",
+     "audio": true
+    },
+    {
+     "slot": "S-2-2",
+     "filename": "shangk_male_models-总结.svg",
+     "kind": "podcast",
+     "hook": "商 K 男模的黑话点名",
+     "audio": true
+    },
+    {
+     "slot": "S-2-3",
+     "filename": "demography_low_fertility_li_ting-总结.svg",
+     "kind": "podcast",
+     "hook": "人少不会自动不卷",
+     "audio": false
+    },
+    {
+     "slot": "S-2-4",
+     "filename": "live_host_gray_industry-总结.svg",
+     "kind": "podcast",
+     "hook": "擦边直播间底下流着灰色资金",
+     "audio": true
+    },
+    {
+     "slot": "S-2-5",
+     "filename": "you_can_but_i_cant-总结.svg",
+     "kind": "podcast",
+     "hook": "在车上换裤子的边界题",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "category": "家居·设计",
+   "name": "家居·设计 样板间",
+   "theme": "studio",
+   "grid": [
+    3,
+    2
+   ],
+   "must_remember": [
+    "感官设计：材质节奏与配色决定空间气质",
+    "垂直与迷宫制造空间的魔法感",
+    "好设计让平凡日常更体面"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "ikea_stockholm2025-总结.svg",
+     "kind": "podcast",
+     "hook": "宜家斯德哥尔摩系列的矿物配色",
+     "audio": true
+    },
+    {
+     "slot": "N-2-2",
+     "filename": "harry_potter_hogwarts_architecture-总结.svg",
+     "kind": "podcast",
+     "hook": "霍格沃茨是修道院加城堡的迷宫",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "misc",
+   "category": "其他",
+   "name": "杂物间",
+   "theme": "attic",
+   "grid": [
+    3,
+    3
+   ],
+   "must_remember": [
+    "暂存不好归类的内容，定期把它们搬进正式房间",
+    "开心的事说出来，让大家高兴高兴",
+    "杂物间也是宫殿的一部分：位置固定就能记住"
+   ],
+   "loci": [
+    {
+     "slot": "N-2-1",
+     "filename": "share_happy_unhappy-总结.svg",
+     "kind": "podcast",
+     "hook": "撕树皮挖芒果干的开心局",
+     "audio": true
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "china_population_3h-总结.svg",
+   "to": "demography_low_fertility_li_ting-总结.svg",
+   "type": "延伸",
+   "note": "人口规模与超低生育率的两种视角"
+  },
+  {
+   "from": "post_realty_china_economy_os-总结.svg",
+   "to": "china-consumption-confidence-总结.svg",
+   "type": "因果",
+   "note": "房地产退潮导致资产缩水与预防性储蓄"
+  },
+  {
+   "from": "china-consumption-confidence-总结.svg",
+   "to": "low_desire_shanghai_3k-总结.svg",
+   "type": "延伸",
+   "note": "不敢花钱与主动低物欲"
+  },
+  {
+   "from": "consumerism_whats_expensive-总结.svg",
+   "to": "low_desire_shanghai_3k-总结.svg",
+   "type": "延伸",
+   "note": "消费主义退潮后的生活方式"
+  },
+  {
+   "from": "channel_private_label_hema_sam-总结.svg",
+   "to": "supermarket-choice-总结.svg",
+   "type": "延伸",
+   "note": "超市与渠道替你做选择"
+  },
+  {
+   "from": "sams_china_exec_us_soccer-总结.svg",
+   "to": "channel_private_label_hema_sam-总结.svg",
+   "type": "延伸",
+   "note": "山姆的扩张与自有品牌"
+  },
+  {
+   "from": "distillation_storm-总结.svg",
+   "to": "deepseek_v4_infra_context-总结.svg",
+   "type": "延伸",
+   "note": "蒸馏与极致效率的中国模型路线"
+  },
+  {
+   "from": "google_tpu_nvidia_e228-总结.svg",
+   "to": "nvidia-cosmos-interview-总结.svg",
+   "type": "对立",
+   "note": "TPU 专用芯片 vs 英伟达通用生态"
+  },
+  {
+   "from": "anthropic_trillion_ipo-总结.svg",
+   "to": "saas_ai_org_reform_e225-总结.svg",
+   "type": "因果",
+   "note": "AI 巨头估值上升与 SaaS 市值蒸发"
+  },
+  {
+   "from": "fatigue_economics_e227-总结.svg",
+   "to": "meaningful_work_20pct-总结.svg",
+   "type": "因果",
+   "note": "技术让人更累，于是只能守住 20% 的意义"
+  },
+  {
+   "from": "painless_office_11y-总结.svg",
+   "to": "meaningful_work_20pct-总结.svg",
+   "type": "延伸",
+   "note": "上班的两种止痛法"
+  },
+  {
+   "from": "thinking_fast_slow_brain-总结.svg",
+   "to": "independent_thinking_outsource-总结.svg",
+   "type": "延伸",
+   "note": "大脑偷懒与思考外包"
+  },
+  {
+   "from": "gym_beauty_knowledge_pay_ep08-总结.svg",
+   "to": "thinking_fast_slow_brain-总结.svg",
+   "type": "因果",
+   "note": "预付卡利用了对自制力的系统性高估"
+  },
+  {
+   "from": "memory_palace_brain-总结.svg",
+   "to": "learning_in_the_cracks-总结.svg",
+   "type": "延伸",
+   "note": "记忆方法与成年人学习"
+  },
+  {
+   "from": "brand_premium_decline-总结.svg",
+   "to": "no_substitute_longterm-总结.svg",
+   "type": "对立",
+   "note": "故事溢价失效 vs 值得长期投入的好东西"
+  },
+  {
+   "from": "exit_expression_contest_daily_life-总结.svg",
+   "to": "low_energy_daily_living-总结.svg",
+   "type": "延伸",
+   "note": "「过日子人」的两种写法"
+  },
+  {
+   "from": "gangrenboqi_zhuanshan_guide-总结.svg",
+   "to": "kailash-trekking-guide-总结.svg",
+   "type": "延伸",
+   "note": "同一座神山的两份转山攻略"
+  },
+  {
+   "from": "coffee_20years-总结.svg",
+   "to": "dongpeng_rtd_coffee_share-总结.svg",
+   "type": "延伸",
+   "note": "现磨咖啡平价化与即饮咖啡崛起"
+  },
+  {
+   "from": "iiac_coffee_gold_award-总结.svg",
+   "to": "creative_coffee_signature-总结.svg",
+   "type": "延伸",
+   "note": "咖啡赛事与特调"
+  },
+  {
+   "from": "shanghai_bread_1000-总结.svg",
+   "to": "bakery_shutdown_8w_hutuiju-总结.svg",
+   "type": "对立",
+   "note": "好面包排长队 vs 烘焙门店大批关闭"
+  },
+  {
+   "from": "county_bakery_hanshou-总结.svg",
+   "to": "bakery_shutdown_8w_hutuiju-总结.svg",
+   "type": "对立",
+   "note": "县城面包店逆势生长"
+  },
+  {
+   "from": "diqi_chedai_zhenxiang-总结.svg",
+   "to": "ev_battery_lock_ota-总结.svg",
+   "type": "延伸",
+   "note": "车贷与锁电：车主权力边界"
+  },
+  {
+   "from": "model_y_3year_loss_champion-总结.svg",
+   "to": "tesla_xinwangda_battery-总结.svg",
+   "type": "因果",
+   "note": "销冠规模推动电池供应链多元化"
+  },
+  {
+   "from": "smart_perception_sensors-总结.svg",
+   "to": "lidar_800v_ideal_l9-总结.svg",
+   "type": "延伸",
+   "note": "传感器路线与理想 L9 的激光雷达"
+  },
+  {
+   "from": "ep027_worldcup_fifa_power-总结.svg",
+   "to": "worldcup_2026_guide-总结.svg",
+   "type": "延伸",
+   "note": "世界杯的生意与观赛"
+  },
+  {
+   "from": "us_tipping_invisible_tax-总结.svg",
+   "to": "ep027_worldcup_fifa_power-总结.svg",
+   "type": "因果",
+   "note": "世界杯推高美国餐馆强制小费"
+  },
+  {
+   "from": "spain_argentina_football-总结.svg",
+   "to": "ep027_worldcup_fifa_power-总结.svg",
+   "type": "延伸",
+   "note": "足球背后的国家史与金钱"
+  },
+  {
+   "from": "everest_cold_war_1960-总结.svg",
+   "to": "coldwar_wild_science-总结.svg",
+   "type": "延伸",
+   "note": "冷战如何塑造登山与科研"
+  },
+  {
+   "from": "shemei_qutong-总结.svg",
+   "to": "fudo-photography-总结.svg",
+   "type": "对立",
+   "note": "审美趋同 vs 回到熟悉的风土"
+  },
+  {
+   "from": "camera_phone_lazy_debate-总结.svg",
+   "to": "travel-camera-spring-guide-总结.svg",
+   "type": "对立",
+   "note": "手机党 vs 旅行带相机"
+  },
+  {
+   "from": "rekoe_victim_mentality-总结.svg",
+   "to": "rights_protection_ep231-总结.svg",
+   "type": "对立",
+   "note": "比惨文化 vs 有效维权"
+  },
+  {
+   "from": "hunyin_caichan-总结.svg",
+   "to": "bridal_gift_gossip_ep119-总结.svg",
+   "type": "延伸",
+   "note": "婚恋中的钱与法律"
+  },
+  {
+   "from": "japan-convenience-store-总结.svg",
+   "to": "japan_inconvenience_v56-总结.svg",
+   "type": "对立",
+   "note": "日本便利店的极致方便 vs 日常的不方便"
+  },
+  {
+   "from": "japan_elderly_life_ep44-总结.svg",
+   "to": "china_population_3h-总结.svg",
+   "type": "延伸",
+   "note": "老龄化社会的日本样本"
+  },
+  {
+   "from": "fire_bruce_japan_lean-总结.svg",
+   "to": "low_desire_shanghai_3k-总结.svg",
+   "type": "延伸",
+   "note": "低欲望生活的中日对照"
+  },
+  {
+   "from": "changxiao_zhongcao_yongzeng-总结.svg",
+   "to": "durex_adult_market-总结.svg",
+   "type": "延伸",
+   "note": "心智种草与社交营销"
+  },
+  {
+   "from": "shangk_male_models-总结.svg",
+   "to": "live_host_gray_industry-总结.svg",
+   "type": "延伸",
+   "note": "情绪消费背后的灰色生意"
+  },
+  {
+   "from": "bull-market-desire-总结.svg",
+   "to": "changnei_zihe_rensheng-总结.svg",
+   "type": "延伸",
+   "note": "投资焦虑与资产配置"
+  }
+ ],
+ "version": 1,
+ "route": [
+  "hall",
+  "tech-ai",
+  "auto",
+  "business",
+  "photo",
+  "travel",
+  "culture",
+  "growth",
+  "health",
+  "food",
+  "society",
+  "home",
+  "misc"
+ ]
+}

@@ -14,6 +14,7 @@ Task Progress:
 - [ ] 6.6 生成 HTML 版本（scripts/svg-to-html.py，SVG 保持不变）
 - [ ] 6.7 生成英文双语学习版（可选：en-content JSON → generate_en_html.py / generate_en_audio.py）
 - [ ] 7. 更新 index.json
+- [ ] 7.5 记忆宫殿入住（见 Step 8.5：写记忆钩子 → scripts/build_palace.py）
 - [ ] 8. Git 提交并推送到 main（**必须**，Pages 才能展示）
 - [ ] 9. 清理临时文件
 ```
@@ -44,7 +45,7 @@ Webhook payload 格式：
 
 从 payload 中提取 `url` 字段。若缺失，记录错误并结束。
 
-`date` 字段用于 Step 8 写入 `index.json`，首页按此日期分组展示（时间轴、日历打点均读取该字段，**不是**文件生成时间或播客发布时间）。
+`date` 字段用于 Step 8 写入 `index.json`，时间轴页 `timeline.html` 按此日期分组展示（时间轴、日历打点均读取该字段，**不是**文件生成时间或播客发布时间）。
 
 ---
 
@@ -432,7 +433,7 @@ python3 scripts/svg-to-html.py foo-总结.svg   # 单篇
 
 产出：`docs/{slug}-总结.html`（与 SVG 同名不同扩展名）。
 
-- 首页卡片自动出现「📄 HTML 版」链接（`index.html` 由 `filename.replace(/\.svg$/i, '.html')` 推导，无需改 index.json）
+- 时间轴卡片与宫殿位点详情自动出现「HTML 版」链接（`timeline.html` / `palace/ui.js` 由 `filename.replace(/\.svg$/i, '.html')` 推导，无需改 index.json）
 - HTML 内顶部工具栏提供「SVG 版 ↗」回链到 `viewer.html?f=...svg`
 - 若 `docs/audio/{slug}.mp3` 存在则自动内嵌播放器
 - 孕期专题（topics/）不在此范围
@@ -540,7 +541,7 @@ python3 scripts/svg-to-html.py "docs/{slug}-总结.svg"
 ```
 
 **字段说明**：
-- `date`：展示日期 `YYYY-MM-DD`。优先使用 Webhook payload 的 `date`；未提供则用**当天日期**（`date +%Y-%m-%d`）。前端首页时间轴与日历均读取此字段
+- `date`：展示日期 `YYYY-MM-DD`。优先使用 Webhook payload 的 `date`；未提供则用**当天日期**（`date +%Y-%m-%d`）。时间轴页 `timeline.html` 的时间轴与日历均读取此字段
 - `filename`：SVG 文件名（在 docs/ 目录下）
 - `title`：播客标题
 - `summary`：摘要（120 字内）
@@ -566,6 +567,38 @@ python3 scripts/svg-to-html.py "docs/{slug}-总结.svg"
 
 ---
 
+## Step 8.5：记忆宫殿入住（palace.json）
+
+首页 `index.html` 是 3D 记忆宫殿，房间与位点由 `docs/palace.json` 维护。新条目写入 `index.json` 后必须让它「入住」宫殿。
+
+先读总结，给每个新条目写记忆钩子（一句 ≤18 字的荒诞画面，比如「学生偷抄老师答案却永远考不过老师」），按内容指定房间：
+
+```bash
+cat > /tmp/hooks.json <<'JSON'
+{
+  "{slug}-总结.svg": { "hook": "一句荒诞画面", "room": "food" }
+}
+JSON
+python3 scripts/build_palace.py --hooks /tmp/hooks.json
+```
+
+脚本行为：
+- 新条目放进 `room` 指定的房间（不写 `room` 时按标签/标题/摘要关键词选房间，规则与 `timeline.html` 的 `TOPIC_CATEGORIES` 一致），追加到下一个空位点；房间满 72 格自动开「II」隔间
+- **已有位点、钩子、关系线、必记 3 条一律不动**（空间记忆不能挪），重复运行结果不变；`room` 只对首次放置生效
+- 没提供钩子的新位点会写入 `【待补】标题` 占位，输出里 `pending_hooks` 提示数量，补写后再带 `--hooks` 跑一次即可
+
+房间 id：`hall` 入口大厅（专栏）· `tech-ai` · `auto` · `business` · `photo` · `travel` · `culture` · `growth` · `health` · `food` · `society` · `home` · `misc` 杂物间。
+
+可选：在 `palace.json` 的 `links` 里补 1-2 条关系线（`type` 取 `因果` / `对立` / `延伸`）：
+
+```json
+{ "from": "{slug}-总结.svg", "to": "已有条目-总结.svg", "type": "延伸", "note": "一句话说明关系" }
+```
+
+检查：`python3 scripts/build_palace.py --check` 退出码为 0（无未入住条目），且输出 `pending_hooks=0`。
+
+---
+
 ## Step 9：Git 提交与推送到 main（**必须**）
 
 > **此步骤不可跳过。** GitHub Pages 从 `main` 分支的 `docs/` 目录部署，只有推送到 `main` 后首页才能展示新内容。
@@ -586,7 +619,7 @@ git pull origin main
 提交变更：
 
 ```bash
-git add docs/{slug}-总结.svg docs/{slug}-总结.html docs/index.json
+git add docs/{slug}-总结.svg docs/{slug}-总结.html docs/index.json docs/palace.json
 git commit -m "podcast: summarize {播客标题}"
 ```
 
@@ -649,9 +682,10 @@ rm generate-{slug}.mjs
 
 变更已推送到 `main` 后，GitHub Pages 会自动部署（约 1 分钟内生效）。
 
-- 首页：`https://chenzhiheng.cn/audio-workshop/`
+- 首页（3D 记忆宫殿）：`https://chenzhiheng.cn/audio-workshop/`，可用 `#f={slug}-总结.svg` 直达新位点
+- 时间轴：`https://chenzhiheng.cn/audio-workshop/timeline.html`
 
-**验收：** 在浏览器打开首页，确认新条目与 SVG 链接可访问；若未出现，检查是否已 push 到 `main` 而非仅停留在 feature 分支。
+**验收：** 打开时间轴页确认新条目与 SVG 链接可访问，打开宫殿直达链接确认位点与钩子正确；若未出现，检查是否已 push 到 `main` 而非仅停留在 feature 分支。
 
 ---
 
@@ -669,6 +703,7 @@ rm generate-{slug}.mjs
 | `docs/transcripts/{slug}.vtt` | VTT 归档副本 |
 | `docs/transcripts/{slug}.json` | JSON 归档副本 |
 | `docs/transcripts-index.json` | 转录搜索索引（含 slug/title/author/words/file，需提交） |
+| `docs/palace.json` | 记忆宫殿房间 / 位点 / 钩子 / 关系线（`scripts/build_palace.py` 增量维护，需提交） |
 | `docs/{slug}-总结.svg` | 内容总结长图 |
 | `docs/{slug}-总结.html` | 独立 HTML 版（`scripts/svg-to-html.py` 生成） |
 | `docs/{slug}-en.html` | 英文双语学习版（可选，`scripts/generate_en_html.py` 生成） |
