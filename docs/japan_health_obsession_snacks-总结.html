@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vol.24 从饮料到零食，聊聊日本人的「健康执念」</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:20px;font-weight:700;color:#334155;margin-bottom:12px}
+p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul,ol{padding-left:24px;margin:8px 0}
+li{font-size:15px;line-height:1.8;color:#475569;margin-bottom:6px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px}
+.tag-blue{background:#dbeafe;color:#1e40af}
+.tag-green{background:#d1fae5;color:#065f46}
+.tag-orange{background:#ffedd5;color:#9a3412}
+.tag-purple{background:#ede9fe;color:#6b21a8}
+.tag-red{background:#fee2e2;color:#991b1b}
+.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:12px 0 20px}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:20px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline{background:#fff;border-radius:16px;padding:24px 28px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline h3{color:#1e40af;margin-bottom:12px}
+.timeline-item{display:flex;align-items:baseline;padding:8px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:14px;font-weight:700;color:#3b82f6;min-width:70px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:15px;color:#475569}
+.map{background:#fff;border-radius:20px;padding:36px;margin-bottom:28px;box-shadow:0 4px 24px rgba(0,0,0,0.06)}
+.map h2{font-size:24px;margin-top:0;border-bottom:none;padding-bottom:0}
+.diagram{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;padding:20px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:16px;padding:20px 28px;text-align:center;min-width:160px;font-weight:700;font-size:16px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border-color:#6ee7b7;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border-color:#fdba74;color:#9a3412}
+.arrow{font-size:24px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:20px 24px;border-radius:12px;margin-bottom:24px}
+.correction h3{color:#92400e;margin-bottom:8px}
+.correction p{color:#92400e;font-size:15px}
+.section{margin-bottom:32px}
+.sec-title{font-size:22px;font-weight:700;color:#1e40af;margin-bottom:16px;padding-left:16px;border-left:4px solid #3b82f6}
+.card{background:#fff;border-radius:16px;padding:32px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,0.06);border-left:5px solid #3b82f6}
+.card.card-green{border-left-color:#10b981}
+.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}
+.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+.card .highlight{background:#fef3c7;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#92400e;border-left:4px solid #f59e0b}
+.card .quote{background:#f8fafc;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#64748b;border-left:4px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 14px;border-radius:10px;margin:8px 0;font-size:14px;color:#166534}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.speaker{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;margin-right:8px}
+.speaker-host{background:#dbeafe;color:#1e40af}
+.speaker-guest{background:#ede9fe;color:#6b21a8}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af;border-bottom:2px solid #cbd5e1}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+tr:nth-child(even) td{background:#fafbfc}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{font-size:26px;font-weight:800;margin-top:0;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.2);color:#fff}
+.conclusion h3{font-size:18px;font-weight:700;color:rgba(255,255,255,0.9);margin:20px 0 10px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,0.9);font-size:15px}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}
+.html-toolbar{position:sticky;top:0;z-index:100;display:flex;align-items:center;gap:16px;padding:12px 20px;background:rgba(248,250,252,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e2e8f0;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.html-toolbar .back-link{font-size:14px;color:#3b82f6;text-decoration:none;white-space:nowrap;font-weight:600}
+.html-toolbar .back-link:hover{text-decoration:underline}
+.html-toolbar-title{flex:1;font-size:14px;font-weight:600;color:#1e293b;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.html-toolbar .html-audio{width:260px;height:36px;border-radius:8px}
+       .html-toolbar .html-svg-link{font-size:13px;color:#64748b;text-decoration:none;white-space:nowrap}
+       .html-toolbar .html-svg-link:hover{color:#3b82f6;text-decoration:underline}
+       .html-toolbar .html-en-link{font-size:13px;color:#0d686c;text-decoration:none;white-space:nowrap;font-weight:600;padding:4px 10px;border:1px solid #99c6c0;border-radius:99px;background:#f0faf6}
+       .html-toolbar .html-en-link:hover{color:#3b82f6;border-color:#3b82f6}
+       .html-toolbar .html-transcript-link{font-size:13px;color:#0f766e;text-decoration:none;white-space:nowrap;font-weight:600;padding:4px 10px;border:1px solid #99d1c8;border-radius:99px;background:#f0fdfa}
+       .html-toolbar .html-transcript-link:hover{color:#3b82f6;border-color:#3b82f6}
+       @media (max-width:640px){
+  .html-toolbar{flex-wrap:wrap;gap:10px;padding:10px 12px}
+  .html-toolbar-title{flex-basis:100%;order:-1;font-size:13px}
+  .html-toolbar .html-audio{width:100%}
+}
+
+body{padding:0!important;margin:0!important}
+.container{padding:48px 60px}
+@media (max-width:640px){.container{padding:16px 12px!important}.container{max-width:100%!important}h1{font-size:24px!important}h2,.sec-title{font-size:18px!important}h3{font-size:16px!important}p,li{font-size:14px!important}.summary-line{font-size:15px!important;padding:14px 16px!important}.map,.card,.timeline{padding:16px!important;margin-bottom:16px!important}.map h2{font-size:18px!important}.diagram{gap:10px!important;padding:10px 0!important}.node{min-width:100px!important;padding:12px 16px!important;font-size:13px!important}.arrow{font-size:18px!important}.conclusion{padding:20px!important}.footer{padding:20px 0 12px!important}}
+</style>
+</head>
+<body>
+<div class="html-toolbar">
+  <a class="back-link" href="index.html">← 返回首页</a>
+  <div class="html-toolbar-title">Vol.24 从饮料到零食，聊聊日本人的「健康执念」</div>
+  <audio controls preload="metadata" class="html-audio" src="audio/japan_health_obsession_snacks.mp3">您的浏览器不支持音频播放</audio>
+  
+  
+  <a class="html-svg-link" href="viewer.html?f=japan_health_obsession_snacks-总结.svg" target="_blank">SVG 版 ↗</a>
+</div>
+<div class="container">
+
+<h1>Vol.24 从饮料到零食，聊聊日本人的「健康执念」</h1>
+<div class="meta">
+  <span class="tag tag-blue">河童打扰了！</span>
+  <span class="tag tag-purple">日本消费</span>
+  <span class="tag tag-orange">1小时15分</span>
+  <span class="tag tag-green">Tomo / 沙拉</span>
+  <span class="tag tag-gray">便利店健康大战</span>
+</div>
+
+<div class="summary-line">
+<strong>一句话概括：</strong>日本人的健康执念，不只是药妆柜里的营养品，而是便利店饮料零食被改造成「功能战场」：特保/机能性表示食品制度、乳酸菌传统、能量饮料时代情绪、茶饮料堆叠三高卖点、啤酒做减法、睡眠赛道崛起。关注健康是好事，但要对「喝一口就解决问题」保持平常心。
+</div>
+
+<div class="timeline">
+  <h3>关键时间轴</h3>
+  <div class="timeline-item"><span class="timeline-time">00:47</span><span class="timeline-text">痴迷成这样：健康还是不健康？焦虑驱动</span></div>
+  <div class="timeline-item"><span class="timeline-time">05:30</span><span class="timeline-text">健康意识养成：美援营养、展会图解、政策导向</span></div>
+  <div class="timeline-item"><span class="timeline-time">17:08</span><span class="timeline-text">乳酸菌传统艺能：老牌乳企与酸奶叙事</span></div>
+  <div class="timeline-item"><span class="timeline-time">31:43</span><span class="timeline-text">能量/运动饮料：用力宝等产品承接时代努力神话</span></div>
+  <div class="timeline-item"><span class="timeline-time">40:30</span><span class="timeline-text">茶饮料排列组合：控糖脂胆固醇到记忆压力</span></div>
+  <div class="timeline-item"><span class="timeline-time">50:34</span><span class="timeline-text">啤酒健康减法：酒精原罪下的产品改造</span></div>
+  <div class="timeline-item"><span class="timeline-time">53:18</span><span class="timeline-text">后疫情爆款：睡眠质量饮品</span></div>
+  <div class="timeline-item"><span class="timeline-time">57:40</span><span class="timeline-text">大赏机制与专业内容；结尾谈平常心</span></div>
+</div>
+
+<div class="map">
+  <h2>核心脉络</h2>
+  <div class="diagram">
+    <div class="node">焦虑与制度<br/><small>特保 · 机能性表示</small></div>
+    <div class="arrow">→</div>
+    <div class="node node-green">品类战争<br/><small>乳 · 能量 · 茶 · 酒</small></div>
+    <div class="arrow">→</div>
+    <div class="node node-orange">新卖点<br/><small>睡眠 · 压力 · 大赏</small></div>
+  </div>
+</div>
+
+<div class="correction">
+  <h3>⚠ 常见误解 / 认知纠偏</h3>
+  <p>便利店货架上的「0糖/控血糖/助眠」不是医疗方案，是营销与法规标签共舞的结果。节目明确不背书任何成分；成年人只为自己负责。健康意识有战后营养教育与政策根基，不全是当代智商税，但「饮料技能点满」已经接近荒诞。</p>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">执念从哪来</h2>
+  <div class="card">
+    <h3>营养观念如何被铺开</h3>
+    <p><b>核心机制：</b>战后学校供餐、营养展会人体图解、保健所巡展，把「哪里不舒服吃什么维生素」做成常识。美援面粉牛奶有营养叙事，也有供给过剩背景——健康话语常与产业利益缠在一起。</p>
+    <p><b>适用边界：</b>理解起源不等于否定现代营养学；要分清「建立意识」与「被货架收割」。</p>
+  </div>
+  <div class="card card-purple">
+    <h3><span class="speaker speaker-host">主持人</span>乳酸菌与能量饮料的时代情绪</h3>
+    <p>老牌乳企很早把酸奶/供奶做成国民习惯；能量饮料则吃准高速增长期「努力有用」的情绪，广告与冷柜陈列一起制造渴望。宝矿力一类运动饮料把补水写成青春叙事——功能被提炼成形象。</p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">货架上的加法与减法</h2>
+  <table>
+    <tr><th>品类</th><th>策略</th><th>风险</th></tr>
+    <tr><td>茶饮料</td><td>功能排列组合：三高、脂肪、记忆、压力</td><td>卖点过载，消费者无法验证</td></tr>
+    <tr><td>啤酒</td><td>健康减法：降原罪感</td><td>酒精本质限制，易变成自我安慰</td></tr>
+    <tr><td>睡眠饮</td><td>后疫情刚需赛道</td><td>把睡眠问题外包给一瓶饮料</td></tr>
+    <tr><td>大赏/评测</td><td>专业内容推动迭代</td><td>奖项也可能成为新营销素材</td></tr>
+  </table>
+  <div class="card card-orange">
+    <h3>⚠ 把焦虑当成永久需求</h3>
+    <p><b>原因：</b>调查里健康与灾害常是日本人最担忧事项，品牌擅长把担忧商品化。</p>
+    <div class="pitfall">节目结尾提醒：关注健康是好事，但要对健康保有平常心——不是货架上每一项功能都值得追。</div>
+    <p><b>解法：</b>先问生活习惯漏洞（睡、动、吃），再问要不要功能饮料。</p>
+    <p><b>严重程度：</b>小心——长期用消费替代调整，会错过真正有效的干预。</p>
+  </div>
+  <div class="card card-green">
+    <h3>💡 心法：看标签制度，不看口号</h3>
+    <p>特保与机能性表示食品提供合规话术框架，也让功能内卷合法加速。读日本消费，先认制度层级，再看创意广告。</p>
+  </div>
+</div>
+
+<div class="conclusion">
+  <h2>总结与行动</h2>
+  <h3>核心要点</h3>
+  <ul>
+    <li>健康执念有历史与政策根，不只是当代营销。</li>
+    <li>便利店是最小战场：乳、能量、茶、酒、睡眠全在卷功能。</li>
+    <li>品牌把时代情绪（努力、焦虑、失眠）提炼成形象与冷柜策略。</li>
+    <li>功能加法与酒精减法都可能过度承诺。</li>
+    <li>平常心：先生活习惯，后功能商品。</li>
+  </ul>
+  <h3>行动清单</h3>
+  <ol>
+    <li>买功能饮前写一句：我要解决的是症状还是习惯？习惯问题优先非购买方案。</li>
+    <li>认标签：这是特保、机能性表示，还是普通营销语？层级不同，证据强度不同。</li>
+    <li>同一功能只留一款做对比，避免货架收集癖。</li>
+    <li>看日本案例时迁移「焦虑商品化」机制，不迁移具体网红成分。</li>
+    <li>睡眠问题先固定作息一周，再决定要不要助眠饮料。</li>
+  </ol>
+  <h3>关键认知转变</h3>
+  <p>以前容易把日本健康货架看成精致生活示范或单纯智商税。现在更清楚：那是焦虑、制度与产业创新的共振。可学的是如何把需求做细；要防的是把人生问题全部灌进瓶子。</p>
+</div>
+<div class="footer">河童打扰了！ · 日本人的健康执念 · 内容总结</div>
+</div>
+</body>
+</html>

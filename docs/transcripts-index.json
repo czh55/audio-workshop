@@ -1,7 +1,103 @@
 {
- "generated": "2026-12-13",
- "count": 231,
+ "generated": "2026-12-15",
+ "count": 237,
  "items": [
+  {
+   "slug": "coffee_blind_test_brands",
+   "title": "93. 盲测三款咖啡｜别自信，咖啡爱好者也未必猜得对品牌",
+   "date": "2026-12-15",
+   "author": "商业有厘头",
+   "tags": [
+    "产品测试",
+    "咖啡",
+    "商业",
+    "益普索"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/6b2015273138cd2cca959110",
+   "duration": "1小时03分",
+   "words": 20863,
+   "file": "transcripts/coffee_blind_test_brands.txt"
+  },
+  {
+   "slug": "hk_four_families_realty",
+   "title": "No.69 🇭🇰 香港四大家族",
+   "date": "2026-12-15",
+   "author": "半拿铁 | 商业沉浮录",
+   "tags": [
+    "香港",
+    "地产",
+    "家族企业",
+    "商业史"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/650afce99687557971d2e6f7",
+   "duration": "1小时37分",
+   "words": 30255,
+   "file": "transcripts/hk_four_families_realty.txt"
+  },
+  {
+   "slug": "japan_health_obsession_snacks",
+   "title": "Vol.24 从饮料到零食，聊聊日本人的「健康执念」",
+   "date": "2026-12-15",
+   "author": "河童打扰了！",
+   "tags": [
+    "日本",
+    "健康",
+    "饮料",
+    "消费"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/665565aac59d1e57572b56dc",
+   "duration": "1小时15分",
+   "words": 22623,
+   "file": "transcripts/japan_health_obsession_snacks.txt"
+  },
+  {
+   "slug": "mccafe_mcdonalds_coffee",
+   "title": "EPS 010：☕️ 为什么麦当劳一定要做McCafé？",
+   "date": "2026-12-15",
+   "author": "咖啤OK",
+   "tags": [
+    "麦当劳",
+    "咖啡",
+    "零售",
+    "品牌"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/68e6140b8e321a0d6f4b3bd8",
+   "duration": "40分",
+   "words": 12253,
+   "file": "transcripts/mccafe_mcdonalds_coffee.txt"
+  },
+  {
+   "slug": "midlife_spending_shift",
+   "title": "Ep.9 消费变形记：人到中年，我省了什么，又花了什么？",
+   "date": "2026-12-15",
+   "author": "人在井底",
+   "tags": [
+    "中年",
+    "消费",
+    "家庭",
+    "理财"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/68aeb79f5faf368659a683bd",
+   "duration": "1小时06分",
+   "words": 24038,
+   "file": "transcripts/midlife_spending_shift.txt"
+  },
+  {
+   "slug": "restaurant_picking_guide",
+   "title": "06.挑餐厅指南！美食编辑干货拆解，带你轻松看懂餐厅门道",
+   "date": "2026-12-15",
+   "author": "再吃一口 one more BITE",
+   "tags": [
+    "美食",
+    "餐厅",
+    "消费",
+    "攻略"
+   ],
+   "url": "https://www.xiaoyuzhoufm.com/episode/668e3896ae8e21859ad487bd",
+   "duration": "1小时03分",
+   "words": 21443,
+   "file": "transcripts/restaurant_picking_guide.txt"
+  },
   {
    "slug": "japan_bubble_lessons",
    "title": "日本泡沫经济启示录：被牺牲的那代人教了我们什么？",

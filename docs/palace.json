@@ -806,6 +806,22 @@
      "hook": "泡沫破了，1000万房贷一分不少",
      "no": 237,
      "audio": true
+    },
+    {
+     "slot": "W-1-2",
+     "filename": "coffee_blind_test_brands-总结.svg",
+     "kind": "podcast",
+     "hook": "揭晓瑞幸才发现最爱是它",
+     "no": 239,
+     "audio": true
+    },
+    {
+     "slot": "W-1-3",
+     "filename": "hk_four_families_realty-总结.svg",
+     "kind": "podcast",
+     "hook": "四条鲨鱼把城市房价咬死了",
+     "no": 240,
+     "audio": true
     }
    ],
    "keywords": [
@@ -1899,6 +1915,14 @@
      "hook": "意外怀孕后的身体功课",
      "audio": true,
      "no": 203
+    },
+    {
+     "slot": "E-2-3",
+     "filename": "japan_health_obsession_snacks-总结.svg",
+     "kind": "podcast",
+     "hook": "便利店饮料点满三高技能",
+     "no": 241,
+     "audio": true
     }
    ],
    "keywords": [
@@ -2034,6 +2058,22 @@
      "hook": "吃掉 1000 个上海面包的排行榜",
      "audio": true,
      "no": 216
+    },
+    {
+     "slot": "S-2-2",
+     "filename": "mccafe_mcdonalds_coffee-总结.svg",
+     "kind": "podcast",
+     "hook": "黄杯子在汉堡柜台旁假装咖啡店",
+     "no": 242,
+     "audio": true
+    },
+    {
+     "slot": "S-2-3",
+     "filename": "restaurant_picking_guide-总结.svg",
+     "kind": "podcast",
+     "hook": "好评海里捞出未解冻的肉",
+     "no": 243,
+     "audio": true
     }
    ],
    "keywords": [
@@ -2197,6 +2237,14 @@
      "hook": "在车上换裤子的边界题",
      "audio": true,
      "no": 233
+    },
+    {
+     "slot": "S-2-6",
+     "filename": "midlife_spending_shift-总结.svg",
+     "kind": "podcast",
+     "hook": "孩子穿八块自己穿四位数",
+     "no": 244,
+     "audio": true
     }
    ],
    "keywords": [
@@ -2531,6 +2579,36 @@
    "to": "memory_palace_brain-总结.svg",
    "type": "对立",
    "note": "记住不等于会用：实践论要求回到现场验证"
+  },
+  {
+   "from": "coffee_blind_test_brands-总结.svg",
+   "to": "mccafe_mcdonalds_coffee-总结.svg",
+   "type": "延伸",
+   "note": "专业产品测试视角，对照快餐咖啡的品牌加持"
+  },
+  {
+   "from": "hk_four_families_realty-总结.svg",
+   "to": "japan_bubble_lessons-总结.svg",
+   "type": "延伸",
+   "note": "地产繁荣与住房锁死的东亚对照"
+  },
+  {
+   "from": "midlife_spending_shift-总结.svg",
+   "to": "no_substitute_longterm-总结.svg",
+   "type": "对立",
+   "note": "中年该省省该花花，对照长期主义不将就"
+  },
+  {
+   "from": "restaurant_picking_guide-总结.svg",
+   "to": "shanghai_bread_1000-总结.svg",
+   "type": "延伸",
+   "note": "同一「再吃一口」系列的城市吃喝筛选方法"
+  },
+  {
+   "from": "japan_health_obsession_snacks-总结.svg",
+   "to": "ziran_fat_loss_vol65-总结.svg",
+   "type": "对立",
+   "note": "功能饮料焦虑 vs 自然减脂的平常心"
   }
  ],
  "version": 1,

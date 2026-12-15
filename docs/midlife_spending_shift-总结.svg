@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2926" viewBox="0 0 1320 2926">
+  <foreignObject x="0" y="0" width="1320" height="2926">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:20px;font-weight:700;color:#334155;margin-bottom:12px}
+p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul,ol{padding-left:24px;margin:8px 0}
+li{font-size:15px;line-height:1.8;color:#475569;margin-bottom:6px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px}
+.tag-blue{background:#dbeafe;color:#1e40af}
+.tag-green{background:#d1fae5;color:#065f46}
+.tag-orange{background:#ffedd5;color:#9a3412}
+.tag-purple{background:#ede9fe;color:#6b21a8}
+.tag-red{background:#fee2e2;color:#991b1b}
+.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:12px 0 20px}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:20px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline{background:#fff;border-radius:16px;padding:24px 28px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline h3{color:#1e40af;margin-bottom:12px}
+.timeline-item{display:flex;align-items:baseline;padding:8px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:14px;font-weight:700;color:#3b82f6;min-width:70px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:15px;color:#475569}
+.map{background:#fff;border-radius:20px;padding:36px;margin-bottom:28px;box-shadow:0 4px 24px rgba(0,0,0,0.06)}
+.map h2{font-size:24px;margin-top:0;border-bottom:none;padding-bottom:0}
+.diagram{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;padding:20px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:16px;padding:20px 28px;text-align:center;min-width:160px;font-weight:700;font-size:16px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border-color:#6ee7b7;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border-color:#fdba74;color:#9a3412}
+.arrow{font-size:24px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:20px 24px;border-radius:12px;margin-bottom:24px}
+.correction h3{color:#92400e;margin-bottom:8px}
+.correction p{color:#92400e;font-size:15px}
+.section{margin-bottom:32px}
+.sec-title{font-size:22px;font-weight:700;color:#1e40af;margin-bottom:16px;padding-left:16px;border-left:4px solid #3b82f6}
+.card{background:#fff;border-radius:16px;padding:32px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,0.06);border-left:5px solid #3b82f6}
+.card.card-green{border-left-color:#10b981}
+.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}
+.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+.card .highlight{background:#fef3c7;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#92400e;border-left:4px solid #f59e0b}
+.card .quote{background:#f8fafc;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#64748b;border-left:4px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 14px;border-radius:10px;margin:8px 0;font-size:14px;color:#166534}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.speaker{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;margin-right:8px}
+.speaker-host{background:#dbeafe;color:#1e40af}
+.speaker-guest{background:#ede9fe;color:#6b21a8}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af;border-bottom:2px solid #cbd5e1}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+tr:nth-child(even) td{background:#fafbfc}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{font-size:26px;font-weight:800;margin-top:0;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.2);color:#fff}
+.conclusion h3{font-size:18px;font-weight:700;color:rgba(255,255,255,0.9);margin:20px 0 10px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,0.9);font-size:15px}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      <div class="container">
+
+<h1>Ep.9 消费变形记：人到中年，我省了什么，又花了什么？</h1>
+<div class="meta">
+  <span class="tag tag-blue">人在井底</span>
+  <span class="tag tag-purple">中年消费</span>
+  <span class="tag tag-orange">1小时06分</span>
+  <span class="tag tag-green">邱莫言 / 舟老师</span>
+  <span class="tag tag-gray">嘉宾 十二月 · 烈叔</span>
+</div>
+
+<div class="summary-line">
+<strong>一句话概括：</strong>中年消费不是单纯变抠：十二月把悦己时装做成闲鱼开源，烈叔把爱好玩到可变现，邱莫言用二手与临期换正反馈，舟老师则几乎退出品牌视野。该省省在通勤与重复开支，该花花在健康、工具与可变现爱好；夫妻共识与「穷教育」共识，比单笔冲动更决定家庭现金流。
+</div>
+
+<div class="timeline">
+  <h3>关键时间轴</h3>
+  <div class="timeline-item"><span class="timeline-time">03:40</span><span class="timeline-text">服饰高消费遇上学区/家庭账本：钱往哪倾斜</span></div>
+  <div class="timeline-item"><span class="timeline-time">06:29</span><span class="timeline-text">夫妻财务与消费分歧：分管、共识、空调与日料之争</span></div>
+  <div class="timeline-item"><span class="timeline-time">10:10</span><span class="timeline-text">限量爱好退坑变现；闲鱼卖闲置</span></div>
+  <div class="timeline-item"><span class="timeline-time">18:43</span><span class="timeline-text">「穷教育」共识 vs 鸡娃大赛</span></div>
+  <div class="timeline-item"><span class="timeline-time">26:15</span><span class="timeline-text">该省则省：打车组合、二手检索、临期、记账</span></div>
+  <div class="timeline-item"><span class="timeline-time">40:43</span><span class="timeline-text">开源：闲鱼 GMV、定投意外收益、爱好产品化</span></div>
+  <div class="timeline-item"><span class="timeline-time">52:44</span><span class="timeline-text">奢侈品为何砍：拥有过之后才祛魅</span></div>
+  <div class="timeline-item"><span class="timeline-time">01:00:17</span><span class="timeline-text">假如有 1000 万 / 假如现金流崩溃</span></div>
+</div>
+
+<div class="map">
+  <h2>核心脉络</h2>
+  <div class="diagram">
+    <div class="node">砍重复开支<br/><small>通勤 · 闲置 · 临期</small></div>
+    <div class="arrow">→</div>
+    <div class="node node-green">保正反馈<br/><small>悦己 · 健康 · 工具</small></div>
+    <div class="arrow">→</div>
+    <div class="node node-orange">能开源<br/><small>二手 · 爱好变现</small></div>
+  </div>
+</div>
+
+<div class="correction">
+  <h3>⚠ 常见误解 / 认知纠偏</h3>
+  <p>中年「低欲望」不等于道德优越，也不等于全面躺平。有人低欲望是被资本忽略后的隐身；有人省下通勤却把钱花进电驴防晒与公司换装；有人砍奢侈品是因为拥有过后祛魅。关键不是省的金额，而是家庭是否形成可执行的排序：实用 / 家庭 / 悦己。</p>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">四种中年样本</h2>
+  <table>
+    <tr><th>角色</th><th>省什么</th><th>花什么</th><th>关键机制</th></tr>
+    <tr><td>十二月</td><td>孩子衣服极致廉价；少鸡娃</td><td>自己的四位数衣着；闲鱼卖货</td><td>夫妻共识稳，悦己可开源</td></tr>
+    <tr><td>烈叔</td><td>少买闲置潮玩堆库存</td><td>能增值的爱好与自制服饰</td><td>爱好事业化，消费变生产资料</td></tr>
+    <tr><td>邱莫言</td><td>打车+地铁组合、临期、先搜二手</td><td>有正反馈的必要开支</td><td>经济上行记忆消退后的谨慎</td></tr>
+    <tr><td>舟老师</td><td>几乎不消费、不留品牌数据</td><td>极少；连书都少买</td><td>商业世界的隐身者样本</td></tr>
+  </table>
+
+  <div class="card card-orange">
+    <h3>⚠ 把「为孩子花钱」自动当成正义</h3>
+    <p><b>原因：</b>中年后家庭账本压过个人账本，学区、兴趣班容易变成不可讨论项。</p>
+    <div class="pitfall">嘉宾夫妇消费观可以大相径庭，却能在「穷教育」上达成共识——说明真正昂贵的是竞赛式投入，不是基本养育。</div>
+    <p><b>解法：</b>把教育开支拆成「必要养育 / 竞赛溢价 / 父母焦虑外包」三列，再谈省不省。</p>
+    <p><b>严重程度：</b>小心到致命，取决于城市学区与家庭杠杆。</p>
+  </div>
+
+  <div class="card card-green">
+    <h3>💡 心法：先有正反馈，再谈省</h3>
+    <p>中年人砍的是没有反馈的符号消费（包、表、为证明阶段的奖励），留下的是能改善睡眠、通勤、现金流或可变现的支出。闲置不卖会占空间与现金；卖出去既是断舍离也是开源。</p>
+    <div class="action">怎么用：给近三个月账单贴标签——重复无感 / 家庭刚需 / 悦己可复用 / 可变现。先砍第一类，再谈冲动。</div>
+  </div>
+</div>
+
+<div class="conclusion">
+  <h2>总结与行动</h2>
+  <h3>核心要点</h3>
+  <ul>
+    <li>中年消费变形的主轴是排序：实用、家庭、悦己如何排队。</li>
+    <li>省钱手段里，交通组合、二手、临期、卖闲置是高频可复制项。</li>
+    <li>开源不一定要副业公司：闲鱼、定投、爱好产品化都算。</li>
+    <li>奢侈品祛魅常常需要「拥有过」；未拥有时的想象更贵。</li>
+    <li>夫妻/代际共识比单人意志更能决定家庭消费能否执行。</li>
+  </ul>
+  <h3>行动清单</h3>
+  <ol>
+    <li>列出本月三笔「无正反馈」开支，下周用二手或取消订阅替代其中一笔。</li>
+    <li>和伴侣只对齐一件事：教育竞赛要不要打；先达成「穷教育」或「有限投入」书面共识。</li>
+    <li>挑 10 件未穿/未用闲置上架，设 30 天卖出目标，回收现金与空间。</li>
+    <li>通勤账：打车次数×单价 vs 地铁/电驴组合，算一年差额再决定身份焦虑值不值。</li>
+    <li>写两段预案：多 1000 万怎么花；失业三个月砍什么——逼出真实优先级。</li>
+  </ol>
+  <h3>关键认知转变</h3>
+  <p>以前容易把中年消费理解成「人到中年就该省」。现在更清楚：省是手段，排序才是能力。能开源的悦己不是堕落，不能复用的符号消费才是；家庭共识一旦缺失，任何省钱技巧都会在下一场争吵里归零。</p>
+</div>
+<div class="footer">人在井底 · 中年消费变形记 · 内容总结</div>
+</div>
+    </div>
+  </foreignObject>
+</svg>

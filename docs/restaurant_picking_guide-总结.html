@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>06.挑餐厅指南！美食编辑干货拆解，带你轻松看懂餐厅门道</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:20px;font-weight:700;color:#334155;margin-bottom:12px}
+p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul,ol{padding-left:24px;margin:8px 0}
+li{font-size:15px;line-height:1.8;color:#475569;margin-bottom:6px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px}
+.tag-blue{background:#dbeafe;color:#1e40af}
+.tag-green{background:#d1fae5;color:#065f46}
+.tag-orange{background:#ffedd5;color:#9a3412}
+.tag-purple{background:#ede9fe;color:#6b21a8}
+.tag-red{background:#fee2e2;color:#991b1b}
+.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:12px 0 20px}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:20px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline{background:#fff;border-radius:16px;padding:24px 28px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline h3{color:#1e40af;margin-bottom:12px}
+.timeline-item{display:flex;align-items:baseline;padding:8px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:14px;font-weight:700;color:#3b82f6;min-width:70px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:15px;color:#475569}
+.map{background:#fff;border-radius:20px;padding:36px;margin-bottom:28px;box-shadow:0 4px 24px rgba(0,0,0,0.06)}
+.map h2{font-size:24px;margin-top:0;border-bottom:none;padding-bottom:0}
+.diagram{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;padding:20px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:16px;padding:20px 28px;text-align:center;min-width:160px;font-weight:700;font-size:16px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border-color:#6ee7b7;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border-color:#fdba74;color:#9a3412}
+.arrow{font-size:24px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:20px 24px;border-radius:12px;margin-bottom:24px}
+.correction h3{color:#92400e;margin-bottom:8px}
+.correction p{color:#92400e;font-size:15px}
+.section{margin-bottom:32px}
+.sec-title{font-size:22px;font-weight:700;color:#1e40af;margin-bottom:16px;padding-left:16px;border-left:4px solid #3b82f6}
+.card{background:#fff;border-radius:16px;padding:32px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,0.06);border-left:5px solid #3b82f6}
+.card.card-green{border-left-color:#10b981}
+.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}
+.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+.card .highlight{background:#fef3c7;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#92400e;border-left:4px solid #f59e0b}
+.card .quote{background:#f8fafc;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#64748b;border-left:4px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 14px;border-radius:10px;margin:8px 0;font-size:14px;color:#166534}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.speaker{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;margin-right:8px}
+.speaker-host{background:#dbeafe;color:#1e40af}
+.speaker-guest{background:#ede9fe;color:#6b21a8}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af;border-bottom:2px solid #cbd5e1}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+tr:nth-child(even) td{background:#fafbfc}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{font-size:26px;font-weight:800;margin-top:0;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.2);color:#fff}
+.conclusion h3{font-size:18px;font-weight:700;color:rgba(255,255,255,0.9);margin:20px 0 10px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,0.9);font-size:15px}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}
+.html-toolbar{position:sticky;top:0;z-index:100;display:flex;align-items:center;gap:16px;padding:12px 20px;background:rgba(248,250,252,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e2e8f0;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.html-toolbar .back-link{font-size:14px;color:#3b82f6;text-decoration:none;white-space:nowrap;font-weight:600}
+.html-toolbar .back-link:hover{text-decoration:underline}
+.html-toolbar-title{flex:1;font-size:14px;font-weight:600;color:#1e293b;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.html-toolbar .html-audio{width:260px;height:36px;border-radius:8px}
+       .html-toolbar .html-svg-link{font-size:13px;color:#64748b;text-decoration:none;white-space:nowrap}
+       .html-toolbar .html-svg-link:hover{color:#3b82f6;text-decoration:underline}
+       .html-toolbar .html-en-link{font-size:13px;color:#0d686c;text-decoration:none;white-space:nowrap;font-weight:600;padding:4px 10px;border:1px solid #99c6c0;border-radius:99px;background:#f0faf6}
+       .html-toolbar .html-en-link:hover{color:#3b82f6;border-color:#3b82f6}
+       .html-toolbar .html-transcript-link{font-size:13px;color:#0f766e;text-decoration:none;white-space:nowrap;font-weight:600;padding:4px 10px;border:1px solid #99d1c8;border-radius:99px;background:#f0fdfa}
+       .html-toolbar .html-transcript-link:hover{color:#3b82f6;border-color:#3b82f6}
+       @media (max-width:640px){
+  .html-toolbar{flex-wrap:wrap;gap:10px;padding:10px 12px}
+  .html-toolbar-title{flex-basis:100%;order:-1;font-size:13px}
+  .html-toolbar .html-audio{width:100%}
+}
+
+body{padding:0!important;margin:0!important}
+.container{padding:48px 60px}
+@media (max-width:640px){.container{padding:16px 12px!important}.container{max-width:100%!important}h1{font-size:24px!important}h2,.sec-title{font-size:18px!important}h3{font-size:16px!important}p,li{font-size:14px!important}.summary-line{font-size:15px!important;padding:14px 16px!important}.map,.card,.timeline{padding:16px!important;margin-bottom:16px!important}.map h2{font-size:18px!important}.diagram{gap:10px!important;padding:10px 0!important}.node{min-width:100px!important;padding:12px 16px!important;font-size:13px!important}.arrow{font-size:18px!important}.conclusion{padding:20px!important}.footer{padding:20px 0 12px!important}}
+</style>
+</head>
+<body>
+<div class="html-toolbar">
+  <a class="back-link" href="index.html">← 返回首页</a>
+  <div class="html-toolbar-title">06.挑餐厅指南！美食编辑干货拆解，带你轻松看懂餐厅门道</div>
+  <audio controls preload="metadata" class="html-audio" src="audio/restaurant_picking_guide.mp3">您的浏览器不支持音频播放</audio>
+  
+  
+  <a class="html-svg-link" href="viewer.html?f=restaurant_picking_guide-总结.svg" target="_blank">SVG 版 ↗</a>
+</div>
+<div class="container">
+
+<h1>06.挑餐厅指南！美食编辑干货拆解，带你轻松看懂餐厅门道</h1>
+<div class="meta">
+  <span class="tag tag-blue">再吃一口 one more BITE</span>
+  <span class="tag tag-purple">挑餐厅</span>
+  <span class="tag tag-orange">1小时03分</span>
+  <span class="tag tag-green">黄穗穗</span>
+  <span class="tag tag-gray">嘉宾 木容 · 大半 · 小夏</span>
+</div>
+
+<div class="summary-line">
+<strong>一句话概括：</strong>点评好评海不是答案。企鹅吃喝编辑用关键词、差评质地、相册细节、到店观察与场景策略降低踩雷：先筛评论数与收藏，用小众菜名找地道店，在照片里当侦探，请客看氛围与酒单，旅游当 E 人问本地人，外卖另有一套避坑清单。
+</div>
+
+<div class="timeline">
+  <h3>关键时间轴</h3>
+  <div class="timeline-item"><span class="timeline-time">01:09</span><span class="timeline-text">先看评论数与收藏量，再谈好评率</span></div>
+  <div class="timeline-item"><span class="timeline-time">02:23</span><span class="timeline-text">小众菜名筛选地道餐厅</span></div>
+  <div class="timeline-item"><span class="timeline-time">06:28</span><span class="timeline-text">评论区关键词：温度、老、本地人、重庆人…</span></div>
+  <div class="timeline-item"><span class="timeline-time">13:18</span><span class="timeline-text">从照片看餐厅：辣椒/调料/自泡酒等「考究信号」</span></div>
+  <div class="timeline-item"><span class="timeline-time">21:17</span><span class="timeline-text">性价比：人均与期待匹配</span></div>
+  <div class="timeline-item"><span class="timeline-time">25:12</span><span class="timeline-text">进门观察：菜单小黑板是否真更新、清洁与细节</span></div>
+  <div class="timeline-item"><span class="timeline-time">36:59</span><span class="timeline-text">请客怎么选：酒单、份量、接受度</span></div>
+  <div class="timeline-item"><span class="timeline-time">48:47</span><span class="timeline-text">国外平台与外卖避坑</span></div>
+</div>
+
+<div class="map">
+  <h2>核心脉络</h2>
+  <div class="diagram">
+    <div class="node">线上筛选<br/><small>关键词 · 差评 · 相册</small></div>
+    <div class="arrow">→</div>
+    <div class="node node-green">到店验证<br/><small>菜单 · 环境 · 节奏</small></div>
+    <div class="arrow">→</div>
+    <div class="node node-orange">场景决策<br/><small>请客 · 旅行 · 外卖</small></div>
+  </div>
+</div>
+
+<div class="correction">
+  <h3>⚠ 常见误解 / 认知纠偏</h3>
+  <p>「全是好评」几乎无信息量。有用的往往是具体差评（温度不对、肉未解冻、口感老）和可检索的本地人评论。Tabelog 百名店也只能当初筛，不是真理；编辑亲测过「遥远百名店」变成咖喱刷锅水。</p>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">线上当侦探</h2>
+  <div class="card">
+    <h3>关键词与差评质地</h3>
+    <p><b>核心机制：</b>用小众菜名、地方身份词（如重庆人）缩小地道候选；在评论搜「老」「温度」「解冻」等可验证细节。卫生差、态度差是常见差评，未必等于不好吃，但具体工艺差评权重更高。</p>
+    <div class="action">怎么用：打开一家店，先搜 3 个关键词，再决定值不值得点开相册。</div>
+  </div>
+  <div class="card card-green">
+    <h3>相册里的考究信号</h3>
+    <p>人均不高却在辣椒/调料上较真、门面破但自泡酒整齐、本地调料摆得明白——这些细节比精修门头更能说明老板执念。反过来，落灰的「今日特选」小黑板是假模假样的危险信号。</p>
+  </div>
+  <div class="card card-orange">
+    <h3>⚠ 只看评分与网红滤镜</h3>
+    <p><b>原因：</b>评分可买，滤镜可修。</p>
+    <div class="pitfall">差评里「太咸太淡」信息弱；「温度/解冻/老」信息强。好评里只晒人像不晒菜，参考价值也弱。</div>
+    <p><b>解法：</b>建立固定口味的博主清单，比追热榜更稳。</p>
+    <p><b>严重程度：</b>小心——旅行只有一顿饭时成本更高。</p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">场景策略</h2>
+  <table>
+    <tr><th>场景</th><th>优先看什么</th><th>少做什么</th></tr>
+    <tr><td>请客</td><td>酒单、份量、外地人口味接受度</td><td>只选自己私藏重口店</td></tr>
+    <tr><td>旅游城市</td><td>问本地人、少只信景区榜</td><td>专程奔向「看起来很美但菜无信息」的店</td></tr>
+    <tr><td>国外</td><td>Tabelog/本地榜作初筛</td><td>把百名店当免检章</td></tr>
+    <tr><td>外卖</td><td>包装抗造菜、少点易塌甜品/炸物</td><td>用堂食品质预期衡量外卖</td></tr>
+  </table>
+  <div class="card">
+    <h3>💡 心法：挑餐厅是降低方差，不是追求极限分</h3>
+    <p>编辑方法的目标是少踩雷，不是每顿都神作。性价比=预期匹配；请客成功=对方舒服，不是证明你懂行。</p>
+  </div>
+</div>
+
+<div class="conclusion">
+  <h2>总结与行动</h2>
+  <h3>核心要点</h3>
+  <ul>
+    <li>评论数/收藏是门槛，好评率不是。</li>
+    <li>小众菜名与具体差评，比星级更能筛店。</li>
+    <li>相册与到店细节验证「老板是否认真」。</li>
+    <li>请客、旅行、外卖要用不同决策表。</li>
+    <li>任何榜单只做初筛，亲口与场景才算验收。</li>
+  </ul>
+  <h3>行动清单</h3>
+  <ol>
+    <li>收藏 5 个口味相近的评论者/博主，以后先看他们是否去过。</li>
+    <li>下一家候选店：搜「老」「温度」+一个菜名，再决定去不去。</li>
+    <li>进门先看菜单/小黑板是否真更新，再拍环境。</li>
+    <li>请客默认选「接受度高、份量足、酒单清楚」的店，私藏店留给熟人。</li>
+    <li>外卖清单单独做：哪些菜抗送，哪些必须到店。</li>
+  </ol>
+  <h3>关键认知转变</h3>
+  <p>以前容易被好评海和榜单牵着走。现在更清楚：挑餐厅是信息战——用可验证细节降低方差。你要的不是绝对真相，而是下一顿更不容易失望。</p>
+</div>
+<div class="footer">再吃一口 · 挑餐厅指南 · 内容总结</div>
+</div>
+</body>
+</html>

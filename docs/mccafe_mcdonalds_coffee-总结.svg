@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="3777" viewBox="0 0 1320 3777">
+  <foreignObject x="0" y="0" width="1320" height="3777">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:20px;font-weight:700;color:#334155;margin-bottom:12px}
+p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul,ol{padding-left:24px;margin:8px 0}
+li{font-size:15px;line-height:1.8;color:#475569;margin-bottom:6px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px}
+.tag-blue{background:#dbeafe;color:#1e40af}
+.tag-green{background:#d1fae5;color:#065f46}
+.tag-orange{background:#ffedd5;color:#9a3412}
+.tag-purple{background:#ede9fe;color:#6b21a8}
+.tag-red{background:#fee2e2;color:#991b1b}
+.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:12px 0 20px}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:20px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline{background:#fff;border-radius:16px;padding:24px 28px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline h3{color:#1e40af;margin-bottom:12px}
+.timeline-item{display:flex;align-items:baseline;padding:8px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:14px;font-weight:700;color:#3b82f6;min-width:70px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:15px;color:#475569}
+.map{background:#fff;border-radius:20px;padding:36px;margin-bottom:28px;box-shadow:0 4px 24px rgba(0,0,0,0.06)}
+.map h2{font-size:24px;margin-top:0;border-bottom:none;padding-bottom:0}
+.diagram{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;padding:20px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:16px;padding:20px 28px;text-align:center;min-width:160px;font-weight:700;font-size:16px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border-color:#6ee7b7;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border-color:#fdba74;color:#9a3412}
+.arrow{font-size:24px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:20px 24px;border-radius:12px;margin-bottom:24px}
+.correction h3{color:#92400e;margin-bottom:8px}
+.correction p{color:#92400e;font-size:15px}
+.section{margin-bottom:32px}
+.sec-title{font-size:22px;font-weight:700;color:#1e40af;margin-bottom:16px;padding-left:16px;border-left:4px solid #3b82f6}
+.card{background:#fff;border-radius:16px;padding:32px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,0.06);border-left:5px solid #3b82f6}
+.card.card-green{border-left-color:#10b981}
+.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}
+.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+.card .highlight{background:#fef3c7;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#92400e;border-left:4px solid #f59e0b}
+.card .quote{background:#f8fafc;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#64748b;border-left:4px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 14px;border-radius:10px;margin:8px 0;font-size:14px;color:#166534}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.speaker{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;margin-right:8px}
+.speaker-host{background:#dbeafe;color:#1e40af}
+.speaker-guest{background:#ede9fe;color:#6b21a8}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af;border-bottom:2px solid #cbd5e1}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+tr:nth-child(even) td{background:#fafbfc}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{font-size:26px;font-weight:800;margin-top:0;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.2);color:#fff}
+.conclusion h3{font-size:18px;font-weight:700;color:rgba(255,255,255,0.9);margin:20px 0 10px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,0.9);font-size:15px}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      <div class="container">
+
+<h1>EPS 010：☕️ 为什么麦当劳一定要做McCafé？</h1>
+<div class="meta">
+  <span class="tag tag-blue">咖啤OK</span>
+  <span class="tag tag-purple">McCafé</span>
+  <span class="tag tag-orange">40分</span>
+  <span class="tag tag-green">辛巳 / YOYO</span>
+  <span class="tag tag-gray">咖啡商业观察</span>
+</div>
+
+<div class="summary-line">
+<strong>一句话概括：</strong>麦当劳做 McCafé，不是顺手加一杯热饮，而是用子品牌把「快餐里的咖啡」升级成独立咖啡体验：店中店截现成客流，设备与豆子抬品质感，价位卡在便利店与星巴克/瑞幸之间，抢的是白领通勤与日常「顺手」心智，而不是第三空间叙事。
+</div>
+
+<div class="timeline">
+  <h3>关键时间轴</h3>
+  <div class="timeline-item"><span class="timeline-time">02:48</span><span class="timeline-text">快问快答：喝过麦咖啡吗？印象是套餐附赠还是正经咖啡？</span></div>
+  <div class="timeline-item"><span class="timeline-time">09:31</span><span class="timeline-text">咖啡的快餐附属身份：菜单里的普通饮品，和专业品质八竿子打不着</span></div>
+  <div class="timeline-item"><span class="timeline-time">11:27</span><span class="timeline-text">McCafé 诞生：澳大利亚起步，做成独立咖啡体验子品牌</span></div>
+  <div class="timeline-item"><span class="timeline-time">14:53</span><span class="timeline-text">全球扩张策略：标准黄杯、专业意式机、可独立门店也可店中店</span></div>
+  <div class="timeline-item"><span class="timeline-time">18:09</span><span class="timeline-text">中国路径：主打店中店；9.9 拿铁、早餐优惠抢通勤</span></div>
+  <div class="timeline-item"><span class="timeline-time">20:47</span><span class="timeline-text">为什么一定要做：从快餐到日常；抢年轻白领心智</span></div>
+  <div class="timeline-item"><span class="timeline-time">27:52</span><span class="timeline-text">文化意义与未来：咖啡成生活方式符号，「最顺手的一杯」</span></div>
+</div>
+
+<div class="map">
+  <h2>核心脉络</h2>
+  <div class="diagram">
+    <div class="node">套餐附赠热饮<br/><small>顺手 · 无专业感</small></div>
+    <div class="arrow">→</div>
+    <div class="node node-green">McCafé 子品牌<br/><small>独立柜台 · 专业机</small></div>
+    <div class="arrow">→</div>
+    <div class="node node-orange">日常心智<br/><small>通勤 · 性价比 · 顺手</small></div>
+  </div>
+  <p style="text-align:center;color:#64748b;font-size:14px;margin-top:8px">星巴克卖空间，瑞幸/库迪卖速度与价格，McCafé 卖「你本来就会来的那一站」。</p>
+</div>
+
+<div class="correction">
+  <h3>⚠ 常见误解 / 认知纠偏</h3>
+  <p>McCafé 不是「麦当劳顺便加热饮」。早期菜单咖啡确实是附赠感；子品牌成立后，目标是让人承认：这里也可以认真买一杯咖啡。它也不必做成星巴克式第三空间——多数中国门店是店中店，靠现成客流与极致性价比突围。</p>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">从附属饮品到子品牌</h2>
+
+  <div class="card">
+    <h3>为什么旧印象是「选豆浆还是选咖啡」</h3>
+    <p><b>核心机制：</b>早期咖啡挂在套餐饮料栏，和可乐并列。消费者把场景绑定在早餐/正餐，专业品质预期接近零。</p>
+    <p><b>关键理解：</b>McCafé 要打破的是「快餐店不会做正经咖啡」的默认。独立柜台、巨大黄色机罩、意式设备（节目提到兰奇里奥 Rancilio、金巴利 La Cimbali、Black Eagle 等）都是在视觉上宣告：这不是随便加热的杯子。</p>
+    <div class="relation">相关概念：子品牌隔离——用新名字承接咖啡专业感，避免被汉堡薯条的廉价联想拖死。</div>
+  </div>
+
+  <div class="card card-purple">
+    <h3><span class="speaker speaker-host">主持人</span>全球故事压缩成中国可用的打法</h3>
+    <p>节目梳理 McCafé 从海外诞生到扩张：可做独立店，也可嵌进麦当劳。中国更机灵的是店中店——成本低，客流现成，黄杯与早餐促销培养「每天一杯」。</p>
+    <div class="quote">"记不显得太贵，又让人觉得不是那么廉价。"</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">红海里卡位</h2>
+
+  <table>
+    <tr><th>玩家</th><th>主要卖什么</th><th>McCafé 怎么错位</th></tr>
+    <tr><td>星巴克</td><td>社交空间 / 高端心智</td><td>不拼第三空间，拼你已经在排队取餐</td></tr>
+    <tr><td>瑞幸 / 库迪</td><td>速度、价格、外送密度</td><td>借汉堡客流，少一层「专程为咖啡出门」</td></tr>
+    <tr><td>便利店咖啡</td><td>极低价、随手买</td><td>机器与豆子更讲究，观感更「像咖啡店」</td></tr>
+    <tr><td>McCafé</td><td>顺手 + 够专业 + 够便宜</td><td>卡在中间带，服务「本来就要来麦当劳」的人</td></tr>
+  </table>
+
+  <div class="card card-green">
+    <h3>为什么「一定要做」</h3>
+    <p><b>核心机制：</b>咖啡是年轻白领心智入口。只卖汉堡会把品牌锁在「饿了才来」；做成 McCafé，是把触点延长到通勤、下午续命、顺手一杯。</p>
+    <p><b>怎么用：</b>看连锁餐饮第二增长曲线时，问：新品类是寄生在老客流上，还是要求消费者改路线？店中店属于前者，成功率结构不同。</p>
+    <p><b>适用边界：</b>这解释的是战略动机，不保证每一杯都好喝，也不保证能从瑞幸手里大量抢单。本土化（抹茶拿铁、咖茶融合）是试验，不是护城河本身。</p>
+  </div>
+
+  <div class="card card-orange">
+    <h3>⚠ 把 McCafé 听成「要打败星巴克」</h3>
+    <p><b>原因：</b>节目提到对标专业咖啡店，容易滑向正面刚。</p>
+    <div class="pitfall">主播更强调的是：它未必成为你最特别的一杯，但很可能是最顺手的一杯。</div>
+    <p><b>解法：</b>用「场景替代」而不是「品牌替代」来理解——替代的是便利店热饮/套餐豆浆位，不全是精品店仪式感。</p>
+    <p><b>严重程度：</b>小心——误判会高估它的社交溢价，低估它的便利溢价。</p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">文化层：咖啡变成日常符号</h2>
+
+  <div class="card">
+    <h3>💡 心法：从提示饮料到生活方式零件</h3>
+    <p>主播们的感受是：咖啡早已不是提神工具那么简单，而是生活方式符号。McCafé 的野心是润物细无——在吃饱的同时给身体续能量，「下午继续当牛马的动力」。极致性价比让这种符号不必昂贵。</p>
+    <div class="action">怎么用：评估这类子品牌，看三件事——是否独立命名与动线、是否有可感知的设备/器具符号、是否有培养习惯的价格锚（如早餐价/9.9）。</div>
+  </div>
+</div>
+
+<div class="conclusion">
+  <h2>总结与行动</h2>
+  <h3>核心要点</h3>
+  <ul>
+    <li>菜单咖啡是附属；McCafé 是子品牌，卖独立咖啡体验。</li>
+    <li>中国主打店中店：低成本借用客流，用设备与黄杯制造专业感。</li>
+    <li>定位夹在便利店与精品/专业连锁之间，打「顺手」而非「第三空间」。</li>
+    <li>战略目的是抢年轻白领日常心智，把麦当劳从正餐场景拉进咖啡日常。</li>
+    <li>成功标准不是最潮，而是成为最容易被点到的那一杯。</li>
+  </ul>
+  <h3>行动清单</h3>
+  <ol>
+    <li>下次进店先看：咖啡是菜单一行字，还是独立柜台+专用机器？用这个区分「附赠」与「子品牌」。</li>
+    <li>对比通勤场景：若你本就会去麦当劳，McCafé 的决策成本是否低于专程点瑞幸？把「顺手」写成真实变量。</li>
+    <li>看促销时分开记：9.9/早餐价是在培养习惯，还是在清库存；习惯价消失后是否还点。</li>
+    <li>做餐饮第二曲线时，优先找「寄生老客流」的品类，再谈要不要开独立店。</li>
+    <li>别用星巴克体验标准审 McCafé；改用「是否稳定、是否顺手、是否配得上这个价格带」。</li>
+  </ol>
+  <h3>关键认知转变</h3>
+  <p>以前容易把麦当劳咖啡听成凑单热饮，或反过来听成要挑战精品咖啡的野心之作。现在更清楚：它在打一场心智迁移——让快餐点变成可以正经买咖啡的日常坐标。特别不特别不重要，顺不顺手才决定它能不能活在你的重复订单里。</p>
+</div>
+<div class="footer">咖啤OK · 为什么麦当劳一定要做McCafé · 内容总结</div>
+</div>
+
+    </div>
+  </foreignObject>
+</svg>
