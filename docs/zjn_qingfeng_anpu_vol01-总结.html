@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vol.01 青峰安溥来做客，聊聊人生也说点废话～</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:20px;font-weight:700;color:#334155;margin-bottom:12px}
+p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul,ol{padding-left:24px;margin:8px 0}
+li{font-size:15px;line-height:1.8;color:#475569;margin-bottom:6px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px}
+.tag-blue{background:#dbeafe;color:#1e40af}
+.tag-green{background:#d1fae5;color:#065f46}
+.tag-orange{background:#ffedd5;color:#9a3412}
+.tag-purple{background:#ede9fe;color:#6b21a8}
+.tag-red{background:#fee2e2;color:#991b1b}
+.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:12px 0 20px}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:20px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline{background:#fff;border-radius:16px;padding:24px 28px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline h3{color:#1e40af;margin-bottom:12px}
+.timeline-item{display:flex;align-items:baseline;padding:8px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:14px;font-weight:700;color:#3b82f6;min-width:70px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:15px;color:#475569}
+.map{background:#fff;border-radius:20px;padding:36px;margin-bottom:28px;box-shadow:0 4px 24px rgba(0,0,0,0.06)}
+.map h2{font-size:24px;margin-top:0;border-bottom:none;padding-bottom:0}
+.diagram{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;padding:20px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:16px;padding:20px 28px;text-align:center;min-width:160px;font-weight:700;font-size:16px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border-color:#6ee7b7;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border-color:#fdba74;color:#9a3412}
+.arrow{font-size:24px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:20px 24px;border-radius:12px;margin-bottom:24px}
+.correction h3{color:#92400e;margin-bottom:8px}
+.correction p{color:#92400e;font-size:15px}
+.section{margin-bottom:32px}
+.sec-title{font-size:22px;font-weight:700;color:#1e40af;margin-bottom:16px;padding-left:16px;border-left:4px solid #3b82f6}
+.card{background:#fff;border-radius:16px;padding:32px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,0.06);border-left:5px solid #3b82f6}
+.card.card-green{border-left-color:#10b981}
+.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}
+.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+.card .highlight{background:#fef3c7;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#92400e;border-left:4px solid #f59e0b}
+.card .quote{background:#f8fafc;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#64748b;border-left:4px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 14px;border-radius:10px;margin:8px 0;font-size:14px;color:#166534}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.speaker{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;margin-right:8px}
+.speaker-host{background:#dbeafe;color:#1e40af}
+.speaker-guest{background:#ede9fe;color:#6b21a8}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af;border-bottom:2px solid #cbd5e1}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+tr:nth-child(even) td{background:#fafbfc}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{font-size:26px;font-weight:800;margin-top:0;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.2);color:#fff}
+.conclusion h3{font-size:18px;font-weight:700;color:rgba(255,255,255,0.9);margin:20px 0 10px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,0.9);font-size:15px}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}
+@media (max-width:640px){body,.container{padding:16px 12px!important}.container{max-width:100%!important}h1{font-size:24px!important}h2,.sec-title{font-size:18px!important}h3{font-size:16px!important}p,li{font-size:14px!important}.summary-line{font-size:15px!important;padding:14px 16px!important}.map,.card,.timeline{padding:16px!important;margin-bottom:16px!important}.map h2{font-size:18px!important}.diagram{gap:10px!important;padding:10px 0!important}.node{min-width:100px!important;padding:12px 16px!important;font-size:13px!important}.arrow{font-size:18px!important}.conclusion{padding:20px!important}.footer{padding:20px 0 12px!important}}
+
+.html-toolbar{position:sticky;top:0;z-index:100;display:flex;align-items:center;gap:16px;padding:12px 20px;background:rgba(248,250,252,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e2e8f0;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.html-toolbar .back-link{font-size:14px;color:#3b82f6;text-decoration:none;white-space:nowrap;font-weight:600}
+.html-toolbar .back-link:hover{text-decoration:underline}
+.html-toolbar-title{flex:1;font-size:14px;font-weight:600;color:#1e293b;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.html-toolbar .html-audio{width:260px;height:36px;border-radius:8px}
+       .html-toolbar .html-svg-link{font-size:13px;color:#64748b;text-decoration:none;white-space:nowrap}
+       .html-toolbar .html-svg-link:hover{color:#3b82f6;text-decoration:underline}
+       .html-toolbar .html-en-link{font-size:13px;color:#0d686c;text-decoration:none;white-space:nowrap;font-weight:600;padding:4px 10px;border:1px solid #99c6c0;border-radius:99px;background:#f0faf6}
+       .html-toolbar .html-en-link:hover{color:#3b82f6;border-color:#3b82f6}
+       .html-toolbar .html-transcript-link{font-size:13px;color:#0f766e;text-decoration:none;white-space:nowrap;font-weight:600;padding:4px 10px;border:1px solid #99d1c8;border-radius:99px;background:#f0fdfa}
+       .html-toolbar .html-transcript-link:hover{color:#3b82f6;border-color:#3b82f6}
+       @media (max-width:640px){
+  .html-toolbar{flex-wrap:wrap;gap:10px;padding:10px 12px}
+  .html-toolbar-title{flex-basis:100%;order:-1;font-size:13px}
+  .html-toolbar .html-audio{width:100%}
+}
+
+body{padding:0!important;margin:0!important}
+.container{padding:48px 60px}
+@media (max-width:640px){.container{padding:16px 12px!important}.container{max-width:100%!important}h1{font-size:24px!important}h2,.sec-title{font-size:18px!important}h3{font-size:16px!important}p,li{font-size:14px!important}.summary-line{font-size:15px!important;padding:14px 16px!important}.map,.card,.timeline{padding:16px!important;margin-bottom:16px!important}.map h2{font-size:18px!important}.diagram{gap:10px!important;padding:10px 0!important}.node{min-width:100px!important;padding:12px 16px!important;font-size:13px!important}.arrow{font-size:18px!important}.conclusion{padding:20px!important}.footer{padding:20px 0 12px!important}}
+</style>
+</head>
+<body>
+<div class="html-toolbar">
+  <a class="back-link" href="index.html">← 返回首页</a>
+  <div class="html-toolbar-title">Vol.01 青峰安溥来做客，聊聊人生也说点废话～</div>
+  <audio controls preload="metadata" class="html-audio" src="audio/zjn_qingfeng_anpu_vol01.mp3">您的浏览器不支持音频播放</audio>
+  
+  
+  <a class="html-svg-link" href="viewer.html?f=zjn_qingfeng_anpu_vol01-总结.svg" target="_blank">SVG 版 ↗</a>
+</div>
+<div class="container">
+
+<h1>Vol.01 青峰安溥来做客，聊聊人生也说点废话～</h1>
+<div class="meta">
+  <span class="tag tag-blue">张钧甯｜话题之外</span>
+  <span class="tag tag-purple">认识自己</span>
+  <span class="tag tag-orange">1小时06分</span>
+  <span class="tag tag-green">张钧甯</span>
+  <span class="tag tag-gray">嘉宾 吴青峰 · 安溥</span>
+</div>
+<div class="summary-line">张钧甯首期播客请来吴青峰和安溥，主题是认识自己、表达自己、与自己相处，现场却大量跑题成损友废话。真正留下来的判断是：了解自己靠活过和处理事情，不靠 MBTI 标签；中年以后更重要的是说不、睡饱、照顾自己这件乐器，以及珍惜还能爱的人平安。</div>
+
+<div class="timeline">
+  <h3>关键时间轴</h3>
+  <div class="timeline-item"><span class="timeline-time">00:08</span><span class="timeline-text">尴尬开场；节目名「话题之外」，主题却是认识/表达/相处</span></div>
+  <div class="timeline-item"><span class="timeline-time">04:06</span><span class="timeline-text">三人如何认识：春浪后台、音乐剧排练被「关在一起」</span></div>
+  <div class="timeline-item"><span class="timeline-time">09:53</span><span class="timeline-text">安溥：真正转折是离婚，那是少数完全出于自己意志做完的事</span></div>
+  <div class="timeline-item"><span class="timeline-time">12:21</span><span class="timeline-text">钧甯：小时候不喜欢怕生的自己，演戏和吃昆虫是打开限制</span></div>
+  <div class="timeline-item"><span class="timeline-time">21:18</span><span class="timeline-text">青峰观察：钧甯为让大家都开心走弯路；三人拆 MBTI 标签</span></div>
+  <div class="timeline-item"><span class="timeline-time">24:46</span><span class="timeline-text">与其追问如何面对不被理解的自己，不如先理解自己</span></div>
+  <div class="timeline-item"><span class="timeline-time">28:23</span><span class="timeline-text">中年睡眠、说 no、安溥谈当妈后的睡眠被小孩打断</span></div>
+  <div class="timeline-item"><span class="timeline-time">32:20</span><span class="timeline-text">安溥：中年学会敬畏舍不得，而不是假装都能放下</span></div>
+  <div class="timeline-item"><span class="timeline-time">41:13</span><span class="timeline-text">青峰做制作圆满，仍想写舞曲；安溥休息，身体毛病随停工好转</span></div>
+  <div class="timeline-item"><span class="timeline-time">53:53</span><span class="timeline-text">后台乒乓球开嗓；死虫式；上海小旅行与「最好的时光」</span></div>
+</div>
+
+<div class="map">
+  <h2>核心脉络</h2>
+  <div class="diagram">
+    <div class="node">损友场<br/>跑题也是安全的表达</div>
+    <div class="arrow">→</div>
+    <div class="node-green">认识自己<br/>经历处理 · 拒绝标签</div>
+    <div class="arrow">→</div>
+    <div class="node-orange">中年安顿<br/>说不 · 身体 · 平安</div>
+  </div>
+</div>
+
+<div class="correction">
+  <h3>⚠ 常见误解 / 认知纠偏</h3>
+  <p>这期不是访谈节目的标准答案库。主持人自己承认不擅长控场，嘉宾多次把话题抢走。有营养的部分和没营养的部分缠在一起：后者展示的是「不需要一直解释自己」的关系质量。听的时候不要只摘金句，也别把玩笑里的「佛地魔」「假面好友」当成事实指控。</p>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">朋友如何帮你看见自己</h2>
+
+  <div class="card">
+    <h3><span class="speaker speaker-host">主持人</span>为什么开这个播客</h3>
+    <p>钧甯说想有一个平台，记录好朋友们正在经历的事。青峰调侃她会变成清流，因为别人都想很多主题。第一期主题落在「认识自己、表达自己、跟自己相处」，旁边却写着同事准备的梗「好久不见先来算旧账」。</p>
+    <div class="highlight">原文依据：节目名就叫「话题之外」，收尾也提醒听众不要预期在这里听到营养保证。</div>
+  </div>
+
+  <div class="card card-purple">
+    <h3><span class="speaker speaker-guest">嘉宾观点</span>成年后的朋友：舒服，是因为不用一直解释</h3>
+    <p>三人因工作与演出慢慢熟起来：春浪后台、音乐剧《向左走·向右走》排练。青峰和安溥帮不太会唱歌的演员，被钧甯称为救星。钧甯最熟的朋友多是小时候拍戏认识的人，如姚若宁等；她也承认会有新朋友，但最舒服的仍是旧识。</p>
+    <p><b>关键理解：</b>青峰后来能对已读不回不在乎，他把这当成被这两位朋友「修炼」出来的。关系的价值有时是提高你对误解的耐受力，而不是提供更多社交技巧。</p>
+    <div class="relation">对照 EP07：切切靠城市网络交友；这里是少数高密度、可互相拆台的老朋友。</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">认识自己：活过，而不是先贴标签</h2>
+
+  <div class="card card-purple">
+    <h3><span class="speaker speaker-guest">安溥</span>真正的转折，是出于自己意志做完的事</h3>
+    <p>发片、当歌手都会让她多了解自己一点。她认为真正转折是离婚：求学和当歌手时，很多选择是外界发生后你去接受或抵抗；离婚则是自己一个人把事情做完。</p>
+    <div class="quote">「应该不是先定好觉得自己是怎样，然后拿这一套去面对世界的吧。」</div>
+    <p><b>怎么用：</b>回顾让你改变的事件时，区分「被推着应对」和「你主动做完」——后者更改写自我认知。</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="speaker speaker-host">张钧甯</span>不喜欢某种个性，就把工作当训练场</h3>
+    <p>她小时候很明确不喜欢自己：怕大众、怕很多人，在人前容易恐慌。当演员很大一部分是为了挑战这种个性。多年前参加节目吃昆虫、高空弹跳，也是为了突破；她后来反而能吃生鱼片了。马拉松也是被带着去跑，之后才爱上跑步。</p>
+    <p><b>适用边界：</b>突破要以安全为底线。她当时也会追问消毒和代价；若没人说明代价，防备心重，还容易被说成难搞、不合群、不敬业。</p>
+    <div class="action">落地：选一个你怕但可逆、可退出的小挑战，而不是为节目效果赌身体。</div>
+  </div>
+
+  <div class="card card-orange">
+    <h3>⚠ 用 MBTI 定义别人或催眠自己</h3>
+    <p><b>原因：</b>青峰讨厌被问类型，觉得武断。他第一次认真测完，网友却说「你才不是」。钧甯小时候测过，后来也不爱被归类。安溥补充：若不愿累积生命经验、不消化自己在想什么，没有知识辅佐的思考是灾难。</p>
+    <div class="pitfall">「你们就只是想要别人做你们眼中的自己。」标签一旦用来强迫自证，就停止帮助认识。</div>
+    <p><b>解法：</b>把类型当话题可以，别当判决书。更有效的是持续感受情绪和想法的来去。</p>
+    <p><b>严重程度：</b>小心——会让人放弃理解自己，只剩表演人设。</p>
+  </div>
+
+  <div class="card card-green">
+    <h3>不被理解时，先问要不要解释</h3>
+    <p>安溥把问题翻过来：为什么前提是你必须面对不被理解的自己？若有人不理解，她不太想解释，也觉得没那么重要。公众人物被要求不断自证心意、实力、对错，更值得讨论的是如何不被拖进必须自证的循环。</p>
+    <p>钧甯的回应是：很多事情说不太有用，她就自己做；表演好坏由自己知道做到了什么来定。成长里最难的，是理解生命只跟自己有关，跟其他人眼光无关。</p>
+    <div class="quote">「人最不要做的事情，其实是不去理解自己。」</div>
+    <p><b>适用边界：</b>不是不在乎评价，而是知道评价终究没有「跟自己同步」重要。涉及法律责任或公共承诺时，解释仍可能必要。</p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">中年：身体这件乐器，以及最好的时光</h2>
+
+  <div class="card">
+    <h3>说不、睡觉、不再把牺牲讲成伟大</h3>
+    <p>青峰说以前为团体、工作人员、听众做不想做的事，会把牺牲讲得很壮烈；他现在觉得那是傲慢，应该先照顾好自己。安溥说自己到现在才能平静地说 no is no，不再死撑到让人看不出受伤。四十多岁要睡，睡眠质量比硬撑时长更重要。</p>
+    <div class="relation">安溥当妈后，睡眠品质很大程度取决于孩子；工作反而成为她的 me time。她能利落做完外面的事，是因为带着回家的意志。</div>
+  </div>
+
+  <div class="card card-purple">
+    <h3><span class="speaker speaker-guest">安溥</span>放不下就是放不下</h3>
+    <p>她说自己这两年有「见山又是山」的感觉：知道人终将舍得，但舍不得就是舍不得。年轻时认同自由、看开；中年要承认此刻做不到，并敬畏这件事。能有所失去，说明曾经拥有，仍是幸福。她也高兴自己不是变软弱，而是不再天不怕地不怕。</p>
+    <div class="quote">「敬畏无法失去或舍不得失去这件事情，才是非常重要的过程。」</div>
+    <p><b>适用边界：</b>敬畏不是继续抓紧不放一辈子；她同时相信有一天不会继续抓着。</p>
+  </div>
+
+  <div class="card">
+    <h3>工作还要不要做：动机被消耗时</h3>
+    <p>青峰当演唱会制作人，今年部分觉得圆满；场馆不能总如意，只能随缘，并安顿身边的人。剩下的梦想是写舞曲，不为定义形象。安溥说做专辑还有几百个想法，但此刻不想做也不可惜。歌手二十四小时绑着身体这件乐器；台上需要意志力，舆论消耗动机时，体能再好也可能撑不下去。她休息后，从前那些身体毛病好了，于是选择继续不工作。</p>
+    <p><b>对照：</b>钧甯仍爱演戏，只是从「整片海都想要」变成知道自己不要什么，愿意等状态对了再靠近。</p>
+    <div class="pitfall">把光鲜舞台理解成「他死不了」，会看不见敬业的成本。</div>
+  </div>
+
+  <div class="card card-green">
+    <h3>身体方法：开嗓、跑步上限、死虫式</h3>
+    <p>安溥后台放乒乓球桌，上台前微微发汗帮助开嗓；她有生之年想把乒乓球练好。钧甯医生限制她继续大运动量跑步，改轻度力量，并推荐死虫式：核心、臀、腰背都能带到，看起来和缓其实会出汗，脚伤或不适合剧烈震动时更合适。青峰早年推棒式、贴墙转腰。</p>
+    <p><b>适用边界：</b>运动必须按个人基因和伤病史调整，不能把别人的 10 公里或马拉松当标准。</p>
+  </div>
+</div>
+
+<div class="card">
+  <h3>三人对「最好的时光」</h3>
+  <table>
+    <tr><th>人物</th><th>此刻更想要的</th><th>明确不要的</th><th>一句话</th></tr>
+    <tr><td>张钧甯</td><td>和爱的人没目的地待着；舒服自在</td><td>为维持场面走太多弯路</td><td>上海那几天没干什么，但很开心</td></tr>
+    <tr><td>吴青峰</td><td>把制作做圆满；写舞曲；工作后回家切换</td><td>把牺牲讲成伟大</td><td>先照顾好自己的事</td></tr>
+    <tr><td>安溥</td><td>安宁片刻；说不的权利；休息</td><td>为证明什么而继续消耗</td><td>别人眼中的璀璨，未必是你要追的</td></tr>
+  </table>
+</div>
+
+<div class="card card-purple">
+  <h3>💡 心法：顺从自己，包括接纳「不想」</h3>
+  <p><b>为什么重要：</b>安溥说顺从很难。若还在工作，会有不想做但得做的事；真正的顺从是明白为什么不想，并完整接纳那个不想的自己，不再给念头加太多定义。</p>
+  <div class="quote">「别人眼中的璀璨，其实你身在璀璨之中，你就是只是拿命在烧而已。」</div>
+  <div class="action">怎么落地：对一件你正在硬撑的事，写下不想的具体原因，再决定是拒绝、延期，还是有边界地做完。</div>
+  <p><b>适用边界：</b>仍有合约与职业责任时，说不需要谈条件，不是消失。</p>
+</div>
+
+<div class="conclusion">
+  <h2>总结与行动</h2>
+  <h3>核心要点</h3>
+  <ul>
+    <li>老朋友的价值，是可以跑题、拆台，而不必表演得体。</li>
+    <li>认识自己来自活过和处理事情，尤其是出于自己意志做完的事。</li>
+    <li>MBTI 可以好玩，不能代替自我理解，更不能逼人自证。</li>
+    <li>中年优先事项变成睡眠、说不、照顾身体这件乐器。</li>
+    <li>最好的时光可能很淡：平安、自在、和爱的人待着。</li>
+  </ul>
+  <h3>行动清单</h3>
+  <ol>
+    <li>这周对一件不想做的事，练习一次清楚的拒绝或改期。</li>
+    <li>停止用一个四字母标签向别人解释自己。</li>
+    <li>按医嘱选一种能长期做的身体练习，而不是跟风极限运动。</li>
+    <li>约一个不用安排行程的见面，允许聊天没有主题。</li>
+  </ol>
+  <h3>关键认知转变</h3>
+  <p>以前急着寻找「我是谁」的标准答案。现在理解了：先理解自己，再决定要不要向世界解释；中年以后，能说不、能睡好、能珍惜还在的人，比继续燃烧更接近最好的时光。</p>
+</div>
+
+</div>
+</body>
+</html>

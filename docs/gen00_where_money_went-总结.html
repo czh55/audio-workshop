@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>64. 00后的钱是怎么没的？</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:20px;font-weight:700;color:#334155;margin-bottom:12px}
+p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul,ol{padding-left:24px;margin:8px 0}
+li{font-size:15px;line-height:1.8;color:#475569;margin-bottom:6px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px}
+.tag-blue{background:#dbeafe;color:#1e40af}
+.tag-green{background:#d1fae5;color:#065f46}
+.tag-orange{background:#ffedd5;color:#9a3412}
+.tag-purple{background:#ede9fe;color:#6b21a8}
+.tag-red{background:#fee2e2;color:#991b1b}
+.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:12px 0 20px}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:20px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline{background:#fff;border-radius:16px;padding:24px 28px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.timeline h3{color:#1e40af;margin-bottom:12px}
+.timeline-item{display:flex;align-items:baseline;padding:8px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:14px;font-weight:700;color:#3b82f6;min-width:70px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:15px;color:#475569}
+.map{background:#fff;border-radius:20px;padding:36px;margin-bottom:28px;box-shadow:0 4px 24px rgba(0,0,0,0.06)}
+.map h2{font-size:24px;margin-top:0;border-bottom:none;padding-bottom:0}
+.diagram{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;padding:20px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:16px;padding:20px 28px;text-align:center;min-width:160px;font-weight:700;font-size:16px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border-color:#6ee7b7;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border-color:#fdba74;color:#9a3412}
+.arrow{font-size:24px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:20px 24px;border-radius:12px;margin-bottom:24px}
+.correction h3{color:#92400e;margin-bottom:8px}
+.correction p{color:#92400e;font-size:15px}
+.section{margin-bottom:32px}
+.sec-title{font-size:22px;font-weight:700;color:#1e40af;margin-bottom:16px;padding-left:16px;border-left:4px solid #3b82f6}
+.card{background:#fff;border-radius:16px;padding:32px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,0.06);border-left:5px solid #3b82f6}
+.card.card-green{border-left-color:#10b981}
+.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}
+.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card p{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+.card .highlight{background:#fef3c7;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#92400e;border-left:4px solid #f59e0b}
+.card .quote{background:#f8fafc;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#64748b;border-left:4px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 14px;border-radius:10px;margin:8px 0;font-size:14px;color:#166534}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.speaker{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;margin-right:8px}
+.speaker-host{background:#dbeafe;color:#1e40af}
+.speaker-guest{background:#ede9fe;color:#6b21a8}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af;border-bottom:2px solid #cbd5e1}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+tr:nth-child(even) td{background:#fafbfc}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{font-size:26px;font-weight:800;margin-top:0;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.2);color:#fff}
+.conclusion h3{font-size:18px;font-weight:700;color:rgba(255,255,255,0.9);margin:20px 0 10px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,0.9);font-size:15px}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}
+@media (max-width:640px){body,.container{padding:16px 12px!important}.container{max-width:100%!important}h1{font-size:24px!important}h2,.sec-title{font-size:18px!important}h3{font-size:16px!important}p,li{font-size:14px!important}.summary-line{font-size:15px!important;padding:14px 16px!important}.map,.card,.timeline{padding:16px!important;margin-bottom:16px!important}.map h2{font-size:18px!important}.diagram{gap:10px!important;padding:10px 0!important}.node{min-width:100px!important;padding:12px 16px!important;font-size:13px!important}.arrow{font-size:18px!important}.conclusion{padding:20px!important}.footer{padding:20px 0 12px!important}}
+
+.html-toolbar{position:sticky;top:0;z-index:100;display:flex;align-items:center;gap:16px;padding:12px 20px;background:rgba(248,250,252,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e2e8f0;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.html-toolbar .back-link{font-size:14px;color:#3b82f6;text-decoration:none;white-space:nowrap;font-weight:600}
+.html-toolbar .back-link:hover{text-decoration:underline}
+.html-toolbar-title{flex:1;font-size:14px;font-weight:600;color:#1e293b;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.html-toolbar .html-audio{width:260px;height:36px;border-radius:8px}
+       .html-toolbar .html-svg-link{font-size:13px;color:#64748b;text-decoration:none;white-space:nowrap}
+       .html-toolbar .html-svg-link:hover{color:#3b82f6;text-decoration:underline}
+       .html-toolbar .html-en-link{font-size:13px;color:#0d686c;text-decoration:none;white-space:nowrap;font-weight:600;padding:4px 10px;border:1px solid #99c6c0;border-radius:99px;background:#f0faf6}
+       .html-toolbar .html-en-link:hover{color:#3b82f6;border-color:#3b82f6}
+       .html-toolbar .html-transcript-link{font-size:13px;color:#0f766e;text-decoration:none;white-space:nowrap;font-weight:600;padding:4px 10px;border:1px solid #99d1c8;border-radius:99px;background:#f0fdfa}
+       .html-toolbar .html-transcript-link:hover{color:#3b82f6;border-color:#3b82f6}
+       @media (max-width:640px){
+  .html-toolbar{flex-wrap:wrap;gap:10px;padding:10px 12px}
+  .html-toolbar-title{flex-basis:100%;order:-1;font-size:13px}
+  .html-toolbar .html-audio{width:100%}
+}
+
+body{padding:0!important;margin:0!important}
+.container{padding:48px 60px}
+@media (max-width:640px){.container{padding:16px 12px!important}.container{max-width:100%!important}h1{font-size:24px!important}h2,.sec-title{font-size:18px!important}h3{font-size:16px!important}p,li{font-size:14px!important}.summary-line{font-size:15px!important;padding:14px 16px!important}.map,.card,.timeline{padding:16px!important;margin-bottom:16px!important}.map h2{font-size:18px!important}.diagram{gap:10px!important;padding:10px 0!important}.node{min-width:100px!important;padding:12px 16px!important;font-size:13px!important}.arrow{font-size:18px!important}.conclusion{padding:20px!important}.footer{padding:20px 0 12px!important}}
+</style>
+</head>
+<body>
+<div class="html-toolbar">
+  <a class="back-link" href="index.html">← 返回首页</a>
+  <div class="html-toolbar-title">64. 00后的钱是怎么没的？</div>
+  <audio controls preload="metadata" class="html-audio" src="audio/gen00_where_money_went.mp3">您的浏览器不支持音频播放</audio>
+  
+  
+  <a class="html-svg-link" href="viewer.html?f=gen00_where_money_went-总结.svg" target="_blank">SVG 版 ↗</a>
+</div>
+<div class="container">
+
+<h1>64. 00后的钱是怎么没的？</h1>
+<div class="meta">
+  <span class="tag tag-blue">商业有厘头</span>
+  <span class="tag tag-purple">世代消费</span>
+  <span class="tag tag-orange">57分钟</span>
+  <span class="tag tag-green">Patrick / 小路</span>
+  <span class="tag tag-gray">嘉宾 Will · 益普索</span>
+</div>
+<div class="summary-line">00后人口占比并不高，却即将成为消费主力。成长路径被概括为「高开低走」：经济腾飞里长大，成年后撞上贸易摩擦、疫情和就业寒冬。消费上精明与激情并存——日常拒绝智商税，却愿为谷子、演唱会、兴趣体验支付溢价。品牌要做的是平等、有用、好玩，而不是爹味说教。</div>
+
+<div class="timeline">
+  <h3>关键时间轴</h3>
+  <div class="timeline-item"><span class="timeline-time">03:23</span><span class="timeline-text">经济腾飞中长大：信息爆炸，「知道很多但能做的很少」</span></div>
+  <div class="timeline-item"><span class="timeline-time">06:18</span><span class="timeline-text">约 1200 万毕业生、七八轮面试、垂直经历门槛</span></div>
+  <div class="timeline-item"><span class="timeline-time">10:03</span><span class="timeline-text">45 度人生：躺平与内卷之间做仰卧起坐；淡人、发疯文学</span></div>
+  <div class="timeline-item"><span class="timeline-time">13:05</span><span class="timeline-text">考公热：稳定像铁饭碗，也像学习路径的延长</span></div>
+  <div class="timeline-item"><span class="timeline-time">17:16</span><span class="timeline-text">亲密关系不再是必需品：宠物、游戏、乙女游戏作为替代</span></div>
+  <div class="timeline-item"><span class="timeline-time">23:29</span><span class="timeline-text">圈地自萌与搭子：品牌要进小圈子真诚交朋友</span></div>
+  <div class="timeline-item"><span class="timeline-time">33:19</span><span class="timeline-text">消费观：省在日常，花在热爱；隐性贫困与奖励型消费</span></div>
+  <div class="timeline-item"><span class="timeline-time">42:53</span><span class="timeline-text">六刷演唱会：把体验当成精神投资，每场都不同</span></div>
+  <div class="timeline-item"><span class="timeline-time">45:45</span><span class="timeline-text">最讨厌：爹味说教、割韭菜、贩卖焦虑、生搬硬蹭、刻板教条</span></div>
+  <div class="timeline-item"><span class="timeline-time">50:22</span><span class="timeline-text">喜欢的品牌：蜜雪冰城会玩梗、小米产品力真诚</span></div>
+</div>
+
+<div class="map">
+  <h2>核心脉络</h2>
+  <div class="diagram">
+    <div class="node">高开低走<br/>红利童年 × 寒冬入场</div>
+    <div class="arrow">→</div>
+    <div class="node-green">人格与社交<br/>退守安全 · 圈层 · 搭子</div>
+    <div class="arrow">→</div>
+    <div class="node-orange">钱去哪了<br/>日常抠 · 热爱花 · 体验买</div>
+  </div>
+</div>
+
+<div class="correction">
+  <h3>⚠ 常见误解 / 认知纠偏</h3>
+  <p>标题像在谈全体 00 后，样本更接近有消费力、能出国或在一线城市讨论品牌的年轻人。评论区已指出：底层 00 后、留学一代、中产叙事不能互相代表。Will 十岁左右去美国，提供的是对照，不是中国 00 后的平均数。听的时候把结论限定在「品牌想连接的那部分未来消费者」更准确。</p>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">这代人怎么被塑造成现在这样</h2>
+
+  <div class="card">
+    <h3><span class="speaker speaker-host">主持人提问</span>为什么偏偏聊 00 后</h3>
+    <p>节目给出的人口数据是：00 后约 1.47 亿，占比约 10.45%，在所列世代里最低。聊他们不是因为人多，而是他们正进入职场，谁占领其心智，谁更可能赢得未来十年消费市场；其逻辑也可能延续到 10 后、20 后。</p>
+    <div class="highlight">原文依据：上一期世代报告已把 00 后标成值得深挖的群体，并称其为第一个真正意义上的全球化世代。</div>
+  </div>
+
+  <div class="card">
+    <h3>高开低走：选择很多，路径不清楚</h3>
+    <p><b>在讲什么：</b>01 年入世、10 年 GDP 全球第二、直到约 18 年的快速增长，构成童年物质与信息红利。互联网被小路形容成「身体器官」。坏处是无害化包装的信息太多，容易迷茫。</p>
+    <p><b>关键理解：</b>他们知道选项五花八门，却不清楚从 A 到 B 要付出什么。成年节点叠上贸易摩擦和疫情：小路本科 2019 年入学，只过了半年正常大学生活。随后是就业寒冬。</p>
+    <div class="quote">「00后是一个非常典型的知道的很多，但是能做的事情很少的这么一批人。」</div>
+    <p><b>怎么用：</b>做职业规划时，把「知道有哪些路」补成「下一步具体动作、成本、失败退出条件」。</p>
+  </div>
+
+  <div class="card card-orange">
+    <h3>⚠ 把就业难理解成「不够卷」</h3>
+    <p><b>原因：</b>人多坑少，应届生一个岗位面七八轮；企业要垂直经历，「拧过螺丝」才算，抢过大锤都不算。简历上十几段实习让主持人觉得无法想象。</p>
+    <div class="pitfall">Will 观察美国毕业季：迷茫或啃老；「只有啃老的是绝对不迷茫的」。有人把独生子女家庭能托底，戏称为这代人的红利。</div>
+    <p><b>解法：</b>承认结构性难度，同时准备可展示的垂直作品，而不是只堆面试次数。</p>
+    <p><b>严重程度：</b>小心——会把个体焦虑误当成道德问题。</p>
+  </div>
+
+  <div class="card">
+    <h3>45 度人生、淡人、考公与亲密关系</h3>
+    <p><b>核心机制：</b>报告把状态写成「在徒劳的过度竞争中感到疲惫，在躺平与拼命拼搏中间反复做仰卧起坐」。完全躺平难，因为还年轻；卷又很难卷赢。于是出现淡人：底线不被触碰就都 OK。独生子女从小真正自己做的选择少，也容易随大溜。</p>
+    <p><b>就业退守：</b>节目引用约 2024 年数据：国考招约 4 万、报名约 290 万，录取率约 1.36%；省考、事业编同样拥挤。对一些人，考公是铁饭碗，也是「好好学习」路径的延长——毕业第一个月突然没作业，体系会崩。</p>
+    <p><b>关系：</b>亲密关系被很多人看成非必需。成本是时间和情绪内耗。替代包括宠物、游戏、乙女游戏：关系更可控、不吵架、可投射多种人设。Patrick 觉得这是他第一次感到强烈的代际差，而不只是人生阶段差。</p>
+    <div class="relation">风险偏好也偏低：投资先当钱花出去了。收入承压时，副业和兴趣变现遍地开花：家教、摆摊、化妆、小红书。有亲戚本科未毕业，月入过万。</div>
+    <p><b>适用边界：</b>Will 说美国没有对等的考公文化，本科后更常见先工作两三年再读研；AI 让「再读两年行业还在不在」变成时间成本问题。</p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="sec-title">圈层、搭子，以及钱到底花在哪</h2>
+
+  <div class="card card-green">
+    <h3>圈地自萌：00 后不是一块铁板</h3>
+    <p><b>在讲什么：</b>群体内部观念分化，分布在不同圈层，各有黑话和不成文规矩。饭圈可按语种、明星类型、粉丝身份再切；二次元叫同好，饭圈叫同担。谷子、吧唧、痛包会向下传到更小的孩子。</p>
+    <p><b>搭子：</b>垂直领域的精准陪伴、互不打扰。社交需求高，但不愿承担深关系负担。同担不必立刻变成朋友。</p>
+    <div class="action">品牌落地：像节目提到的永璞咖啡——发现消费者把手帐贴纸晒到社交平台，就顺势做手帐周边和共创，而不是空喊「年轻人」。</div>
+    <p><b>适用边界：</b>圈层语言进错了就是冒犯。奶茶联名乙女游戏，门店员工在线上侮辱玩家，官方当日终止合作。</p>
+  </div>
+
+  <div class="card">
+    <h3>没钱，还是钱被切碎了</h3>
+    <p><b>隐性贫困：</b>小时候条件不差，入学或入职后收支不成正比，月光或吃土。美国「自立世代」（约 18–28 岁）报告里，过半认为生活成本高，超过三分之一称独立后月支出总高于预期。</p>
+    <p><b>切碎方式：</b>超前消费；频繁小额「看着划算」；会员、游戏月卡、餐饮卡；奖励型消费——好事庆祝、坏事安慰、平常激励。半数自立世代至少每周一次，四分之一更频繁，积少成多却算不清总账。</p>
+    <div class="pitfall">Will 承认自己并不理性：支出提醒比收入高，仍会留下冲动习惯。</div>
+    <div class="action">怎么用：把所有订阅和「奖励一下」单列月账；想买的东西先放三天，评论区也有零售从业者给过同样建议。</div>
+  </div>
+
+  <div class="card card-green">
+    <h3>省在日常：可以买贵的，不能买贵了</h3>
+    <p><b>精明：</b>从真实需求出发，拒绝无意义溢价。愿为高品质或好体验付费，但价格必须合理。平替和假货被区分：平替是买衣服功能，假货是买品牌。高光是源头店低价买到好货；至暗是刷到别人在 1688 更便宜。</p>
+    <p><b>二手：</b>不只服装。毕业显示器挂闲鱼，租房 500 元买电视；留学生厨具床垫可传到五手，默认经一手折一半。怀旧也驱动 Game Boy、PSP。北京还有慈善二手店，物价从一两元到奢侈品都有。</p>
+    <p><b>适用边界：</b>二手适合性能价格比清楚、搬家带不走的物件；床垫卫生和个人健康要另算。</p>
+  </div>
+
+  <div class="card card-purple">
+    <h3><span class="speaker speaker-guest">嘉宾/连麦观点</span>花在热爱：谷子、电竞、三坑、演唱会</h3>
+    <p>谷子被说成精神食粮和陪伴，也有社交属性：包上挂件能让同担来「集合」。泡泡玛特本身未必吸引人，数码宝贝联名就能破防。电竞市场节目给出 2024 年约 1790 亿元、同比增 5.5%；淘宝相关用户约 1 亿，三成是 00 后。电竞酒店订单里 18–25 岁贡献很高。汉服基础款到定制跨度大，爱好者常买多套。</p>
+    <p>小路一个月看同一巡演六场：计划四周各一场，太高兴又加两场。她不把这算日常消费，而算「生存成本」和「生命的投资」。每场同行的人、城市、点歌、安可、台上谈话都不同。Will 用喝酒类比：买的是环境、调酒师和当晚感觉。</p>
+    <div class="quote">「有些钱花掉，是为了不让我死掉。」</div>
+    <p><b>适用边界：</b>这种支付意愿以「满足生存」为前提。评论里也有人六刷演唱会，旁人仍难理解。</p>
+  </div>
+</div>
+
+<div class="card">
+  <h3>品牌沟通对照表</h3>
+  <table>
+    <tr><th>动作</th><th>00 后更可能买单</th><th>00 后更可能反感</th><th>一句话结论</th></tr>
+    <tr><td>价格</td><td>贵但合理，一分钱一分货</td><td>高价低质、同厂代工却贵十倍</td><td>怕的是买贵了，不是贵</td></tr>
+    <tr><td>语气</td><td>平等、说人话</td><td>爹味质问「你努力了吗」</td><td>不要站在高位训人</td></tr>
+    <tr><td>动机</td><td>缓解焦虑、真懂梗</td><td>身材/就业恐吓、生搬硬蹭</td><td>联名先培训员工和价值观</td></tr>
+    <tr><td>价值</td><td>多元包容</td><td>母亲节暗示家务归母亲</td><td>过时性别角色容易翻车</td></tr>
+    <tr><td>产品</td><td>功能场景清楚，如小米</td><td>文字游戏掩盖产品力</td><td>有用比会演更重要</td></tr>
+  </table>
+</div>
+
+<div class="card card-orange">
+  <h3>⚠ 五类最讨厌的品牌套路</h3>
+  <p><b>爹味说教：</b>大主播带货翻车话术。品牌与消费者本应平等。</p>
+  <p><b>割韭菜：</b>关键不是绝对价格。有人觉得某高价雪糕好吃，只是更贵；另一款 400 元以上香水被指与名创优品 30 元香水同厂，信任崩了。</p>
+  <p><b>贩卖焦虑：</b>身材、就业前景恐吓。BM 均码被批评成本更低，也与多元包容相背；商业成功不等于社会影响成功。</p>
+  <p><b>生搬硬蹭：</b>联名可以长期，但员工侮辱玩家是底线问题。</p>
+  <p><b>刻板教条：</b>洗衣液母亲节海报暗示家务是母亲的事。</p>
+  <p><b>严重程度：</b>割韭菜和硬蹭可迅速摧毁信任；刻板印象会引发公共反感。</p>
+</div>
+
+<div class="conclusion">
+  <h2>总结与行动</h2>
+  <h3>核心要点</h3>
+  <ul>
+    <li>00 后不是人最多的一代，却可能是未来十年消费话语权上升最快的一代。</li>
+    <li>高开低走塑造了退守安全、低风险偏好和兴趣变现冲动。</li>
+    <li>他们圈层化、爱搭子，品牌必须进小圈子真诚共创。</li>
+    <li>钱常碎在订阅和奖励型小额，却在热爱和体验上舍得。</li>
+    <li>喜欢的品牌往往是：有用、平等、能玩到一起，或能给人启发。</li>
+  </ul>
+  <h3>行动清单</h3>
+  <ol>
+    <li>个人：列出订阅与每周奖励型消费，算清「不知道花了多少」。</li>
+    <li>购物：先问是不是刚需、价格是否合理，再决定新的、平替还是二手。</li>
+    <li>若为热爱花钱，设年度体验预算，避免用日常账去道德审判演唱会。</li>
+    <li>做品牌：选一个真实相关的小圈层，先贡献再露出，并检查员工话术。</li>
+  </ol>
+  <h3>关键认知转变</h3>
+  <p>以前用「理性或冲动」二分 00 后。现在理解了：他们可以同时是精明猎手和为爱发电的人；读懂这代人，先分清你在跟哪一个圈层、哪一种账单说话。</p>
+</div>
+
+</div>
+</body>
+</html>

@@ -822,6 +822,22 @@
      "hook": "四条鲨鱼把城市房价咬死了",
      "no": 240,
      "audio": true
+    },
+    {
+     "slot": "W-1-4",
+     "filename": "gen00_where_money_went-总结.svg",
+     "kind": "podcast",
+     "hook": "省下奶茶去六刷演唱会",
+     "no": 245,
+     "audio": true
+    },
+    {
+     "slot": "W-1-5",
+     "filename": "living_era_save_money-总结.svg",
+     "kind": "podcast",
+     "hook": "四十块的包配六百块的票",
+     "no": 246,
+     "audio": true
     }
    ],
    "keywords": [
@@ -1268,6 +1284,22 @@
      "hook": "淘宝包邮区一路扩张到日本",
      "audio": true,
      "no": 135
+    },
+    {
+     "slot": "S-1-3",
+     "filename": "city_fit_paris_ep07-总结.svg",
+     "kind": "podcast",
+     "hook": "板砖砸到同频电影人",
+     "no": 247,
+     "audio": true
+    },
+    {
+     "slot": "S-1-4",
+     "filename": "paris_three_months_ep08-总结.svg",
+     "kind": "podcast",
+     "hook": "火锅店门外是催泪瓦斯",
+     "no": 248,
+     "audio": true
     }
    ],
    "keywords": [
@@ -1603,6 +1635,14 @@
      "hook": "低精力的人从一餐一饭找回掌控",
      "audio": true,
      "no": 173
+    },
+    {
+     "slot": "S-1-3",
+     "filename": "zjn_qingfeng_anpu_vol01-总结.svg",
+     "kind": "podcast",
+     "hook": "三人把话题扔出窗外",
+     "no": 249,
+     "audio": true
     }
    ],
    "keywords": [
@@ -2609,6 +2649,42 @@
    "to": "ziran_fat_loss_vol65-总结.svg",
    "type": "对立",
    "note": "功能饮料焦虑 vs 自然减脂的平常心"
+  },
+  {
+   "from": "city_fit_paris_ep07-总结.svg",
+   "to": "moving-12-times-self-discovery-总结.svg",
+   "type": "延伸",
+   "note": "同一主播从十二次迁徙，走到如何判断城市是否适合自己"
+  },
+  {
+   "from": "paris_three_months_ep08-总结.svg",
+   "to": "city_fit_paris_ep07-总结.svg",
+   "type": "延伸",
+   "note": "选城五问之后，用三个月生活检验滤镜是否还在"
+  },
+  {
+   "from": "city_fit_paris_ep07-总结.svg",
+   "to": "paris_xindong-总结.svg",
+   "type": "延伸",
+   "note": "文学想象中的巴黎，对照真实居住匹配"
+  },
+  {
+   "from": "gen00_where_money_went-总结.svg",
+   "to": "living_era_save_money-总结.svg",
+   "type": "延伸",
+   "note": "00后为爱发电，对照中年精致穷把钱花在刀刃上"
+  },
+  {
+   "from": "living_era_save_money-总结.svg",
+   "to": "midlife_spending_shift-总结.svg",
+   "type": "延伸",
+   "note": "过日子时代的省钱排序，对照中年消费变形"
+  },
+  {
+   "from": "zjn_qingfeng_anpu_vol01-总结.svg",
+   "to": "low_energy_daily_living-总结.svg",
+   "type": "延伸",
+   "note": "中年说不与睡饱，对照低精力日常里找回掌控"
   }
  ],
  "version": 1,
